@@ -2126,6 +2126,1422 @@
     "Role-play: a friend wants to quit their job. Give advice using If I were you.",
     "If you were the leader of your country for one day, what would you change?"
    ]
+  },
+  {
+   "t": "Tin tức & sự kiện",
+   "e": "News & events",
+   "ph": [
+    [
+     "Did you hear about the new metro line?",
+     "Bạn nghe tin về tuyến metro mới chưa?"
+    ],
+    [
+     "It was announced yesterday.",
+     "Tin đó được công bố hôm qua."
+    ],
+    [
+     "Apparently, it'll be finished next year.",
+     "Nghe nói năm sau là xong."
+    ],
+    [
+     "According to the news, prices are going up.",
+     "Theo tin tức, giá cả đang tăng."
+    ],
+    [
+     "I read about it online this morning.",
+     "Sáng nay mình đọc trên mạng."
+    ],
+    [
+     "It's all over social media.",
+     "Tràn ngập mạng xã hội luôn."
+    ],
+    [
+     "I'm not sure that's true.",
+     "Mình không chắc chuyện đó là thật."
+    ],
+    [
+     "Let's wait until it's confirmed.",
+     "Đợi xác nhận rồi hẵng tin."
+    ],
+    [
+     "That's a big deal for the city.",
+     "Đó là chuyện lớn với thành phố."
+    ],
+    [
+     "It's been in the headlines all week.",
+     "Chuyện đó lên báo cả tuần nay."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Did you hear about the new metro line?"
+    ],
+    [
+     "B",
+     "Yes, it's been in the headlines all week. It was announced on Monday, right?"
+    ],
+    [
+     "A",
+     "That's right. Apparently, the second line will be finished in two years."
+    ],
+    [
+     "B",
+     "That's a big deal for the city. Traffic is getting worse every year."
+    ],
+    [
+     "A",
+     "According to the news, more buses will be added too."
+    ],
+    [
+     "B",
+     "Great. But let's wait until it's actually confirmed."
+    ]
+   ],
+   "g": {
+    "t": "Câu bị động",
+    "s": "Bị động = be + V3. Dùng khi việc được làm quan trọng hơn người làm: The bridge was built in 2020.",
+    "ex": "Câu bị động gồm be (chia theo thì) + động từ phân từ hai (V3). Dùng khi không biết, không cần nói, hoặc muốn nhấn mạnh hành động hơn người làm; rất hay gặp trong tin tức. Muốn nói ai làm thì thêm by + người. Các thì thường dùng: is done (hiện tại), was done (quá khứ), has been done (hiện tại hoàn thành), will be done (tương lai), is being done (đang được làm).",
+    "eg": [
+     [
+      "The new bridge was opened last month.",
+      "Quá khứ bị động"
+     ],
+     [
+      "English is spoken in many countries.",
+      "Hiện tại bị động: sự thật chung"
+     ],
+     [
+      "The report has been sent to the client.",
+      "Hiện tại hoàn thành bị động"
+     ]
+    ],
+    "err": [
+     [
+      "The road built in 2019.",
+      "The road was built in 2019."
+     ],
+     [
+      "My bike was stole yesterday.",
+      "My bike was stolen yesterday."
+     ]
+    ],
+    "q": [
+     [
+      "This bridge ___ in 1990.",
+      [
+       "was built",
+       "built",
+       "is build",
+       "was build"
+      ],
+      0,
+      "Quá khứ bị động: was + V3."
+     ],
+     [
+      "Thousands of emails ___ every day.",
+      [
+       "are sent",
+       "send",
+       "are send",
+       "sent"
+      ],
+      0,
+      "Hiện tại bị động, chủ ngữ số nhiều: are + V3."
+     ],
+     [
+      "The meeting ___ until next week.",
+      [
+       "has been postponed",
+       "has postponed",
+       "is postponing",
+       "postponed"
+      ],
+      0,
+      "Hiện tại hoàn thành bị động: has been + V3."
+     ],
+     [
+      "The results ___ tomorrow.",
+      [
+       "will be announced",
+       "will announce",
+       "are announce",
+       "will announced"
+      ],
+      0,
+      "Tương lai bị động: will be + V3."
+     ],
+     [
+      "My phone ___ while I was on the bus.",
+      [
+       "was stolen",
+       "stole",
+       "was stole",
+       "is stolen"
+      ],
+      0,
+      "steal → stolen; quá khứ bị động."
+     ],
+     [
+      "The road ___ at the moment, so take another route.",
+      [
+       "is being repaired",
+       "is repairing",
+       "repairs",
+       "is repaired being"
+      ],
+      0,
+      "Đang được sửa: is being + V3."
+     ]
+    ]
+   },
+   "pr": [
+    "Talk about a piece of news you read or heard this week.",
+    "Describe how something is made or produced, using the passive.",
+    "Describe an important building or place in your city: when was it built and why?",
+    "Role-play: tell a friend surprising news and react to their questions.",
+    "Do you trust news on social media? Why or why not?",
+    "Describe a change in your city that has been made recently. Is it good?"
+   ]
+  },
+  {
+   "t": "Kể lại lời người khác",
+   "e": "Reporting what people said",
+   "ph": [
+    [
+     "She told me she was moving to Singapore.",
+     "Cô ấy bảo mình là cô ấy sắp chuyển sang Singapore."
+    ],
+    [
+     "He said he would call back later.",
+     "Anh ấy nói lát nữa sẽ gọi lại."
+    ],
+    [
+     "My boss asked me to finish it by Friday.",
+     "Sếp bảo mình làm xong trước thứ Sáu."
+    ],
+    [
+     "She asked if I could help her.",
+     "Cô ấy hỏi mình có giúp được không."
+    ],
+    [
+     "They mentioned that the price had changed.",
+     "Họ có nhắc là giá đã thay đổi."
+    ],
+    [
+     "Just so you know, the meeting's been moved.",
+     "Báo bạn biết, cuộc họp đã được dời."
+    ],
+    [
+     "Rumor has it that he's leaving.",
+     "Nghe đồn là anh ấy sắp nghỉ."
+    ],
+    [
+     "Word got around quickly.",
+     "Tin đồn lan ra nhanh lắm."
+    ],
+    [
+     "I'm just passing on the message.",
+     "Mình chỉ nhắn lại thôi."
+    ],
+    [
+     "To be fair, she didn't say that exactly.",
+     "Công bằng mà nói, cô ấy không nói đúng như vậy."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Have you talked to Linh recently?"
+    ],
+    [
+     "B",
+     "Yes, I saw her yesterday. She told me she was moving to Singapore!"
+    ],
+    [
+     "A",
+     "Really? Rumor has it that she got a new job there."
+    ],
+    [
+     "B",
+     "That's right. She said she would start next month."
+    ],
+    [
+     "A",
+     "Wow. Did she say anything about a farewell party?"
+    ],
+    [
+     "B",
+     "She asked if we could help her organize one. I'm just passing on the message."
+    ]
+   ],
+   "g": {
+    "t": "Câu tường thuật (reported speech)",
+    "s": "Kể lại lời nói: lùi thì một bậc (am → was, will → would, have done → had done); câu hỏi Yes/No dùng if, không đảo ngữ.",
+    "ex": "Khi kể lại lời ai đó bằng said hoặc told, thì của câu thường lùi một bậc: hiện tại đơn → quá khứ đơn, hiện tại tiếp diễn → quá khứ tiếp diễn, will → would, can → could, quá khứ đơn hoặc hiện tại hoàn thành → quá khứ hoàn thành. Said không có tân ngữ (she said that...), told phải có tân ngữ (she told me that...). Câu hỏi tường thuật giữ trật tự câu khẳng định; câu Yes/No dùng if hoặc whether. Lời yêu cầu: asked/told + người + to V.",
+    "eg": [
+     [
+      "I am tired. → She said she was tired.",
+      "am → was"
+     ],
+     [
+      "Will you come? → He asked if I would come.",
+      "Câu hỏi Yes/No → if, trật tự khẳng định"
+     ],
+     [
+      "Please send it today. → My boss asked me to send it today.",
+      "Yêu cầu → asked + người + to V"
+     ]
+    ],
+    "err": [
+     [
+      "She said me that she was busy.",
+      "She told me that she was busy."
+     ],
+     [
+      "He asked me where did I live.",
+      "He asked me where I lived."
+     ]
+    ],
+    "q": [
+     [
+      "She said she ___ tired.",
+      [
+       "was",
+       "is being",
+       "were",
+       "has"
+      ],
+      0,
+      "am → was."
+     ],
+     [
+      "He ___ me that he would be late.",
+      [
+       "told",
+       "said",
+       "asked to",
+       "spoke"
+      ],
+      0,
+      "told + người."
+     ],
+     [
+      "They asked me ___ I liked my new job.",
+      [
+       "if",
+       "that",
+       "do",
+       "what if"
+      ],
+      0,
+      "Câu hỏi Yes/No tường thuật → if."
+     ],
+     [
+      "She asked me where ___.",
+      [
+       "I worked",
+       "did I work",
+       "do I work",
+       "I do work"
+      ],
+      0,
+      "Trật tự khẳng định, lùi thì."
+     ],
+     [
+      "My manager asked me ___ the report again.",
+      [
+       "to check",
+       "checking",
+       "check",
+       "that I check to"
+      ],
+      0,
+      "asked + người + to V."
+     ],
+     [
+      "He said he ___ call me the next day.",
+      [
+       "would",
+       "will",
+       "can",
+       "shall"
+      ],
+      0,
+      "will → would."
+     ]
+    ]
+   },
+   "pr": [
+    "Tell me about an interesting conversation you had recently. What did the other person say?",
+    "Report a message from your manager or teacher to a colleague or classmate.",
+    "Describe a piece of advice someone gave you and whether you followed it.",
+    "Role-play: tell a friend what happened at a meeting they missed.",
+    "Talk about a rumor or misunderstanding you experienced. What was actually said?",
+    "Is it OK to pass on what others tell you in private? When is it not OK?"
+   ]
+  },
+  {
+   "t": "Mô tả người & vật",
+   "e": "Describing people & things",
+   "ph": [
+    [
+     "She's the one who helped me with my CV.",
+     "Cô ấy là người đã giúp mình làm CV."
+    ],
+    [
+     "That's the café where we first met.",
+     "Đó là quán cà phê nơi tụi mình gặp nhau lần đầu."
+    ],
+    [
+     "It's the kind of place that's always busy.",
+     "Đó là kiểu chỗ lúc nào cũng đông."
+    ],
+    [
+     "He's really easy-going.",
+     "Anh ấy rất dễ tính."
+    ],
+    [
+     "She's quite reserved at first.",
+     "Ban đầu cô ấy khá kiệm lời."
+    ],
+    [
+     "He's the type of person who never gives up.",
+     "Anh ấy là kiểu người không bao giờ bỏ cuộc."
+    ],
+    [
+     "It's a small town whose beaches are amazing.",
+     "Đó là thị trấn nhỏ có bãi biển tuyệt đẹp."
+    ],
+    [
+     "It looks a bit like an old bookshop.",
+     "Trông nó hơi giống một tiệm sách cũ."
+    ],
+    [
+     "I can't put my finger on it.",
+     "Mình không nói rõ được là vì sao."
+    ],
+    [
+     "She has a great sense of humor.",
+     "Cô ấy rất có khiếu hài hước."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Who's that woman you were talking to?"
+    ],
+    [
+     "B",
+     "She's the one who helped me with my CV last year."
+    ],
+    [
+     "A",
+     "Oh, she looks friendly."
+    ],
+    [
+     "B",
+     "She is. She's quite reserved at first, but she has a great sense of humor."
+    ],
+    [
+     "A",
+     "Where did you two meet?"
+    ],
+    [
+     "B",
+     "At a café near my office. It's the kind of place that's always busy."
+    ]
+   ],
+   "g": {
+    "t": "Mệnh đề quan hệ: who, which, that, where, whose",
+    "s": "who cho người, which cho vật, that cho cả hai, where cho nơi chốn, whose chỉ sở hữu.",
+    "ex": "Mệnh đề quan hệ giúp mô tả thêm về người hoặc vật mà không cần tách thành hai câu. Who dùng cho người, which cho vật, that dùng được cho cả người và vật (trong mệnh đề xác định), where cho nơi chốn, whose thay cho tính từ sở hữu. Khi who, which, that là tân ngữ của mệnh đề, có thể lược bỏ: the book (that) I bought. Không lặp lại đại từ sau mệnh đề quan hệ.",
+    "eg": [
+     [
+      "The man who lives next door is a doctor.",
+      "who cho người"
+     ],
+     [
+      "This is the phone (that) I bought last week.",
+      "that làm tân ngữ có thể bỏ"
+     ],
+     [
+      "That's the restaurant where we had our first date.",
+      "where cho nơi chốn"
+     ]
+    ],
+    "err": [
+     [
+      "The girl which sits next to me is funny.",
+      "The girl who sits next to me is funny."
+     ],
+     [
+      "This is the book that I bought it yesterday.",
+      "This is the book that I bought yesterday."
+     ]
+    ],
+    "q": [
+     [
+      "The woman ___ called you is my manager.",
+      [
+       "who",
+       "which",
+       "where",
+       "whose"
+      ],
+      0,
+      "Người, làm chủ ngữ → who."
+     ],
+     [
+      "This is the laptop ___ I told you about.",
+      [
+       "that",
+       "who",
+       "where",
+       "whose"
+      ],
+      0,
+      "Vật → that hoặc which."
+     ],
+     [
+      "That's the hotel ___ we stayed last summer.",
+      [
+       "where",
+       "which",
+       "who",
+       "whose"
+      ],
+      0,
+      "Nơi chốn → where."
+     ],
+     [
+      "He's the guy ___ car was stolen.",
+      [
+       "whose",
+       "who",
+       "which",
+       "that's"
+      ],
+      0,
+      "Sở hữu → whose."
+     ],
+     [
+      "I love the song ___ is playing now.",
+      [
+       "that",
+       "who",
+       "where",
+       "what"
+      ],
+      0,
+      "Vật → that, which."
+     ],
+     [
+      "The movie ___ last night was amazing.",
+      [
+       "we watched",
+       "we watched it",
+       "which we watched it",
+       "that watched"
+      ],
+      0,
+      "Bỏ that được khi là tân ngữ; không lặp it."
+     ]
+    ]
+   },
+   "pr": [
+    "Describe a person who has had a big influence on your life.",
+    "Describe a place where you feel completely relaxed.",
+    "Describe an object that you use every day and couldn't live without.",
+    "Role-play: describe a friend to someone who has never met them.",
+    "Talk about the kind of people you enjoy working with.",
+    "Describe a city that you'd love to visit and explain why."
+   ]
+  },
+  {
+   "t": "Tiếc nuối & bài học",
+   "e": "Regrets & lessons",
+   "ph": [
+    [
+     "If I'd known, I would have told you.",
+     "Nếu mình biết thì mình đã nói với bạn rồi."
+    ],
+    [
+     "I should have listened to you.",
+     "Lẽ ra mình nên nghe bạn."
+    ],
+    [
+     "I shouldn't have said that.",
+     "Lẽ ra mình không nên nói vậy."
+    ],
+    [
+     "It could have been much worse.",
+     "Mọi chuyện có thể đã tệ hơn nhiều."
+    ],
+    [
+     "Looking back, I'd do it differently.",
+     "Nhìn lại thì mình sẽ làm khác đi."
+    ],
+    [
+     "I learned it the hard way.",
+     "Mình học được điều đó qua bài học đắt giá."
+    ],
+    [
+     "There's no point crying over spilt milk.",
+     "Chuyện đã rồi thì tiếc cũng chẳng được gì."
+    ],
+    [
+     "It was a blessing in disguise.",
+     "Đó là trong cái rủi có cái may."
+    ],
+    [
+     "I have no regrets.",
+     "Mình không hối tiếc gì."
+    ],
+    [
+     "Lesson learned!",
+     "Rút kinh nghiệm!"
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "You look upset. What's wrong?"
+    ],
+    [
+     "B",
+     "I missed the deadline for the scholarship. I should have checked the date."
+    ],
+    [
+     "A",
+     "Oh no. If you'd told me, I would have reminded you."
+    ],
+    [
+     "B",
+     "I know. I learned it the hard way."
+    ],
+    [
+     "A",
+     "Well, there's no point crying over spilt milk. There'll be another chance next year."
+    ],
+    [
+     "B",
+     "You're right. Maybe it's a blessing in disguise. Lesson learned!"
+    ]
+   ],
+   "g": {
+    "t": "Câu điều kiện loại 3 & should have",
+    "s": "If + had + V3, would have + V3: giả định ngược với quá khứ. Should have + V3: lẽ ra nên làm (nhưng đã không làm).",
+    "ex": "Câu điều kiện loại 3 nói về một điều không có thật trong quá khứ và kết quả tưởng tượng của nó: If + quá khứ hoàn thành (had + V3), would have + V3. Thường dùng để nói tiếc nuối. Should have + V3 nghĩa là lẽ ra nên làm; shouldn't have + V3 là lẽ ra không nên làm. Could have + V3 là đã có thể (nhưng không xảy ra). Khi nói nhanh: I'd have, should've, could've.",
+    "eg": [
+     [
+      "If I had left earlier, I wouldn't have missed the bus.",
+      "Thực tế: đi muộn, lỡ xe"
+     ],
+     [
+      "You should have told me earlier.",
+      "Lẽ ra nên nói sớm hơn"
+     ],
+     [
+      "We could have won the game.",
+      "Đã có thể thắng nhưng không thắng"
+     ]
+    ],
+    "err": [
+     [
+      "If I knew, I would have helped you.",
+      "If I had known, I would have helped you."
+     ],
+     [
+      "I should have go to bed earlier.",
+      "I should have gone to bed earlier."
+     ]
+    ],
+    "q": [
+     [
+      "If I ___ harder, I would have passed the exam.",
+      [
+       "had studied",
+       "studied",
+       "would study",
+       "have studied"
+      ],
+      0,
+      "If + had + V3."
+     ],
+     [
+      "If she had left on time, she ___ the train.",
+      [
+       "wouldn't have missed",
+       "wouldn't miss",
+       "didn't miss",
+       "hadn't missed"
+      ],
+      0,
+      "would have + V3."
+     ],
+     [
+      "I'm so tired. I should ___ to bed earlier.",
+      [
+       "have gone",
+       "went",
+       "go to",
+       "had gone"
+      ],
+      0,
+      "should have + V3."
+     ],
+     [
+      "You ___ have said that. She was really upset.",
+      [
+       "shouldn't",
+       "wouldn't",
+       "couldn't",
+       "mustn't"
+      ],
+      0,
+      "Lẽ ra không nên → shouldn't have."
+     ],
+     [
+      "We ___ have won if we had played better.",
+      [
+       "could",
+       "can",
+       "will",
+       "should to"
+      ],
+      0,
+      "could have + V3: đã có thể."
+     ],
+     [
+      "If you had asked me, I ___ you.",
+      [
+       "would have helped",
+       "would help",
+       "helped",
+       "had helped"
+      ],
+      0,
+      "would have + V3."
+     ]
+    ]
+   },
+   "pr": [
+    "Talk about a decision you would make differently if you could go back.",
+    "Describe a mistake you made and what you learned from it.",
+    "Describe a situation that seemed bad at first but turned out to be a blessing in disguise.",
+    "Role-play: apologize to a friend for something you shouldn't have done.",
+    "What would have happened if you had chosen a different job or major?",
+    "Do you think regrets are useful? Explain with an example."
+   ]
+  },
+  {
+   "t": "Phỏng vấn xin việc",
+   "e": "Job interviews",
+   "ph": [
+    [
+     "Thank you for having me today.",
+     "Cảm ơn anh chị đã mời tôi hôm nay."
+    ],
+    [
+     "I've been working as a sales executive for three years.",
+     "Tôi làm chuyên viên kinh doanh được ba năm."
+    ],
+    [
+     "I'm particularly interested in this role because...",
+     "Tôi đặc biệt quan tâm vị trí này vì..."
+    ],
+    [
+     "One of my key strengths is problem-solving.",
+     "Một trong những điểm mạnh chính của tôi là giải quyết vấn đề."
+    ],
+    [
+     "I'm working on being more patient.",
+     "Tôi đang rèn luyện để kiên nhẫn hơn."
+    ],
+    [
+     "In my previous role, I was responsible for key accounts.",
+     "Ở vị trí trước, tôi phụ trách các khách hàng lớn."
+    ],
+    [
+     "I'm looking for an opportunity to grow.",
+     "Tôi đang tìm một cơ hội để phát triển."
+    ],
+    [
+     "Could you tell me more about the team?",
+     "Anh chị có thể chia sẻ thêm về đội ngũ không?"
+    ],
+    [
+     "What would a typical day look like?",
+     "Một ngày làm việc điển hình sẽ như thế nào?"
+    ],
+    [
+     "I look forward to hearing from you.",
+     "Tôi mong sớm nhận được phản hồi."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Thanks for coming in. Could you tell me a bit about yourself?"
+    ],
+    [
+     "B",
+     "Thank you for having me today. I've been working as a sales executive for three years."
+    ],
+    [
+     "A",
+     "What are you looking for in your next role?"
+    ],
+    [
+     "B",
+     "I'm looking for an opportunity to grow, especially in client management."
+    ],
+    [
+     "A",
+     "And what would you say is your biggest strength?"
+    ],
+    [
+     "B",
+     "One of my key strengths is problem-solving. In my previous role, I was responsible for key accounts."
+    ]
+   ],
+   "g": {
+    "t": "Hiện tại hoàn thành tiếp diễn",
+    "s": "have/has been + V-ing: nhấn mạnh quá trình kéo dài đến bây giờ (I've been working here for 3 years). have done: nhấn mạnh kết quả, số lượng.",
+    "ex": "Hiện tại hoàn thành tiếp diễn (have/has been + V-ing) diễn tả việc bắt đầu trong quá khứ, kéo dài đến bây giờ và có thể còn tiếp, thường đi với for, since, how long, lately. Nó nhấn mạnh thời gian và quá trình. Hiện tại hoàn thành (have done) nhấn mạnh kết quả hoặc số lượng (I've written three reports). Động từ trạng thái như know, like, own không dùng dạng tiếp diễn.",
+    "eg": [
+     [
+      "I've been learning English for ten years.",
+      "Quá trình kéo dài đến nay"
+     ],
+     [
+      "I've finished the report.",
+      "Kết quả: đã xong"
+     ],
+     [
+      "She's been working here since 2021.",
+      "since + mốc thời gian"
+     ]
+    ],
+    "err": [
+     [
+      "I am working here for three years.",
+      "I've been working here for three years."
+     ],
+     [
+      "I've been knowing him since school.",
+      "I've known him since school."
+     ]
+    ],
+    "q": [
+     [
+      "I ___ in marketing for five years.",
+      [
+       "have been working",
+       "am working",
+       "work",
+       "was working"
+      ],
+      0,
+      "Kéo dài đến nay + for → have been working."
+     ],
+     [
+      "How long ___ English?",
+      [
+       "have you been learning",
+       "are you learning",
+       "do you learn",
+       "you have learned"
+      ],
+      0,
+      "How long + quá trình → have been + V-ing."
+     ],
+     [
+      "She ___ three projects this year.",
+      [
+       "has completed",
+       "has been completing",
+       "completes",
+       "is completing"
+      ],
+      0,
+      "Số lượng, kết quả → hiện tại hoàn thành."
+     ],
+     [
+      "We ___ each other since university.",
+      [
+       "have known",
+       "have been knowing",
+       "know",
+       "are knowing"
+      ],
+      0,
+      "know là động từ trạng thái."
+     ],
+     [
+      "You look tired. ___ late recently?",
+      [
+       "Have you been working",
+       "Are you working",
+       "Did you work",
+       "Do you work"
+      ],
+      0,
+      "recently + quá trình → have been + V-ing."
+     ],
+     [
+      "He ___ for this company since 2020.",
+      [
+       "has been working",
+       "is working",
+       "works",
+       "worked"
+      ],
+      0,
+      "since 2020 → kéo dài đến nay."
+     ]
+    ]
+   },
+   "pr": [
+    "Answer the classic question: tell me about yourself.",
+    "Describe your biggest strength and give a real example.",
+    "Talk about a weakness and what you've been doing to improve it.",
+    "Describe a difficult situation at work and how you handled it.",
+    "Role-play: ask the interviewer three smart questions about the job.",
+    "Where do you see yourself in five years? Explain your plan."
+   ]
+  },
+  {
+   "t": "Thuyết trình ý tưởng",
+   "e": "Presenting ideas",
+   "ph": [
+    [
+     "Today I'd like to walk you through our plan.",
+     "Hôm nay tôi muốn trình bày kế hoạch của chúng ta."
+    ],
+    [
+     "Let me start with the big picture.",
+     "Tôi bắt đầu bằng bức tranh tổng thể."
+    ],
+    [
+     "As you can see on this slide, sales have doubled.",
+     "Như các bạn thấy trên slide này, doanh số đã tăng gấp đôi."
+    ],
+    [
+     "This brings me to my next point.",
+     "Điều này dẫn đến ý tiếp theo của tôi."
+    ],
+    [
+     "Although the budget is limited, we can still grow.",
+     "Dù ngân sách có hạn, chúng ta vẫn có thể tăng trưởng."
+    ],
+    [
+     "However, there's one challenge.",
+     "Tuy nhiên, có một thách thức."
+    ],
+    [
+     "In addition, we need more staff.",
+     "Ngoài ra, chúng ta cần thêm nhân sự."
+    ],
+    [
+     "To sum up, we have three options.",
+     "Tóm lại, chúng ta có ba lựa chọn."
+    ],
+    [
+     "Does that make sense so far?",
+     "Đến đây mọi người thấy ổn chứ?"
+    ],
+    [
+     "I'm happy to take any questions.",
+     "Tôi sẵn sàng trả lời câu hỏi."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Good morning, everyone. Today I'd like to walk you through our plan for next year."
+    ],
+    [
+     "B",
+     "Great, we're all ears."
+    ],
+    [
+     "A",
+     "Let me start with the big picture. As you can see on this slide, sales have doubled."
+    ],
+    [
+     "B",
+     "Impressive. But what about costs?"
+    ],
+    [
+     "A",
+     "That's a fair question. Although the budget is limited, we can still grow. However, we'll need more staff."
+    ],
+    [
+     "B",
+     "Thanks, that makes sense. I'll share it with the team."
+    ]
+   ],
+   "g": {
+    "t": "Từ nối: although, however, despite, in addition",
+    "s": "although + mệnh đề; despite + danh từ/V-ing; however đứng đầu câu mới, có dấu phẩy; in addition để thêm ý.",
+    "ex": "Although và even though + mệnh đề (chủ ngữ + động từ), không dùng but trong cùng câu. Despite và in spite of + danh từ hoặc V-ing. However đứng đầu câu mới và có dấu phẩy sau nó. In addition, moreover, what's more dùng để thêm ý; therefore, as a result để nói kết quả. Người Việt hay viết Although..., but... vì dịch từ Mặc dù... nhưng...",
+    "eg": [
+     [
+      "Although it was raining, we went out.",
+      "although + mệnh đề"
+     ],
+     [
+      "Despite the rain, we went out.",
+      "despite + danh từ"
+     ],
+     [
+      "The plan is good. However, it's expensive.",
+      "however mở đầu câu mới"
+     ]
+    ],
+    "err": [
+     [
+      "Although he is busy, but he helped me.",
+      "Although he is busy, he helped me."
+     ],
+     [
+      "Despite it was late, we continued.",
+      "Despite the late hour, we continued. / Although it was late, we continued."
+     ]
+    ],
+    "q": [
+     [
+      "___ the traffic, we arrived on time.",
+      [
+       "Despite",
+       "Although",
+       "However",
+       "But"
+      ],
+      0,
+      "despite + danh từ."
+     ],
+     [
+      "___ she was tired, she finished the report.",
+      [
+       "Although",
+       "Despite",
+       "However",
+       "In spite"
+      ],
+      0,
+      "although + mệnh đề."
+     ],
+     [
+      "The idea is great. ___, it's too expensive.",
+      [
+       "However",
+       "Although",
+       "Despite",
+       "Because"
+      ],
+      0,
+      "However mở đầu câu, có dấu phẩy."
+     ],
+     [
+      "We were exhausted. ___, we kept walking.",
+      [
+       "Even so",
+       "Although",
+       "Despite",
+       "Because of"
+      ],
+      0,
+      "Even so = dù vậy, mở đầu câu mới như However."
+     ],
+     [
+      "The hotel was clean. ___, the staff were very friendly.",
+      [
+       "In addition",
+       "Although",
+       "Despite",
+       "However"
+      ],
+      0,
+      "Thêm ý tích cực → In addition."
+     ],
+     [
+      "She kept working despite ___ sick.",
+      [
+       "feeling",
+       "she felt",
+       "feel",
+       "to feel"
+      ],
+      0,
+      "despite + V-ing."
+     ]
+    ]
+   },
+   "pr": [
+    "Give a one-minute presentation about a product you love.",
+    "Present an idea to improve your workplace or neighborhood, with one advantage and one challenge.",
+    "Explain the pros and cons of working from home, using although and however.",
+    "Summarize a book, article or video you liked in under two minutes.",
+    "Role-play: answer a tough question from the audience after your presentation.",
+    "Persuade your audience to try a new habit. End with a clear summary."
+   ]
+  },
+  {
+   "t": "Đàm phán & thuyết phục",
+   "e": "Negotiating & persuading",
+   "ph": [
+    [
+     "Is there any flexibility on the price?",
+     "Giá có thể linh động được không?"
+    ],
+    [
+     "That's a bit more than we budgeted for.",
+     "Mức đó hơi cao hơn ngân sách của tụi mình."
+    ],
+    [
+     "If you order more, we'll give you a discount.",
+     "Nếu bạn đặt nhiều hơn, chúng tôi sẽ giảm giá."
+    ],
+    [
+     "Can you meet us halfway?",
+     "Hai bên mỗi bên nhường một chút được không?"
+    ],
+    [
+     "As long as the quality is good, we're happy.",
+     "Miễn là chất lượng tốt thì tụi mình hài lòng."
+    ],
+    [
+     "Unless we sign today, the offer expires.",
+     "Nếu hôm nay không ký thì ưu đãi hết hạn."
+    ],
+    [
+     "Let me run it by my manager.",
+     "Để tôi trao đổi lại với quản lý."
+    ],
+    [
+     "That sounds like a win-win.",
+     "Nghe có vẻ đôi bên cùng có lợi."
+    ],
+    [
+     "I'm afraid that's our final offer.",
+     "E rằng đó là mức cuối cùng của chúng tôi."
+    ],
+    [
+     "It's a deal!",
+     "Chốt nhé!"
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Your proposal looks good, but it's a bit more than we budgeted for."
+    ],
+    [
+     "B",
+     "I understand. What figure did you have in mind?"
+    ],
+    [
+     "A",
+     "Is there any flexibility on the price? Can you meet us halfway?"
+    ],
+    [
+     "B",
+     "If you order two hundred units, we'll give you a ten percent discount."
+    ],
+    [
+     "A",
+     "As long as delivery is on time, that sounds like a win-win."
+    ],
+    [
+     "B",
+     "Great. Unless something changes, we can sign next week. It's a deal!"
+    ]
+   ],
+   "g": {
+    "t": "Câu điều kiện loại 1 & unless, as long as",
+    "s": "If + hiện tại đơn, will + V: điều có thể xảy ra. Unless = if not. As long as = miễn là.",
+    "ex": "Câu điều kiện loại 1 nói về khả năng có thật ở hiện tại hoặc tương lai: If + hiện tại đơn, will (can, may) + động từ nguyên mẫu. Không dùng will sau If. Unless nghĩa là trừ khi, tương đương if... not, nên không dùng thêm not sau unless. As long as, provided that nghĩa là miễn là, với điều kiện là. When dùng khi chắc chắn sẽ xảy ra, if khi chỉ là khả năng.",
+    "eg": [
+     [
+      "If you pay now, we'll deliver tomorrow.",
+      "Điều kiện có thể xảy ra"
+     ],
+     [
+      "Unless you hurry, you'll miss the bus.",
+      "= If you don't hurry"
+     ],
+     [
+      "You can borrow my car as long as you drive carefully.",
+      "Miễn là"
+     ]
+    ],
+    "err": [
+     [
+      "If it will rain, we will stay home.",
+      "If it rains, we will stay home."
+     ],
+     [
+      "Unless you don't study, you will fail.",
+      "Unless you study, you will fail."
+     ]
+    ],
+    "q": [
+     [
+      "If you ___ early, we'll have time for coffee.",
+      [
+       "arrive",
+       "will arrive",
+       "arrived",
+       "would arrive"
+      ],
+      0,
+      "If + hiện tại đơn."
+     ],
+     [
+      "We ___ the contract if the price is right.",
+      [
+       "will sign",
+       "sign",
+       "signed",
+       "would signed"
+      ],
+      0,
+      "Mệnh đề chính: will + V."
+     ],
+     [
+      "___ you reply today, we can't hold the price.",
+      [
+       "Unless",
+       "If",
+       "As long as",
+       "When"
+      ],
+      0,
+      "Unless = nếu không."
+     ],
+     [
+      "I'll lend you the money ___ you pay me back next week.",
+      [
+       "as long as",
+       "unless",
+       "although",
+       "despite"
+      ],
+      0,
+      "as long as = miễn là."
+     ],
+     [
+      "Unless we ___ now, we'll be late.",
+      [
+       "leave",
+       "don't leave",
+       "will leave",
+       "left"
+      ],
+      0,
+      "Không dùng not sau unless."
+     ],
+     [
+      "If they lower the price, we ___ more units.",
+      [
+       "will order",
+       "order",
+       "ordered",
+       "would ordered"
+      ],
+      0,
+      "will + V."
+     ]
+    ]
+   },
+   "pr": [
+    "Role-play: negotiate the rent for an apartment with a landlord.",
+    "Persuade a friend to join you on a trip. Give at least two conditions.",
+    "Role-play: ask your manager for a raise and explain what you will deliver.",
+    "Describe a time you convinced someone to change their mind.",
+    "Role-play: a supplier's price is too high. Negotiate a better deal.",
+    "Is it better to compromise or to stand firm in a negotiation? Explain."
+   ]
+  },
+  {
+   "t": "Xử lý sự cố & phàn nàn",
+   "e": "Handling problems & complaints",
+   "ph": [
+    [
+     "I'm afraid there's a problem with my booking.",
+     "E là có vấn đề với đặt phòng của tôi."
+    ],
+    [
+     "This isn't what I ordered.",
+     "Đây không phải thứ tôi đã đặt."
+    ],
+    [
+     "There must be some mistake.",
+     "Chắc là có nhầm lẫn gì đó."
+    ],
+    [
+     "It might be a system error.",
+     "Có thể là lỗi hệ thống."
+    ],
+    [
+     "That can't be right.",
+     "Không thể nào như vậy được."
+    ],
+    [
+     "I'd like to speak to someone in charge.",
+     "Tôi muốn gặp người phụ trách."
+    ],
+    [
+     "I completely understand your frustration.",
+     "Tôi hoàn toàn hiểu sự bực bội của anh chị."
+    ],
+    [
+     "Let me look into it right away.",
+     "Để tôi kiểm tra ngay."
+    ],
+    [
+     "We'll sort it out as soon as possible.",
+     "Chúng tôi sẽ xử lý sớm nhất có thể."
+    ],
+    [
+     "Thanks for being so understanding.",
+     "Cảm ơn đã thông cảm."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Excuse me, I'm afraid there's a problem with my booking. It says one night, but I booked three."
+    ],
+    [
+     "B",
+     "I'm sorry about that. Let me look into it right away."
+    ],
+    [
+     "A",
+     "Thank you. There must be some mistake, because I have the confirmation email."
+    ],
+    [
+     "B",
+     "You're right. It might be a system error. I completely understand your frustration."
+    ],
+    [
+     "A",
+     "So can you fix it today?"
+    ],
+    [
+     "B",
+     "Of course. We'll sort it out as soon as possible. Thanks for being so understanding."
+    ]
+   ],
+   "g": {
+    "t": "Suy đoán: must be, might be, can't be",
+    "s": "must be: chắc chắn là (90%); might/may/could be: có thể là (50%); can't be: chắc chắn không phải.",
+    "ex": "Dùng động từ khuyết thiếu để suy đoán về hiện tại: must + V khi gần như chắc chắn điều gì đúng dựa trên bằng chứng; might, may, could + V khi chỉ là khả năng; can't + V khi chắc chắn điều đó không đúng. Lưu ý: phủ định của must be (suy đoán) là can't be, không phải mustn't be. Với việc đang diễn ra: must be doing.",
+    "eg": [
+     [
+      "She's not answering. She must be in a meeting.",
+      "Gần như chắc chắn"
+     ],
+     [
+      "It might be a system error.",
+      "Chỉ là khả năng"
+     ],
+     [
+      "That can't be the right price. It's too cheap.",
+      "Chắc chắn không đúng"
+     ]
+    ],
+    "err": [
+     [
+      "He mustn't be at home, the lights are off.",
+      "He can't be at home, the lights are off."
+     ],
+     [
+      "She must to be tired.",
+      "She must be tired."
+     ]
+    ],
+    "q": [
+     [
+      "He's been working for 12 hours. He ___ exhausted.",
+      [
+       "must be",
+       "can't be",
+       "might not",
+       "mustn't be"
+      ],
+      0,
+      "Có bằng chứng rõ → must be."
+     ],
+     [
+      "I'm not sure where Lan is. She ___ at the gym.",
+      [
+       "might be",
+       "must be",
+       "can't be",
+       "is must"
+      ],
+      0,
+      "Không chắc → might be."
+     ],
+     [
+      "That ___ Tuan. He's on holiday in Japan.",
+      [
+       "can't be",
+       "must be",
+       "might be",
+       "mustn't"
+      ],
+      0,
+      "Chắc chắn không → can't be."
+     ],
+     [
+      "The phone is busy. Someone ___ using it.",
+      [
+       "must be",
+       "can't be",
+       "mustn't",
+       "must"
+      ],
+      0,
+      "Đang diễn ra → must be + V-ing."
+     ],
+     [
+      "The restaurant is empty. It ___ very good.",
+      [
+       "can't be",
+       "must be",
+       "mustn't be",
+       "should be"
+      ],
+      0,
+      "Suy luận phủ định → can't be."
+     ],
+     [
+      "Take an umbrella. It ___ rain later.",
+      [
+       "might",
+       "must",
+       "can't",
+       "mustn't"
+      ],
+      0,
+      "Khả năng → might."
+     ]
+    ]
+   },
+   "pr": [
+    "Role-play: complain to a hotel about a problem with your room.",
+    "Role-play: you work at a shop. Calm down an angry customer.",
+    "Describe a problem you had with a service and how it was solved.",
+    "Look at this situation and guess: your colleague hasn't replied all day. What might have happened?",
+    "Give tips on how to complain politely but effectively.",
+    "Should companies always do what customers want? Give your opinion."
+   ]
   }
  ]
 }
