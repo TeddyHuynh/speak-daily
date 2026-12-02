@@ -16,8 +16,48 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietn
 button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 button:focus-visible,textarea:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
 button[disabled]{opacity:.4;cursor:default}
-.app{max-width:520px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;background:var(--bg)}
-@media(min-width:560px){.app{border-inline:1px solid #1d2028}}
+.shell{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100dvh}
+.side{position:sticky;top:0;height:100dvh;border-right:1px solid var(--card2);background:var(--pan);padding:26px 16px 20px;display:flex;flex-direction:column;gap:4px}
+.side .logo{padding:0 10px 22px;font-size:20px}
+.side nav button{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border-radius:14px;border:0;background:none;color:var(--mut);font-weight:600;font-size:15px;text-align:left}
+.side nav button:hover{background:var(--card)}
+.side nav button.on{background:var(--card);color:var(--lime)}
+.side .foot{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding:16px 6px 0;border-top:1px solid var(--card2)}
+.side .foot .pill{justify-content:flex-start}
+.main{min-width:0}
+.mtop{display:none}
+.page{padding:36px clamp(20px,4vw,56px) 56px;max-width:1240px}
+.page.narrow{max-width:900px}
+.hello{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.hello h1{font-size:clamp(28px,3vw,38px);margin:0}
+.dash{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start}
+.dash .col{display:flex;flex-direction:column;gap:18px}
+.hero{padding:30px}.hero h1{font-size:clamp(30px,3.4vw,44px);margin:14px 0 8px}
+.stats4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid2>.card{margin:0}
+.qopts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}.qopts .opt{margin:0}
+.lesson{display:grid;grid-template-columns:minmax(0,1fr) 340px;height:100dvh}
+.lpanel{border-left:1px solid var(--card2);background:var(--pan);padding:24px 20px;overflow-y:auto;display:flex;flex-direction:column;gap:22px}
+.lpanel h3{font-size:13px;text-transform:none;color:var(--mut);font-weight:600;margin:0 0 10px}
+.part{display:flex;align-items:center;gap:12px;padding:10px 0}
+.part s{width:30px;height:30px;border-radius:50%;background:var(--card2);display:grid;place-items:center;text-decoration:none;font-weight:800;font-size:13px;color:var(--mut);flex:none}
+.part.d s{background:var(--lime);color:var(--limeink)}.part.c s{outline:2px solid var(--lime);color:var(--ink)}.part.c b{color:var(--lime)}
+.part b{display:block;font-size:15px}.part span{font-size:13px;color:var(--mut)}
+.plist{display:flex;flex-direction:column;gap:6px}
+.plist div{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:var(--card);font-size:14px}
+.plist div.ok{color:var(--mut)}.plist div.ok i{color:var(--lime)}.plist i{font-style:normal;flex:none;width:16px}
+.chat .ch-top,.chat .prog,.chat .thread,.chat .comp{padding-left:max(24px,calc((100% - 780px)/2));padding-right:max(24px,calc((100% - 780px)/2))}
+.chat .m{max-width:72%}.chat .m .b{font-size:16px}
+.chat .comp .row>.btn{flex:0 1 220px}.chat .comp .row{justify-content:flex-end}
+.onb{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100dvh}
+.onb .l{background:var(--pan);padding:clamp(28px,5vw,72px);display:flex;flex-direction:column;justify-content:center;gap:22px;border-right:1px solid var(--card2)}
+.onb .l h1{font-size:clamp(34px,4.4vw,60px);line-height:1.04;margin:0}
+.onb .r{padding:clamp(28px,5vw,72px);display:flex;flex-direction:column;justify-content:center;max-width:620px}
+.demo{display:flex;flex-direction:column;gap:10px;max-width:460px}
+@media(max-width:1100px){.lesson{grid-template-columns:minmax(0,1fr)}.lpanel{display:none}.dash{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.shell{grid-template-columns:minmax(0,1fr)}.side{display:none}.mtop{display:block}.page{padding:12px 18px 100px}.stats4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.qopts{grid-template-columns:minmax(0,1fr)}.onb{grid-template-columns:minmax(0,1fr)}.chat .m{max-width:86%}.chat .comp .row>.btn{flex:1}.hero{padding:22px}}
+
 .page{flex:1;padding:18px 18px 96px}
 .top{display:flex;align-items:center;gap:10px;padding:18px 18px 6px}
 .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;margin-right:auto}
@@ -49,7 +89,7 @@ h3{font-size:16px;margin:0 0 10px;font-weight:800}
 .stat span{font-size:12px;color:var(--mut)}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--card2);color:var(--mut)}
 .tag.l{background:rgba(198,244,50,.14);color:var(--lime)}
-nav.tabs{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--pan);border-top:1px solid var(--card2);padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--pan);border-top:1px solid var(--card2);padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
 nav.tabs button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:600;color:var(--mut);min-height:52px;justify-content:center}
 nav.tabs button.on{color:var(--lime)}
 .chat{height:100dvh;display:flex;flex-direction:column}
@@ -108,6 +148,8 @@ details{border-top:1px solid var(--card2);padding:10px 0}summary{cursor:pointer;
 #toast.on{transform:translate(-50%,0)}
 .in{animation:in .35s ease both}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.in{animation:none}#toast{transition:none}.thread{scroll-behavior:auto}}
+.heat{max-width:440px}
+@media(min-width:901px){nav.tabs{display:none}}
 </style>
 </head>
 <body>
@@ -223,9 +265,14 @@ function composer(s){
  if(s.k==="rate")return`<div class="scale">${[1,2,3,4,5].map(n=>`<button data-act="conf" data-v="${n}">${n}</button>`).join("")}</div><div class="legend"><span>Rất ngập ngừng</span><span>Trôi chảy</span></div>`;
  return`<button class="btn pri wide" data-act="home">Về trang chủ</button>`}
 function chatView(){const st=L.st,pct=Math.round(L.i/(st.length-1)*100);
- return`<div class="chat"><div class="ch-top"><button class="ib" data-act="exit" aria-label="Về trang chủ">${I.back}</button><div class="av">${L.name[0]}<i></i></div><div class="who"><b>${L.name} · bạn luyện nói</b><span>Tuần ${L.week} · Ngày ${L.dayN} · ${esc(L.w.t)}</span></div><button class="ib" data-act="auto" aria-label="${S.auto?"Tắt":"Bật"} tự đọc">${S.auto?I.vol:I.mute}</button></div>
+ return`<div class="lesson"><div class="chat"><div class="ch-top"><button class="ib" data-act="exit" aria-label="Về trang chủ">${I.back}</button><div class="av">${L.name[0]}<i></i></div><div class="who"><b>${L.name} · bạn luyện nói</b><span>Tuần ${L.week} · Ngày ${L.dayN} · ${esc(L.w.t)}</span></div><button class="ib" data-act="auto" aria-label="${S.auto?"Tắt":"Bật"} tự đọc">${S.auto?I.vol:I.mute}</button></div>
  <div class="prog"><div class="bar"><i style="width:${pct}%"></i></div><span>${pct}%</span></div>
- <div class="thread" id="thread">${st.slice(0,L.i+1).map((s,j)=>msgs(s,j<L.i)).join("")}</div><div class="comp">${composer(st[L.i])}</div></div>`}
+ <div class="thread" id="thread">${st.slice(0,L.i+1).map((s,j)=>msgs(s,j<L.i)).join("")}</div><div class="comp">${composer(st[L.i])}</div></div><aside class="lpanel">${lpanel()}</aside></div>`}
+function lpanel(){const cur=L.st[L.i].k,grp=k=>k==="ph"?1:k==="rp"?2:k==="speak"||k==="rate"?3:k==="end"?4:0,g=grp(cur);
+ const parts=[["Cụm từ",`${L.ph.length} cụm, đọc to ${reps()} lần`],["Đóng vai",`Bạn là vai ${L.me}`],["Nói tự do",`${speakSec()} giây, rồi tự chấm`]].map((p,i)=>`<div class="part ${g>i+1?"d":g===i+1?"c":""}"><s>${g>i+1?I.check:i+1}</s><div><b>${p[0]}</b><span>${p[1]}</span></div></div>`).join("");
+ const ph=L.ph.map((p,i)=>{const ok=(L.reads[i]||0)>=reps();return`<div class="${ok?"ok":""}"><i>${ok?I.check:""}</i><span style="flex:1">${esc(p.en)}</span><button class="pb" data-act="say" data-t="${esc(p.en)}" aria-label="Nghe">${I.play}</button></div>`}).join("");
+ const tip=cur==="rp"?"Đọc to cả câu, bắt chước ngữ điệu của giọng mẫu. Đừng đọc thầm.":cur==="speak"?"Nói chậm cũng được, miễn là không dừng. Nếu bí, dùng lại một cụm từ hôm nay.":"Nghe mẫu trước, sau đó đọc to và rõ từng từ.";
+ return`<div><h3>Tiến trình bài</h3>${parts}</div><div><h3>Cụm từ hôm nay</h3><div class="plist">${ph}</div></div><div class="card" style="padding:16px"><div class="row" style="flex-wrap:nowrap">${I.bulb}<span class="sm">${tip}</span></div></div><div class="stats" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="stat"><b>+${L.xp}</b><span>XP bài này</span></div><div class="stat"><b>${Math.max(1,Math.round((Date.now()-L.t0)/60000))}</b><span>phút</span></div></div>`}
 function advance(){const s=L.st[L.i];L.i=Math.min(L.st.length-1,L.i+1);const n=L.st[L.i];let lines=[];
  if(s.k==="rp"&&s.post)lines=lines.concat(s.post);
  if(n.k==="ph")lines.push(n.p.en);if(n.k==="rp")lines=lines.concat(n.pre);if(n.k==="speak")lines.push(n.q);
@@ -246,31 +293,38 @@ function ttoggle(){if(TM.left===0)TM.left=TM.total;TM.run=!TM.run;clearInterval(
 const view=()=>{const h=location.hash.slice(1);return["today","progress","test","review","settings"].includes(h)?h:"today"};
 const tabs=()=>`<nav class="tabs">${[["today","Hôm nay",I.home],["progress","Tiến độ",I.chart],["test","Test",I.test],["review","Sổ ôn",I.book],["settings","Cài đặt",I.gear]].map(t=>`<button class="${view()===t[0]?"on":""}" data-go="${t[0]}">${t[2]}${t[1]}</button>`).join("")}</nav>`;
 const topbar=()=>`<div class="top"><div class="logo">${I.logo}Speak Daily</div><div class="pill" title="Chuỗi ngày học">${I.fire}${streak()}</div><div class="pill" title="Điểm kinh nghiệm">${I.star}${S.xp} XP</div></div>`;
+const NAV=[["today","Hôm nay",I.home],["progress","Tiến độ",I.chart],["test","Test tuần",I.test],["review","Sổ ôn",I.book],["settings","Cài đặt",I.gear]];
+const side=()=>`<div class="logo">${I.logo}Speak Daily</div><nav aria-label="Điều hướng">${NAV.map(t=>`<button class="${view()===t[0]?"on":""}" data-go="${t[0]}">${t[2]}${t[1]}</button>`).join("")}</nav><div class="foot"><div class="pill">${I.fire}${streak()} ngày liên tiếp</div><div class="pill">${I.star}${S.xp} XP</div><div class="sm mut" style="padding:4px 6px">Mức ${TIERS[S.tier-1]} · Tuần ${S.week}</div></div>`;
 function render(){const a=$("#app"),v=view();
  if(!S.onb){a.innerHTML=onb();return}
- if(v==="today"&&L&&CH){a.innerHTML=chatView();const th=$("#thread");if(th){th.style.scrollBehavior="auto";th.scrollTop=th.scrollHeight;th.style.scrollBehavior=""}tdraw();return}
- if(v==="test"&&T){a.innerHTML=`<div class="page">${test()}</div>`;tdraw();return}
- a.innerHTML=topbar()+`<div class="page">${v==="today"?home():v==="progress"?progress():v==="test"?test():v==="review"?review():settings()}</div>`+tabs()}
+ let main,full=false;
+ if(v==="today"&&L&&CH){main=chatView();full=true}
+ else if(v==="test"&&T){main=`<div class="page narrow">${test()}</div>`;full=true}
+ else main=`<div class="mtop">${topbar()}</div><div class="page ${v==="test"||v==="settings"||v==="review"?"narrow":""}">${v==="today"?home():v==="progress"?progress():v==="test"?test():v==="review"?review():settings()}</div>`;
+ a.innerHTML=`<div class="shell"><aside class="side">${side()}</aside><main class="main">${main}</main>${full?"":tabs()}</div>`;
+ const th=$("#thread");if(th){th.style.scrollBehavior="auto";th.scrollTop=th.scrollHeight;th.style.scrollBehavior=""}tdraw()}
 
-function onb(){return`<div class="page in" style="padding-bottom:28px">${topbar().replace(/<div class="pill"[\s\S]*$/,"</div>")}
-<div class="card sec"><div class="row" style="flex-wrap:nowrap"><div class="av lg">M<i></i></div><div><b>Mia · bạn luyện nói</b><div class="sm mut">Mỗi ngày một cuộc trò chuyện 15 phút</div></div></div>
-<h1 style="margin-top:16px">Nói tiếng Anh mỗi ngày, như đang nhắn tin</h1><p class="mut" style="margin:0">Học cụm từ, đóng vai hội thoại, nói tự do có bấm giờ. Cuối tuần test, app tự điều chỉnh độ khó.</p></div>
-<h3 class="sec">Bạn đang nói tiếng Anh ở mức nào?</h3><div class="tiers">${[["Mới bắt đầu nói","Hiểu câu đơn giản nhưng ngại mở miệng."],["Nói được câu ngắn","Giao tiếp cơ bản, hay ngập ngừng."],["Khá, muốn trôi chảy","Nói được, muốn tự nhiên và lâu hơn."]].map((t,i)=>`<button class="tier ${O.tier===i+1?"on":""}" data-act="otier" data-v="${i+1}"><b>${t[0]}</b><span class="sm mut">${t[1]}</span></button>`).join("")}</div>
-<h3 class="sec">Mục tiêu mỗi ngày</h3><div class="scale" style="grid-template-columns:repeat(4,minmax(0,1fr))">${[10,15,20,30].map(g=>`<button class="${O.goal===g?"on":""}" data-act="ogoal" data-v="${g}" style="font-size:15px">${g} phút</button>`).join("")}</div>
-<button class="btn pri wide sec" data-act="ostart" style="margin-top:22px">Bắt đầu ngày 1</button></div>`}
+function onb(){return`<div class="onb"><div class="l"><div class="logo">${I.logo}Speak Daily</div><h1>Nói tiếng Anh mỗi ngày, như đang nhắn tin.</h1><p class="mut" style="margin:0;font-size:18px;max-width:46ch">Mỗi ngày 15 phút trò chuyện với bạn luyện nói: học cụm từ, đóng vai hội thoại, nói tự do có bấm giờ. Cuối tuần test, web tự điều chỉnh độ khó.</p>
+<div class="demo" aria-hidden="true"><div class="m"><div class="b">Hi there! Are you ready to order?</div></div><div class="m me" style="align-self:flex-end"><div class="b">Almost. What do you recommend?</div></div><div class="xp">${I.check}+5 XP</div></div></div>
+<div class="r"><h2>Bắt đầu lộ trình của bạn</h2><h3 class="sec">Bạn đang nói tiếng Anh ở mức nào?</h3><div class="tiers">${[["Mới bắt đầu nói","Hiểu câu đơn giản nhưng ngại mở miệng."],["Nói được câu ngắn","Giao tiếp cơ bản, hay ngập ngừng."],["Khá, muốn trôi chảy","Nói được, muốn tự nhiên và lâu hơn."]].map((t,i)=>`<button class="tier ${O.tier===i+1?"on":""}" data-act="otier" data-v="${i+1}"><b>${t[0]}</b><span class="sm mut">${t[1]}</span></button>`).join("")}</div>
+<h3 class="sec" style="margin-top:22px">Mục tiêu mỗi ngày</h3><div class="scale" style="grid-template-columns:repeat(4,minmax(0,1fr))">${[10,15,20,30].map(g=>`<button class="${O.goal===g?"on":""}" data-act="ogoal" data-v="${g}" style="font-size:15px">${g} phút</button>`).join("")}</div>
+<button class="btn pri wide" data-act="ostart" style="margin-top:26px">Bắt đầu ngày 1</button></div></div>`}
 
+function greet(){const h=new Date().getHours();return h<4?"Chào buổi tối!":h<11?"Chào buổi sáng!":h<14?"Chào buổi trưa!":h<18?"Chào buổi chiều!":"Chào buổi tối!"}
 function home(){const w=WD(S.week),name=partner(S.week),lt=S.log[today()],m=(lt||{}).m||0;
  let hero;
  if(!w)hero=waitCard();
- else if(S.day>6)hero=`<div class="card in"><span class="tag l">Xong 6/6 bài tuần ${S.week}</span><h1>Đến giờ test tuần rồi!</h1><p class="mut" style="margin:0 0 16px">10 câu trắc nghiệm và 2 đề nói có bấm giờ, khoảng 10 phút. Kết quả quyết định độ khó tuần sau.</p><button class="btn pri wide" data-go="test">Làm test tuần ${S.week}</button></div>`;
+ else if(S.day>6)hero=`<div class="card hero in"><span class="tag l">Xong 6/6 bài tuần ${S.week}</span><h1>Đến giờ test tuần rồi!</h1><p class="mut" style="margin:0 0 20px;max-width:56ch">10 câu trắc nghiệm và 2 đề nói có bấm giờ, khoảng 10 phút. Kết quả quyết định độ khó tuần sau.</p><button class="btn pri" style="min-width:240px;min-height:56px" data-go="test">Làm test tuần ${S.week}</button></div>`;
  else{const doneToday=lt&&lt.n>0;hero=`<div class="card hero in"><div class="row" style="flex-wrap:nowrap"><div class="av lg">${name[0]}<i></i></div><div><b>${name} · bạn luyện nói</b><div class="sm mut">Tuần ${S.week} · Ngày ${S.day}/6 · Mức ${TIERS[S.tier-1]}</div></div></div>
- <h1>${esc(w.t)}</h1><p class="mut" style="margin:0">${doneToday?(justDone?"Bạn vừa xong bài hôm nay. Giỏi lắm!":"Hôm nay bạn đã học rồi. Muốn luyện thêm thì học tiếp bài sau."):`${name} đang chờ bạn luyện nói về “${esc(w.e)}”.`}</p>
- <div class="sec"><div class="row sm" style="justify-content:space-between"><span>Mục tiêu hôm nay</span><span class="mut">${m}/${S.goal} phút</span></div><div class="bar" style="margin-top:6px"><i style="width:${Math.min(100,m/S.goal*100)}%"></i></div></div>
- <button class="btn ${doneToday?"ghost":"pri"} wide sec" data-act="start">${L?"Tiếp tục cuộc trò chuyện":doneToday?`Học tiếp ngày ${S.day}`:"Bắt đầu trò chuyện"}</button></div>`}
+ <h1>${esc(w.t)}</h1><p class="mut" style="margin:0;max-width:56ch">${doneToday?(justDone?"Bạn vừa xong bài hôm nay. Giỏi lắm!":"Hôm nay bạn đã học rồi. Muốn luyện thêm thì học tiếp bài sau."):`${name} đang chờ bạn luyện nói về “${esc(w.e)}”: học ${phrasesFor().length} cụm từ, đóng vai hội thoại và nói tự do ${speakSec()} giây.`}</p>
+ <div class="sec" style="max-width:520px;margin-top:22px"><div class="row sm" style="justify-content:space-between"><span>Mục tiêu hôm nay</span><span class="mut">${m}/${S.goal} phút</span></div><div class="bar" style="margin-top:6px"><i style="width:${Math.min(100,m/S.goal*100)}%"></i></div></div>
+ <button class="btn ${doneToday?"ghost":"pri"}" style="min-width:260px;min-height:56px;font-size:17px;margin-top:22px" data-act="start">${L?"Tiếp tục cuộc trò chuyện":doneToday?`Học tiếp ngày ${S.day}`:"Bắt đầu trò chuyện"}</button></div>`}
  const days=[1,2,3,4,5,6].map(d=>`<div><s class="${d<S.day?"d":d===S.day?"c":""}">${d<S.day?I.check:d}</s>N${d}</div>`).join("")+`<div><s class="${S.day>6?"c":""}">T</s>Test</div>`;
- return`${hero}<div class="card sec"><h3 style="margin:0">Tuần ${S.week} của bạn</h3><div class="week">${days}</div></div>
- <div class="stats sec"><div class="stat"><b>${totalMin()}</b><span>phút đã nói</span></div><div class="stat"><b>${totalLessons()}</b><span>bài đã học</span></div><div class="stat"><b>${S.weak.length}</b><span>cụm cần ôn</span></div></div>
- ${S.weak.length?`<button class="card sec" data-go="review" style="width:100%;text-align:left;border:0;display:flex;gap:12px;align-items:center">${I.bulb}<span style="flex:1"><b>Sổ ôn có ${S.weak.length} cụm</b><br><span class="sm mut">Các cụm này sẽ được xen vào bài hằng ngày.</span></span></button>`:""}`}
+ const next=[1,2,3].map(k=>S.week+k).map(n=>`<div class="li" style="background:var(--card2)"><div><span class="sm mut">Tuần ${n}</span><br><b>${esc(topicFor(n)[0])}</b></div></div>`).join("");
+ return`<div class="hello"><div><div class="mut sm">${new Date().toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"long"})}</div><h1>${greet()}</h1></div></div>
+ <div class="dash">${hero}<div class="col"><div class="card"><h3 style="margin:0">Tuần ${S.week} của bạn</h3><div class="week">${days}</div></div><div class="card"><h3>Sắp tới</h3><div class="list">${next}</div></div></div></div>
+ <div class="stats4"><div class="stat"><b>${streak()}</b><span>ngày liên tiếp</span></div><div class="stat"><b>${totalMin()}</b><span>phút đã nói</span></div><div class="stat"><b>${totalLessons()}</b><span>bài đã học</span></div><div class="stat"><b>${S.weak.length}</b><span>cụm cần ôn</span></div></div>
+ ${S.weak.length?`<button class="card sec" data-go="review" style="width:100%;text-align:left;border:0;display:flex;gap:12px;align-items:center;margin-top:18px">${I.bulb}<span style="flex:1"><b>Sổ ôn có ${S.weak.length} cụm</b><br><span class="sm mut">Các cụm này sẽ được xen vào bài hằng ngày.</span></span></button>`:""}`}
 function waitCard(){const n=S.week,tp=topicFor(n);if(!loaded)return`<div class="card"><h2>Đang tải bài học…</h2></div>`;
  return`<div class="card in"><span class="tag l">Tuần ${n} · đang chuẩn bị</span><h1>Bộ từ vựng tuần ${n} sắp có</h1><p class="mut" style="margin:0 0 16px">Bạn đã học hết các cụm từ hiện có, giỏi quá! Bộ mới về “${esc(tp[0])}” sẽ được cập nhật sớm. Trong lúc chờ, học một tuần ôn tập để giữ chuỗi ngày nhé.</p><button class="btn pri wide" data-act="genfb">Học tuần ôn tập</button></div>`}
 function genFallback(){const n=S.week,src=W[(n-1)%W.length];S.gen[n]={t:"Ôn tập: "+src.t,e:"Review: "+src.e,ph:src.ph,dl:src.dl,pr:src.pr};save()}
@@ -287,7 +341,7 @@ function test(){if(R)return result();if(!WD(S.week))return waitCard();
  <div class="list sec sm"><div class="li"><b style="color:var(--lime)">≥ 80</b><div>Lên mức khó hơn, nói lâu hơn</div></div><div class="li"><b>60–79</b><div>Giữ mức, cụm sai vào Sổ ôn</div></div><div class="li"><b style="color:var(--bad)">&lt; 60</b><div>Ôn lại tuần với mức nhẹ hơn</div></div></div>
  <div class="row sec">${done<6?`<button class="btn ghost" data-act="tstart">Vẫn làm test sớm</button><button class="btn pri" data-go="today">Học ngày ${S.day}</button>`:`<button class="btn pri wide" data-act="tstart">Bắt đầu test</button>`}</div></div>`}
  const head=`<div class="row" style="flex-wrap:nowrap;margin-bottom:12px"><button class="ib" data-act="tquit" aria-label="Thoát test">${I.back}</button><div style="flex:1"><b>Test tuần ${S.week}</b><div class="sm mut">${T.part===0?"Phần 1 · Cụm từ":"Phần 2 · Nói "+(T.ci+1)+"/2"}</div></div></div>`;
- if(T.part===0){const n=Object.keys(T.ans).length;return head+`<div class="bar"><i style="width:${n*10}%"></i></div>${T.qs.map((q,i)=>`<div class="q"><div class="sm mut">${q.k==="a"?"Câu này nói thế nào bằng tiếng Anh?":"Điền từ còn thiếu"}</div><div class="qt">${i+1}. ${esc(q.q)}</div>${q.k==="b"?`<div class="sm mut">${esc(q.hint)}</div>`:""}${q.opts.map(o=>`<button class="opt ${T.ans[i]===o?"on":""}" data-act="ans" data-q="${i}" data-t="${esc(o)}">${esc(o)}</button>`).join("")}</div>`).join("")}<button class="btn pri wide sec" data-act="tpart" ${n<10?"disabled":""}>${n<10?"Còn "+(10-n)+" câu":"Sang phần nói"}</button>`}
+ if(T.part===0){const n=Object.keys(T.ans).length;return head+`<div class="bar"><i style="width:${n*10}%"></i></div>${T.qs.map((q,i)=>`<div class="q"><div class="sm mut">${q.k==="a"?"Câu này nói thế nào bằng tiếng Anh?":"Điền từ còn thiếu"}</div><div class="qt">${i+1}. ${esc(q.q)}</div>${q.k==="b"?`<div class="sm mut">${esc(q.hint)}</div>`:""}<div class="qopts">${q.opts.map(o=>`<button class="opt ${T.ans[i]===o?"on":""}" data-act="ans" data-q="${i}" data-t="${esc(o)}">${esc(o)}</button>`).join("")}</div></div>`).join("")}<button class="btn pri wide sec" data-act="tpart" ${n<10?"disabled":""}>${n<10?"Còn "+(10-n)+" câu":"Sang phần nói"}</button>`}
  const c=T.C[T.ci];return head+`<div class="card"><span class="tag l">Đề nói ${T.ci+1}</span><div style="font-size:20px;font-weight:800;line-height:1.3;margin-top:10px">${esc(c.p)}</div><div class="row sec"><button class="btn" data-act="say" data-t="${esc(c.p)}">${I.vol}Nghe đề</button></div></div>
  <div class="card sec"><div class="tm"><div class="ring"><svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="40" fill="none" stroke="#23272f" stroke-width="8"/><circle id="tarc" cx="46" cy="46" r="40" fill="none" stroke="#c6f432" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.3"/></svg><b id="tnum"></b></div><div class="row"><button class="btn pri" id="tbtn" data-act="ttog"></button><button class="btn ghost" data-act="treset">Đặt lại</button></div></div></div>
  ${RUB.map((r,j)=>`<div class="sec"><div style="font-weight:600;margin-bottom:8px">${r}</div><div class="scale">${[1,2,3,4,5].map(n=>`<button class="${c.r[j]===n?"on":""}" data-act="rub" data-j="${j}" data-v="${n}">${n}</button>`).join("")}</div></div>`).join("")}
@@ -311,12 +365,12 @@ function result(){const r=R,lab={up:"Lên mức",keep:"Giữ mức",repeat:"Ôn 
 function progress(){const last=S.tests[S.tests.length-1],cells=[],d=new Date();d.setDate(d.getDate()-55);
  for(let i=0;i<56;i++){const k=dk(d),m=(S.log[k]||{}).m||0;cells.push(`<s class="${m?m>=S.goal?"l3":m>=S.goal/2?"l2":"l1":""} ${k===today()?"t":""}" title="${k}: ${m} phút"></s>`);d.setDate(d.getDate()+1)}
  const confs=Object.keys(S.log).sort().slice(-10).map(k=>{const c=S.log[k].c||[];return c.length?[k.slice(5),c.reduce((a,b)=>a+b,0)/c.length]:null}).filter(Boolean),ts=S.tests.slice(-8);
- return`<h1 class="in">Tiến độ của bạn</h1><div class="stats sec"><div class="stat"><b>${streak()}</b><span>ngày liên tiếp</span></div><div class="stat"><b>${totalMin()}</b><span>phút đã nói</span></div><div class="stat"><b>${last?last.score:"–"}</b><span>test gần nhất</span></div></div>
- <div class="card sec"><h3>8 tuần gần nhất</h3><div class="heat">${cells.join("")}</div><p class="sm mut" style="margin:10px 0 0">Ô sáng nhất: đạt mục tiêu ${S.goal} phút. Viền cam: hôm nay.</p></div>
- <div class="card sec"><h3>Điểm test theo tuần</h3>${ts.length?`<div class="bars">${ts.map(t=>`<div><b>${t.score}</b><i class="${t.score<60?"lo":t.score<80?"mid":""}" style="height:${t.score}%"></i></div>`).join("")}</div><div class="blabels">${ts.map(t=>`<span>T${t.week}</span>`).join("")}</div>`:`<p class="mut" style="margin:0">Chưa có bài test. Học 6 bài trong tuần để mở bài test đầu tiên.</p>`}</div>
- <div class="card sec"><h3>Độ tự tin khi nói</h3>${confs.length?`<div class="bars" style="height:120px">${confs.map(c=>`<div><b>${c[1].toFixed(1)}</b><i style="height:${c[1]*20}%"></i></div>`).join("")}</div><div class="blabels">${confs.map(c=>`<span>${c[0]}</span>`).join("")}</div>`:`<p class="mut" style="margin:0">Sẽ hiện sau bài học đầu tiên.</p>`}</div>
- <div class="card sec"><h3>Lộ trình</h3><div class="map">${Array.from({length:Math.max(8,S.week+2)},(_,i)=>i+1).map(n=>`<div class="wk ${n===S.week?"cur":n<S.week?"dn":""}"><b>Tuần ${n}${n<S.week?" · xong":n===S.week?" · đang học":""}</b>${esc(topicFor(n)[0])}</div>`).join("")}</div></div>
- <div class="card sec"><h3>Lịch sử điều chỉnh</h3>${S.hist.length?`<div class="list">${S.hist.slice(0,10).map(h=>`<div class="li" style="background:var(--card2)"><div><span class="sm mut">${esc(h.date)}</span><br>${esc(h.txt)}</div></div>`).join("")}</div>`:`<p class="mut" style="margin:0">Mỗi lần làm test, app ghi lại quyết định tăng, giữ hay giảm mức ở đây.</p>`}</div>`}
+ return`<h1 class="in">Tiến độ của bạn</h1><div class="stats4"><div class="stat"><b>${streak()}</b><span>ngày liên tiếp</span></div><div class="stat"><b>${totalMin()}</b><span>phút đã nói</span></div><div class="stat"><b>${last?last.score:"–"}</b><span>test gần nhất</span></div><div class="stat"><b>${S.xp}</b><span>XP</span></div></div>
+ <div class="grid2 sec"><div class="card"><h3>8 tuần gần nhất</h3><div class="heat">${cells.join("")}</div><p class="sm mut" style="margin:10px 0 0">Ô sáng nhất: đạt mục tiêu ${S.goal} phút. Viền cam: hôm nay.</p></div>
+ <div class="card"><h3>Điểm test theo tuần</h3>${ts.length?`<div class="bars">${ts.map(t=>`<div><b>${t.score}</b><i class="${t.score<60?"lo":t.score<80?"mid":""}" style="height:${t.score}%"></i></div>`).join("")}</div><div class="blabels">${ts.map(t=>`<span>T${t.week}</span>`).join("")}</div>`:`<p class="mut" style="margin:0">Chưa có bài test. Học 6 bài trong tuần để mở bài test đầu tiên.</p>`}</div>
+ <div class="card"><h3>Độ tự tin khi nói</h3>${confs.length?`<div class="bars" style="height:120px">${confs.map(c=>`<div><b>${c[1].toFixed(1)}</b><i style="height:${c[1]*20}%"></i></div>`).join("")}</div><div class="blabels">${confs.map(c=>`<span>${c[0]}</span>`).join("")}</div>`:`<p class="mut" style="margin:0">Sẽ hiện sau bài học đầu tiên.</p>`}</div>
+ <div class="card"><h3>Lộ trình</h3><div class="map">${Array.from({length:Math.max(8,S.week+2)},(_,i)=>i+1).map(n=>`<div class="wk ${n===S.week?"cur":n<S.week?"dn":""}"><b>Tuần ${n}${n<S.week?" · xong":n===S.week?" · đang học":""}</b>${esc(topicFor(n)[0])}</div>`).join("")}</div></div>
+ </div><div class="card sec"><h3>Lịch sử điều chỉnh</h3>${S.hist.length?`<div class="list">${S.hist.slice(0,10).map(h=>`<div class="li" style="background:var(--card2)"><div><span class="sm mut">${esc(h.date)}</span><br>${esc(h.txt)}</div></div>`).join("")}</div>`:`<p class="mut" style="margin:0">Mỗi lần làm test, app ghi lại quyết định tăng, giữ hay giảm mức ở đây.</p>`}</div>`}
 
 function review(){const weak=S.weak.map(phr).filter(Boolean),learned=[];for(let n=1;n<=S.week;n++)if(WD(n))learned.push(n);
  return`<h1 class="in">Sổ ôn</h1><p class="mut" style="margin-top:0">Cụm trả lời sai trong test được đưa vào đây và xen vào bài hằng ngày.</p>
