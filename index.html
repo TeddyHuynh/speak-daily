@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speak Daily</title>
+<meta name="description" content="Tự học nói tiếng Anh mỗi ngày: bài nói 15 phút, test cuối tuần, tự điều chỉnh độ khó.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly coach, energetic but calm; one task at a time.
+   IDEA: a pocket conversation deck — each day is one speech-bubble card you work through.
+   PICTURE: the live lesson card (speech bubble) with stepper, phrases, dialogue and speaking timer.
+   COLOUR and TYPE: deep teal field, mint support, coral accent; Be Vietnam Pro throughout.
+   LAYOUT: teal header band with today status, then one wide working card; tabs for progress, test, review. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1110);--card:light-dark(#ffffff,#121b19);--soft:light-dark(#f1f5f3,#18221f);
+--ink:light-dark(#11201d,#e8f0ed);--mut:light-dark(#566864,#93a6a1);--line:light-dark(#dfe6e3,#263330);
+--teal:light-dark(#0e3b36,#0a2724);--mint:light-dark(#c8eedb,#1d4a3e);--mintink:light-dark(#0e3b36,#c8eedb);
+--cor:#ff6a3d;--corink:light-dark(#c2401a,#ff8a63);--cor2:light-dark(#fff0ea,#3a1c12);--bad:light-dark(#c0362c,#ff7b70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--cor);outline-offset:2px}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header{background:var(--teal);color:#f2fbf7;padding-bottom:64px}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;background:none;border:0;color:#cfe7de;padding:10px 14px;border-radius:999px;min-height:44px;font-weight:600;font-size:15px}
+nav button.on{background:#f2fbf7;color:#0e3b36}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-top:28px}
+.hero h1{font-size:clamp(28px,4.4vw,46px);line-height:1.05;margin:6px 0 8px;text-wrap:balance;font-weight:800}
+.hero p{margin:0;color:#bfdcd2;max-width:60ch}
+.kick{font-size:14px;color:#9fd7c2;font-weight:600}
+.stat{display:flex;gap:18px;align-items:center}
+.ring{position:relative;width:96px;height:96px}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:13px;line-height:1.2;font-weight:500}
+.ring b span{display:block;font-size:22px;font-weight:800}
+.streak{text-align:center}.streak span{display:block;font-size:40px;font-weight:800;line-height:1;color:var(--cor)}.streak small{font-size:13px;color:#bfdcd2}
+main{margin-top:-48px;padding:0 max(5vw,16px) 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,32px);box-shadow:0 18px 40px -24px rgba(14,59,54,.45)}
+.bubble{position:relative}
+.bubble::after{content:"";position:absolute;left:44px;bottom:-14px;width:28px;height:28px;background:var(--card);border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg);border-radius:0 0 6px 0}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.steps button{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:8px 14px;min-height:44px;font-size:14px;font-weight:600;color:var(--mut)}
+.steps button i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--line);font-size:12px;color:var(--ink)}
+.steps button.on{background:var(--teal);color:#fff;border-color:var(--teal)}.steps button.on i{background:var(--cor);color:#fff}
+.steps button.ok i{background:var(--mint);color:var(--mintink)}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.15;margin:0 0 6px;text-wrap:balance}
+h3{font-size:18px;margin:0 0 10px}
+.mut{color:var(--mut)}.sm{font-size:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.ph{border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--card)}
+.ph.done{border-color:var(--mint);background:light-dark(#f3fbf7,#132722)}
+.ph .en{font-size:19px;font-weight:600;line-height:1.3}
+.ph .vi{color:var(--mut);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--cor2);color:var(--corink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--soft);font-weight:600;font-size:15px}
+.btn.pri{background:var(--cor);border-color:var(--cor);color:#fff}
+.btn.dark{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn.sm{min-height:40px;padding:6px 12px;font-size:14px}
+.btn[disabled]{opacity:.45;cursor:default}
+.icon{width:18px;height:18px;flex:none}
+.dots{display:flex;gap:5px}.dots s{width:10px;height:10px;border-radius:50%;background:var(--line)}.dots s.f{background:var(--cor)}
+.dl{display:flex;flex-direction:column;gap:8px}
+.ln{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--soft)}
+.ln.b{background:light-dark(#eef8f3,#152a24)}
+.ln .who{font-weight:800;font-size:13px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff}
+.ln.b .who{background:var(--cor)}
+.ln .tx.hid{filter:blur(6px);user-select:none}
+.ln.ok{outline:2px solid var(--mint)}
+.speak{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+.prompt{font-size:clamp(22px,2.8vw,30px);font-weight:700;line-height:1.25;text-wrap:balance;margin:8px 0 14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{font-size:14px;padding:6px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.timer{display:grid;justify-items:center;gap:12px}
+.tring{position:relative;width:200px;height:200px}.tring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.tring b{position:absolute;inset:0;display:grid;place-items:center;font-size:44px;font-weight:800;font-variant-numeric:tabular-nums}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:none;text-align:left;width:100%;min-height:44px}
+.chk i{flex:none;width:22px;height:22px;border-radius:6px;border:2px solid var(--mut);display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff;margin-top:1px}
+.chk.on i{background:var(--teal);border-color:var(--teal)}
+.scale{display:flex;gap:8px;flex-wrap:wrap}
+.scale button{width:52px;height:52px;border-radius:14px;border:1px solid var(--line);background:var(--soft);font-weight:800;font-size:18px}
+.scale button.on{background:var(--cor);border-color:var(--cor);color:#fff}
+.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin-bottom:18px}
+.kpi{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}
+.kpi b{display:block;font-size:clamp(28px,4vw,40px);line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums}
+.kpi small{color:var(--mut);font-size:14px}
+.sec{margin-top:18px}
+.heat{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;gap:5px;max-width:420px}
+.heat s{aspect-ratio:1;border-radius:4px;background:var(--soft);border:1px solid var(--line)}
+.heat s.l1{background:light-dark(#e3f5ec,#173a31)}.heat s.l2{background:light-dark(#9fdcc0,#2c6b58)}.heat s.l3{background:var(--teal);border-color:var(--teal)}
+:root[data-theme=dark] .heat s.l3,.heat s.l3{background:light-dark(#0e3b36,#5fd0a8)}
+.heat s.t{outline:2px solid var(--cor)}
+.bars{display:flex;align-items:flex-end;gap:10px;height:180px;padding-top:20px;border-bottom:1px solid var(--line)}
+.bars div{flex:1;max-width:56px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px;font-size:13px}
+.bars i{display:block;width:100%;border-radius:8px 8px 0 0;background:var(--teal)}
+.bars i.lo{background:var(--bad)}.bars i.hi{background:var(--cor)}
+.bars em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums}
+.blabels{display:flex;gap:10px}.blabels span{flex:1;max-width:56px;text-align:center;font-size:12px;color:var(--mut)}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.wk{border:1px solid var(--line);border-radius:14px;padding:12px;font-size:14px}
+.wk b{display:block;font-size:13px;color:var(--mut)}
+.wk.cur{border:2px solid var(--cor)}.wk.dn{background:light-dark(#f3fbf7,#132722)}
+.hist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.hist li{padding:12px 14px;border-radius:12px;background:var(--soft);font-size:15px}
+.opt{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);min-height:48px;margin-top:8px;font-size:16px}
+.opt.on{border:2px solid var(--teal);background:light-dark(#eef8f3,#152a24)}
+.q{padding:16px 0;border-bottom:1px solid var(--line)}
+.q .qt{font-weight:600;font-size:17px}
+.bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden}.bar i{display:block;height:100%;background:var(--teal);border-radius:99px}
+.big{font-size:clamp(56px,9vw,96px);font-weight:800;line-height:1;color:var(--cor)}
+.decision{border-radius:16px;padding:18px;background:var(--cor2);margin-top:16px}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.tier{text-align:left;padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--card);min-height:44px}
+.tier.on{border:2px solid var(--cor);background:var(--cor2)}
+.tier b{display:block;font-size:17px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-size:15px;transition:transform .3s;z-index:9;max-width:90vw}
+#toast.on{transform:translateX(-50%)}
+.sync{font-size:13px;color:#bfdcd2}
+.modal{border-radius:16px;border:2px solid var(--bad);padding:16px;margin-top:12px}
+.pop{animation:pop .5s ease}@keyframes pulse{from{opacity:.35}to{opacity:1}}@keyframes pop{0%{transform:scale(.96);opacity:0}100%{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.pop{animation:none}#toast{transition:none}}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}.speak{grid-template-columns:minmax(0,1fr)}.bubble::after{display:none}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div class="logo"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 8a6 6 0 0 1 6-6h14a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H14l-7 6v-6.3A6 6 0 0 1 4 18Z" fill="#ff6a3d"/><path d="M11 11h12M11 16h8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>Speak Daily</div>
+   <nav id="nav" aria-label="Điều hướng">
+    <button data-go="today">Hôm nay</button><button data-go="progress">Tiến độ</button><button data-go="test">Test tuần</button><button data-go="review">Sổ ôn</button><button data-go="settings">Cài đặt</button>
+   </nav>
+  </div>
+  <div class="hero">
+   <div><div class="kick" id="hk">Lộ trình nói tiếng Anh 8 tuần</div><h1 id="ht">Nói tiếng Anh mỗi ngày, 15 phút</h1><p id="hp">Mỗi ngày một bài nói ngắn. Cuối tuần test, app tự điều chỉnh độ khó.</p><div class="sync" id="sync"></div></div>
+   <div class="stat" id="hs"></div>
+  </div>
+ </div>
+</header>
+<main><div class="wrap" id="app"></div></main>
+<div id="toast" role="status"></div>
+<script>
+{
+const W=[
+{t:"Giới thiệu & small talk",e:"Introductions & small talk",ph:[["Nice to meet you. I'm Minh.","Rất vui được gặp bạn. Mình là Minh."],["What do you do for a living?","Bạn làm nghề gì?"],["I work in marketing.","Mình làm trong ngành marketing."],["Where are you from originally?","Quê gốc bạn ở đâu?"],["I grew up in a small town in the south.","Mình lớn lên ở một thị trấn nhỏ miền Nam."],["How long have you lived here?","Bạn sống ở đây bao lâu rồi?"],["What do you do in your free time?","Lúc rảnh bạn hay làm gì?"],["I'm really into photography.","Mình rất mê chụp ảnh."],["That sounds really interesting!","Nghe thú vị thật đấy!"],["It was great talking to you.","Nói chuyện với bạn vui lắm."]],
+dl:[["A","Hi, I don't think we've met. I'm Lan."],["B","Nice to meet you, Lan. I'm Ben."],["A","So what do you do for a living, Ben?"],["B","I work in marketing. How about you?"],["A","I'm a designer. What do you do in your free time?"],["B","I'm really into photography. It was great talking to you!"]],
+pr:["Introduce yourself: your name, your job and where you live.","Describe where you grew up and what you liked about it.","Talk about your job: what do you do on a normal day?","Talk about a hobby you love and why you love it.","You meet a new colleague. Start small talk and ask three questions.","Introduce a friend or family member to someone new."]},
+{t:"Thói quen hằng ngày",e:"Daily routine",ph:[["I usually get up around 6:30.","Mình thường dậy khoảng 6 giờ 30."],["The first thing I do is make coffee.","Việc đầu tiên mình làm là pha cà phê."],["I commute to work by motorbike.","Mình đi làm bằng xe máy."],["It takes about thirty minutes.","Mất khoảng ba mươi phút."],["I'm definitely a morning person.","Mình đúng kiểu người hợp buổi sáng."],["I try to work out three times a week.","Mình cố tập thể dục ba lần một tuần."],["On weekends, I like to sleep in.","Cuối tuần mình thích ngủ nướng."],["Sorry, I'm running a bit late.","Xin lỗi, mình đang bị trễ một chút."],["I usually wind down by reading.","Mình thường thư giãn bằng cách đọc sách."],["What does a typical day look like for you?","Một ngày bình thường của bạn thế nào?"]],
+dl:[["A","What does a typical day look like for you?"],["B","I usually get up around 6:30 and make coffee."],["A","Wow, you're a morning person! How do you get to work?"],["B","I commute by motorbike. It takes about thirty minutes."],["A","And what about the evening?"],["B","I usually wind down by reading. On weekends, I like to sleep in."]],
+pr:["Describe your morning routine step by step.","Describe your commute: how you travel, how long it takes, what you do on the way.","Compare your weekdays and your weekends.","Talk about a habit you want to build and why.","Describe a busy day you had recently.","Describe your ideal day from morning to night."]},
+{t:"Ăn uống & gọi món",e:"Food & eating out",ph:[["Could I see the menu, please?","Cho mình xem thực đơn được không?"],["What do you recommend?","Bạn gợi ý món nào?"],["I'll have the grilled chicken.","Mình gọi món gà nướng."],["Could I get that without onions?","Cho mình món đó không có hành nhé?"],["Is this dish very spicy?","Món này có cay lắm không?"],["Can we get the bill, please?","Cho tụi mình tính tiền nhé."],["Let's split the bill.","Mình chia tiền nhé."],["Don't worry, it's on me today.","Đừng lo, hôm nay mình mời."],["This is absolutely delicious.","Món này ngon tuyệt."],["I'm allergic to peanuts.","Mình bị dị ứng đậu phộng."]],
+dl:[["A","Hi, are you ready to order?"],["B","Almost. What do you recommend?"],["A","The grilled fish is very popular."],["B","Great, I'll have that. Could I get it without onions?"],["A","Sure. Anything to drink?"],["B","An iced tea, please. And can we get the bill when you have a moment?"]],
+pr:["Describe your favorite dish and how it is made.","Role-play: order a full meal for two people at a restaurant.","Recommend a restaurant in your city to a foreign friend.","Talk about a food you didn't like as a kid but like now.","Role-play: your order is wrong. Politely ask the waiter to fix it.","Explain Vietnamese street food to a tourist."]},
+{t:"Mua sắm & tiền bạc",e:"Shopping & money",ph:[["How much is this?","Cái này bao nhiêu tiền?"],["Do you have this in a bigger size?","Bạn có size lớn hơn không?"],["Can I try it on?","Mình mặc thử được không?"],["I'm just looking, thanks.","Mình chỉ xem thôi, cảm ơn."],["Is there any discount today?","Hôm nay có giảm giá không?"],["Can I pay by card?","Mình trả bằng thẻ được không?"],["I'd like to return this, please.","Mình muốn trả lại món này."],["Unfortunately, it doesn't fit me.","Tiếc là nó không vừa với mình."],["Here's my receipt.","Đây là hoá đơn của mình."],["That's a bit out of my budget.","Hơi vượt ngân sách của mình."]],
+dl:[["A","Hi, can I help you find anything?"],["B","I'm just looking, thanks. Actually, do you have this in a bigger size?"],["A","Yes, here you go. Would you like to try it on?"],["B","Sure. It fits well. How much is it?"],["A","It's nine hundred thousand dong, but there's twenty percent off today."],["B","Great. Can I pay by card?"]],
+pr:["Describe the last thing you bought and why you bought it.","Role-play: return a product that doesn't work.","Compare shopping online and shopping in stores.","Talk about something expensive you want and how you will save for it.","Role-play: bargain for a better price at a market.","Describe your favorite shop or brand and why you like it."]},
+{t:"Hỏi đường & du lịch",e:"Directions & travel",ph:[["Excuse me, how do I get to the station?","Xin lỗi, đi tới nhà ga thế nào ạ?"],["Is it within walking distance?","Có đi bộ tới được không?"],["Go straight and turn left at the lights.","Đi thẳng rồi rẽ trái ở đèn giao thông."],["It's right across from the bank.","Nó ngay đối diện ngân hàng."],["How long does it take by taxi?","Đi taxi mất bao lâu?"],["Could you show me on the map?","Bạn chỉ giúp mình trên bản đồ được không?"],["I think I'm lost.","Mình nghĩ mình bị lạc rồi."],["Which stop should I get off at?","Mình nên xuống ở trạm nào?"],["I'd like to check in, please.","Mình muốn nhận phòng."],["Is breakfast included?","Có bao gồm bữa sáng không?"]],
+dl:[["A","Excuse me, I think I'm lost. How do I get to Ben Thanh Market?"],["B","Go straight and turn left at the lights."],["A","Is it within walking distance?"],["B","Yes, about ten minutes. It's right across from the bus station."],["A","Could you show me on the map?"],["B","Sure, it's right here. You can't miss it."]],
+pr:["Give directions from your home to the nearest coffee shop.","Describe a trip you took and how you got around.","Role-play: check in at a hotel and ask three questions.","Recommend three places to visit in your city and explain why.","Tell a story about a time you got lost.","Plan a dream trip: where you would go, how, and why."]},
+{t:"Giao tiếp công việc",e:"Work talk",ph:[["Let's get started.","Mình bắt đầu nhé."],["Could you walk me through this?","Bạn giải thích từng bước giúp mình được không?"],["Just to clarify, do you mean the new plan?","Để làm rõ, ý bạn là kế hoạch mới phải không?"],["I'll get back to you by Friday.","Mình sẽ phản hồi bạn trước thứ Sáu."],["That's a really good point.","Ý đó hay thật."],["I see where you're coming from, but I disagree.","Mình hiểu ý bạn, nhưng mình không đồng ý."],["Can we push the meeting to three?","Dời cuộc họp sang ba giờ được không?"],["I'm completely swamped this week.","Tuần này mình ngập việc."],["Let's touch base tomorrow.","Mai mình trao đổi lại nhé."],["What's the deadline for this?","Hạn chót của việc này là khi nào?"]],
+dl:[["A","Let's get started. How's the campaign going?"],["B","It's on track. Could you walk me through the new brief?"],["A","Sure. The client wants a stronger social focus."],["B","Just to clarify, do you mean TikTok or Facebook?"],["A","Mainly TikTok. What's your timeline?"],["B","I'll get back to you with a plan by Friday."]],
+pr:["Explain your current project to a new teammate.","Give a one-minute status update in a team meeting.","Politely disagree with a colleague's idea and suggest another.","Ask your manager for more time on a deadline.","Describe a problem at work and how you solved it.","Pitch one idea to improve how your team works."]},
+{t:"Kế hoạch & lời mời",e:"Plans & invitations",ph:[["Are you free this Saturday?","Thứ Bảy này bạn rảnh không?"],["Do you want to grab a coffee?","Đi cà phê không?"],["I'd love to!","Mình rất muốn!"],["I'm afraid I can't make it.","E là mình không đến được."],["How about next week instead?","Hay để tuần sau nhé?"],["What time works for you?","Mấy giờ thì tiện cho bạn?"],["Let me check my schedule.","Để mình xem lịch đã."],["I'm planning to visit my parents.","Mình định về thăm bố mẹ."],["Sorry, something came up.","Xin lỗi, mình có việc đột xuất."],["Count me in!","Tính cả mình nhé!"]],
+dl:[["A","Are you free this Saturday? Do you want to grab a coffee?"],["B","I'd love to! What time works for you?"],["A","How about ten in the morning?"],["B","Let me check my schedule. Sorry, something came up in the morning."],["A","No worries. How about three in the afternoon instead?"],["B","Perfect, count me in!"]],
+pr:["Invite a friend to an event and give all the details.","Politely decline an invitation and suggest another time.","Talk about your plans for next weekend.","Describe your goals for next year.","Role-play: plan a team dinner with a colleague.","Talk about a plan that changed at the last minute."]},
+{t:"Ý kiến & kể chuyện",e:"Opinions & stories",ph:[["In my opinion, it's worth it.","Theo mình, nó đáng đấy."],["I totally agree with you.","Mình hoàn toàn đồng ý với bạn."],["I'm not so sure about that.","Mình không chắc lắm về điều đó."],["The thing is, it's too expensive.","Vấn đề là nó quá đắt."],["You won't believe what happened.","Bạn sẽ không tin chuyện gì đã xảy ra đâu."],["At first, I was really nervous.","Lúc đầu mình hồi hộp lắm."],["In the end, it worked out.","Cuối cùng thì mọi chuyện ổn cả."],["I was so relieved.","Mình nhẹ cả người."],["It really made my day.","Điều đó làm mình vui cả ngày."],["Long story short, we missed the flight.","Nói ngắn gọn là tụi mình lỡ chuyến bay."]],
+dl:[["A","You won't believe what happened yesterday."],["B","What happened?"],["A","I had to present to a big client. At first, I was really nervous."],["B","Oh no! How did it go?"],["A","Long story short, they loved it. In the end, it worked out."],["B","That's amazing! You must be so relieved."]],
+pr:["Give your opinion: is working from home better? Give two reasons.","Tell a story about something funny that happened to you.","Describe a moment you felt proud of yourself.","Agree or disagree: social media makes people happier.","Tell a story about a mistake you learned from.","Describe the best day of your life so far."]}
+];
+const BANK=[["Sức khoẻ & đi khám","Health & seeing a doctor"],["Nhà cửa & hàng xóm","Home & neighbors"],["Thời tiết & các mùa","Weather & seasons"],["Gọi điện & nhắn tin","Phone calls & messages"],["Công nghệ & ứng dụng","Technology & apps"],["Thể thao & tập luyện","Sports & fitness"],["Phim, nhạc & giải trí","Movies, music & entertainment"],["Gia đình & các mối quan hệ","Family & relationships"],["Phỏng vấn xin việc","Job interviews"],["Thuyết trình ý tưởng","Presenting ideas"],["Đàm phán & thuyết phục","Negotiating & persuading"],["Xử lý phàn nàn & sự cố","Handling complaints & problems"],["Sân bay & chuyến bay","Airports & flights"],["Ngân hàng & dịch vụ","Banking & services"],["Mạng xã hội & tin tức","Social media & news"],["Cuộc sống đô thị & môi trường","City life & the environment"],["Cảm xúc & động viên","Feelings & encouragement"],["Tiệc tùng & lễ hội","Parties & festivals"],["Học tập & phát triển bản thân","Learning & self-growth"],["Làm việc với khách hàng","Working with clients"],["Chi tiêu & quản lý tiền","Spending & budgeting"],["Nấu ăn ở nhà","Cooking at home"],["Khác biệt văn hoá","Cultural differences"],["Tranh luận lịch sự","Debating politely"]];
+let EXTRA=[],loaded=false;
+const WD=n=>n<=W.length?W[n-1]:EXTRA[n-W.length-1]||(S.gen&&S.gen[n])||null;
+const topicFor=n=>{const d=WD(n);return d?[d.t,d.e]:BANK[(n-W.length-1)%BANK.length]};
+const TIERS=["Nhẹ nhàng","Tiêu chuẩn","Thử thách"];
+const TIERD=["Nói 60 giây, đọc mỗi cụm 2 lần, giọng mẫu chậm.","Nói 90 giây, đọc mỗi cụm 3 lần.","Nói 120 giây, ẩn lời thoại B, tự đặt câu mới."];
+const STEPS=["Cụm từ","Shadowing","Nói tự do","Tự đánh giá"];
+const LS="speakdaily.site";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dk=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const today=()=>dk(new Date());
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const def=()=>({v:2,onb:false,tier:2,goal:15,week:1,day:1,cycle:1,gen:{},log:{},tests:[],weak:[],hist:[],wkDates:[],wkConf:[],upd:0});
+let S=def();
+function migrate(){if(!S.gen||typeof S.gen!=="object")S.gen={};if((S.v||1)<2){if(S.cycle>1)S.week=(S.cycle-1)*8+S.week;S.weak=(S.weak||[]).map(id=>{const[a,b]=String(id).split("-");return(+a+1)+"-"+b});S.cycle=1;S.v=2}}
+try{const r=localStorage.getItem(LS);if(r)S=Object.assign(def(),JSON.parse(r))}catch(e){}
+migrate();
+let ref=null,writing=false,pending=false,L=null,T=null,R=null,justDone=false,confirmReset=false;
+const ICON={play:'<svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h3l4-3.5v12l-4-3.5H3z" fill="currentColor"/><path d="M13 6.5a5 5 0 0 1 0 7M15.5 4a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>'};
+
+function setSync(){$("#sync").textContent="Tiến độ lưu trên trình duyệt này. Đổi máy thì dùng Sao lưu trong Cài đặt."}
+function save(){S.upd=Date.now();try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}
+setSync();
+fetch("content.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{if(j&&Array.isArray(j.weeks))EXTRA=j.weeks.filter(w=>w&&Array.isArray(w.ph)&&w.ph.length>=10&&Array.isArray(w.dl)&&Array.isArray(w.pr))}).catch(()=>{}).finally(()=>{loaded=true;render()});
+
+const speakSec=()=>Math.min(180,[60,90,120][S.tier-1]+Math.floor((S.week-1)/8)*30);
+const reps=()=>S.tier===1?2:3;
+let voice=null;
+function pickVoice(){try{const v=speechSynthesis.getVoices();voice=v.find(x=>/en-US/i.test(x.lang)&&/Google|Samantha|Natural/i.test(x.name))||v.find(x=>/^en/i.test(x.lang))||null}catch(e){}}
+try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
+function say(t,cb){try{if(!("speechSynthesis" in window))throw 0;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-US";if(voice)u.voice=voice;u.rate=S.tier===1?.82:.95;if(cb)u.onend=cb;speechSynthesis.speak(u)}catch(e){toast("Trình duyệt này chưa hỗ trợ đọc mẫu. Hãy thử Chrome hoặc Safari.")}}
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2600)}
+
+function streak(){let n=0;const d=new Date();if(!S.log[dk(d)])d.setDate(d.getDate()-1);while(S.log[dk(d)]){n++;d.setDate(d.getDate()-1)}return n}
+const totalMin=()=>Object.values(S.log).reduce((a,b)=>a+(b.m||0),0);
+const totalLessons=()=>Object.values(S.log).reduce((a,b)=>a+(b.n||0),0);
+const pid=(w,i)=>w+"-"+i;
+const phr=id=>{const[w,i]=String(id).split("-").map(Number),d=WD(w);return d&&d.ph[i]?{id,w,en:d.ph[i][0],vi:d.ph[i][1]}:null};
+
+function phrasesFor(){const w=S.week,d=S.day;let idx=d<=2?[0,1,2,3,4]:d<=4?[5,6,7,8,9]:d===5?[0,2,4,6,8]:[1,3,5,7,9];
+ const list=idx.map(i=>phr(pid(w,i)));const weak=S.weak.filter(id=>+id.split("-")[0]!==w).slice(0,3).map(phr).filter(Boolean);return list.concat(weak.map(p=>Object.assign({rev:true},p)))}
+function newLesson(){return{step:0,t0:Date.now(),ph:phrasesFor(),reads:{},sh:{},hideB:S.tier===3,conf:0,chk:{}}}
+
+/* timer */
+const TM={left:0,total:0,run:false,iv:null};
+function tset(sec){clearInterval(TM.iv);TM.left=TM.total=sec;TM.run=false}
+function tdraw(){const n=$("#tnum"),c=$("#tarc");if(!n)return;const m=Math.floor(TM.left/60),s=TM.left%60;n.textContent=m+":"+String(s).padStart(2,"0");c.style.strokeDashoffset=String(565.5*(1-TM.left/TM.total));const b=$("#tbtn");if(b)b.textContent=TM.run?"Tạm dừng":TM.left===0?"Nói lại":TM.left<TM.total?"Tiếp tục":"Bắt đầu nói"}
+function ttoggle(){if(TM.left===0)TM.left=TM.total;TM.run=!TM.run;clearInterval(TM.iv);if(TM.run)TM.iv=setInterval(()=>{TM.left=Math.max(0,TM.left-1);if(TM.left===0){TM.run=false;clearInterval(TM.iv);toast("Hết giờ! Tốt lắm.")}tdraw()},1000);tdraw()}
+const timerHTML=()=>`<div class="timer"><div class="tring"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="90" fill="none" stroke="var(--soft)" stroke-width="14"/><circle id="tarc" cx="100" cy="100" r="90" fill="none" stroke="var(--cor)" stroke-width="14" stroke-linecap="round" stroke-dasharray="565.5"/></svg><b id="tnum"></b></div><div class="row"><button class="btn pri" id="tbtn" data-act="ttog"></button><button class="btn" data-act="treset">Đặt lại</button></div></div>`;
+
+function header(){const w=WD(S.week),tp=topicFor(S.week);
+ $("#hk").textContent=S.onb?`Tuần ${S.week} · Mức ${TIERS[S.tier-1]}`:"Lộ trình nói tiếng Anh, từ vựng mới mỗi tuần";
+ $("#ht").textContent=S.onb?(!w?`Tuần ${S.week}: ${tp[0]}`:S.day<=6?`Ngày ${S.day}: ${w.t}`:`Tuần ${S.week}: sẵn sàng test`):"Nói tiếng Anh mỗi ngày, 15 phút";
+ $("#hp").textContent=S.onb?(w?w.e:tp[1])+" — 10 cụm từ mới, 6 bài nói, 1 bài test cuối tuần.":"Mỗi ngày một bài nói ngắn. Cuối tuần test, app tự điều chỉnh độ khó và mở bộ từ vựng mới.";
+ const m=(S.log[today()]||{}).m||0,p=Math.min(1,m/S.goal);
+ $("#hs").innerHTML=S.onb?`<div class="streak"><span>${streak()}</span><small>ngày liên tiếp</small></div><div class="ring"><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="40" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="9"/><circle cx="48" cy="48" r="40" fill="none" stroke="#ff6a3d" stroke-width="9" stroke-linecap="round" stroke-dasharray="251.3" stroke-dashoffset="${251.3*(1-p)}"/></svg><b><span>${m}</span>/${S.goal} phút</b></div>`:"";
+ document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.go===view()))}
+
+const view=()=>{const h=location.hash.slice(1);return["today","progress","test","review","settings"].includes(h)?h:"today"};
+
+function render(){header();const v=view(),a=$("#app");
+ if(!S.onb&&v!=="settings"){a.innerHTML=onb();return}
+ a.innerHTML=v==="today"?today_():v==="progress"?progress():v==="test"?test():v==="review"?review():settings();
+ if(document.getElementById("tnum"))tdraw()}
+
+/* onboarding */
+let O={tier:2,goal:15};
+function onb(){return`<section class="card bubble pop"><h2>Bắt đầu lộ trình của bạn</h2><p class="mut">Chọn mức phù hợp nhất. Sau mỗi bài test tuần, app sẽ tự tăng hoặc giảm mức này.</p>
+<h3 class="sec">Bạn đang nói tiếng Anh ở mức nào?</h3><div class="tiers">${[["Mới bắt đầu nói","Hiểu câu đơn giản nhưng ngại mở miệng."],["Nói được câu ngắn","Giao tiếp cơ bản, hay ngập ngừng."],["Khá, muốn trôi chảy","Nói được, muốn tự nhiên và lâu hơn."]].map((t,i)=>`<button class="tier ${O.tier===i+1?"on":""}" data-act="otier" data-v="${i+1}"><b>${t[0]}</b><span class="mut sm">${t[1]}</span><br><span class="tag">${TIERS[i]}</span></button>`).join("")}</div>
+<h3 class="sec">Mục tiêu mỗi ngày</h3><div class="scale">${[10,15,20,30].map(g=>`<button style="width:auto;padding:0 18px" class="${O.goal===g?"on":""}" data-act="ogoal" data-v="${g}">${g} phút</button>`).join("")}</div>
+<div class="foot"><span class="mut sm">8 tuần · 8 chủ đề giao tiếp · test mỗi tuần</span><button class="btn pri" data-act="ostart">Bắt đầu ngày 1</button></div></section>`}
+
+/* today */
+function today_(){if(!WD(S.week))return genCard();if(S.day>6)return`<section class="card bubble pop"><span class="tag">Hoàn thành 6/6 bài</span><h2 style="margin-top:10px">Tuần ${S.week} xong rồi. Làm bài test để mở tuần tiếp theo.</h2><p class="mut">Khoảng 10 phút: 10 câu trắc nghiệm và 2 phần nói có bấm giờ. Kết quả quyết định mức độ tuần sau.</p><div class="foot"><span></span><button class="btn pri" data-act="go" data-v="test">Làm test tuần ${S.week}</button></div></section>`;
+ const lt=S.log[today()];
+ if(!L&&lt&&lt.n>0)return`<section class="card bubble pop"><span class="tag">${justDone?"Vừa hoàn thành":"Đã học hôm nay"}</span><h2 style="margin-top:10px">${lt.m} phút nói hôm nay. Chuỗi ${streak()} ngày!</h2><p class="mut">Học đều mỗi ngày quan trọng hơn học dồn. Quay lại ngày mai để giữ chuỗi, hoặc học tiếp bài sau nếu còn hứng.</p>
+ <div class="grid2 sec"><div class="kpi"><small>Bài tiếp theo</small><b style="font-size:22px">Ngày ${S.day}</b><span class="mut sm">${WD(S.week).t}</span></div><div class="kpi"><small>Cụm cần ôn</small><b style="font-size:22px">${S.weak.length}</b><span class="mut sm">trong Sổ ôn</span></div></div>
+ <div class="foot"><button class="btn" data-act="go" data-v="progress">Xem tiến độ</button><button class="btn dark" data-act="more">Học tiếp ngày ${S.day}</button></div></section>`;
+ if(!L){L=newLesson();tset(speakSec())}
+ const st=L.step,ok=[lessonOk(0),lessonOk(1),TM.left<TM.total,L.conf>0];
+ const steps=`<div class="steps">${STEPS.map((s,i)=>`<button class="${i===st?"on":""} ${ok[i]?"ok":""}" data-act="step" data-v="${i}"><i>${ok[i]&&i!==st?"✓":i+1}</i>${s}</button>`).join("")}</div>`;
+ let body="";
+ if(st===0)body=`<h2>Học ${L.ph.length} cụm từ hôm nay</h2><p class="mut">Bấm nghe, rồi đọc to ${reps()} lần. Mỗi lần đọc xong, chạm “Đã đọc”.${S.tier===3?" Mức Thử thách: tự đặt thêm một câu của riêng bạn với mỗi cụm.":""}</p><div class="grid2 sec">${L.ph.map((p,i)=>{const n=L.reads[i]||0;return`<div class="ph ${n>=reps()?"done":""}">${p.rev?'<span class="tag">Ôn lại</span>':""}<div class="en">${esc(p.en)}</div><div class="vi">${esc(p.vi)}</div><div class="row" style="justify-content:space-between"><div class="row"><button class="btn sm" data-act="say" data-t="${esc(p.en)}" aria-label="Nghe">${ICON.play}Nghe</button><button class="btn sm" data-act="read" data-v="${i}" ${n>=reps()?"disabled":""}>Đã đọc</button></div><div class="dots">${Array.from({length:reps()},(_,k)=>`<s class="${k<n?"f":""}"></s>`).join("")}</div></div></div>`}).join("")}</div>`;
+ if(st===1){const d=WD(S.week).dl;body=`<h2>Shadowing: nói theo hội thoại</h2><p class="mut">Nghe từng câu rồi lặp lại ngay, bắt chước ngữ điệu. Đánh dấu khi đã lặp lại. Ẩn lời B để tự nhớ và đóng vai B.</p><div class="row sec"><button class="btn dark sm" data-act="playall">${ICON.play}Nghe cả đoạn</button><button class="btn sm" data-act="hideb">${L.hideB?"Hiện lời B":"Ẩn lời B"}</button></div><div class="dl sec">${d.map((l,i)=>`<div class="ln ${l[0]==="B"?"b":""} ${L.sh[i]?"ok":""}"><span class="who">${l[0]}</span><span class="tx ${L.hideB&&l[0]==="B"?"hid":""}">${esc(l[1])}</span><div class="row"><button class="btn sm" data-act="say" data-t="${esc(l[1])}" aria-label="Nghe câu ${i+1}">${ICON.play}</button><button class="btn sm" data-act="sh" data-v="${i}">${L.sh[i]?"✓":"Lặp lại"}</button></div></div>`).join("")}</div>`}
+ if(st===2){const p=WD(S.week).pr[S.day-1];body=`<div class="speak"><div><span class="tag">Nói ${speakSec()} giây, không dừng</span><div class="prompt">${esc(p)}</div><p class="mut sm">Gợi ý dùng các cụm hôm nay:</p><div class="chips">${L.ph.slice(0,5).map(x=>`<span>${esc(x.en)}</span>`).join("")}</div>
+ <div class="sec" style="display:grid;gap:8px">${[["flow","Mình nói liên tục đến hết giờ"],["use","Mình dùng ít nhất 3 cụm từ hôm nay"],["rec","Mình ghi âm bằng điện thoại và nghe lại"]].map(c=>`<button class="chk ${L.chk[c[0]]?"on":""}" data-act="chk" data-v="${c[0]}"><i>${L.chk[c[0]]?"✓":""}</i>${c[1]}</button>`).join("")}</div></div>${timerHTML()}</div>`}
+ if(st===3)body=`<h2>Hôm nay bạn nói tự tin đến đâu?</h2><p class="mut">Thành thật thôi, điểm này giúp app điều chỉnh độ khó cùng với bài test cuối tuần.</p><div class="scale sec">${[1,2,3,4,5].map(n=>`<button class="${L.conf===n?"on":""}" data-act="conf" data-v="${n}">${n}</button>`).join("")}</div><p class="mut sm">1 = rất ngập ngừng · 3 = nói được nhưng còn vấp · 5 = trôi chảy, tự nhiên</p>
+ <div class="grid2 sec"><div class="kpi"><small>Thời gian bài này</small><b>${Math.max(1,Math.round((Date.now()-L.t0)/60000))} phút</b></div><div class="kpi"><small>Cụm đã đọc đủ</small><b>${L.ph.filter((p,i)=>(L.reads[i]||0)>=reps()).length}/${L.ph.length}</b></div></div>`;
+ const nav=`<div class="foot"><button class="btn" data-act="step" data-v="${st-1}" ${st===0?"disabled":""}>Quay lại</button>${st<3?`<button class="btn dark" data-act="step" data-v="${st+1}">Tiếp: ${STEPS[st+1]}</button>`:`<button class="btn pri" data-act="finish" ${L.conf?"":"disabled"}>Hoàn thành ngày ${S.day}</button>`}</div>`;
+ return`<section class="card bubble">${steps}${body}${nav}</section>`}
+function lessonOk(i){if(!L)return false;if(i===0)return L.ph.every((p,k)=>(L.reads[k]||0)>=reps());if(i===1)return WD(S.week).dl.every((x,k)=>L.sh[k]);return false}
+
+function finish(){const k=today(),m=Math.min(60,Math.max(5,Math.round((Date.now()-L.t0)/60000)));const lg=S.log[k]||{m:0,n:0,c:[]};lg.m+=m;lg.n+=1;lg.c=(lg.c||[]).concat(L.conf);S.log[k]=lg;
+ if(!S.wkDates.includes(k))S.wkDates.push(k);S.wkConf.push(L.conf);
+ L.ph.forEach((p,i)=>{if(p.rev&&(L.reads[i]||0)>=reps()&&L.conf>=4)S.weak=S.weak.filter(x=>x!==p.id)});
+ S.day++;L=null;justDone=true;tset(speakSec());save();render();scrollTo({top:0,behavior:"smooth"})}
+
+/* new vocabulary each week */
+function knownPhrases(n){const k=[];for(let i=1;i<n;i++){const d=WD(i);if(d)d.ph.forEach(p=>k.push(p[0]))}return k}
+function genCard(){const n=S.week,tp=topicFor(n);
+ if(!loaded)return`<section class="card bubble pop"><h2>Đang tải bài học…</h2></section>`;
+ return`<section class="card bubble pop"><span class="tag">Tuần ${n} · đang chuẩn bị</span><h2 style="margin-top:10px">Bộ từ vựng tuần ${n} sắp có</h2><p class="mut">Bạn đã học hết ${knownPhrases(n).length} cụm từ hiện có, giỏi quá! Bộ từ mới về chủ đề “${esc(tp[0])}” sẽ được cập nhật sớm. Trong lúc chờ, bạn có thể học một tuần ôn tập để giữ chuỗi ngày.</p><div class="foot"><span></span><button class="btn pri" data-act="genfb">Học tuần ôn tập</button></div></section>`}
+function genFallback(){const n=S.week,src=W[(n-1)%W.length];S.gen[n]={t:"Ôn tập: "+src.t,e:"Review: "+src.e,ph:src.ph,dl:src.dl,pr:src.pr};save()}
+
+/* weekly test */
+function longest(s){return s.replace(/[^A-Za-z' ]/g,"").split(" ").filter(w=>w.length>=4&&!/'/.test(w)).sort((a,b)=>b.length-a.length)[0]||s.split(" ")[0]}
+function makeTest(){const w=S.week,ph=WD(w).ph.map((p,i)=>({id:pid(w,i),en:p[0],vi:p[1]})),o=shuf(ph);
+ const A=o.slice(0,6).map(p=>({k:"a",id:p.id,q:p.vi,ans:p.en,opts:shuf([p.en,...shuf(ph.filter(x=>x.id!==p.id)).slice(0,3).map(x=>x.en)])}));
+ const B=o.slice(6,10).map(p=>{const wd=longest(p.en),pool=[...new Set(ph.map(x=>longest(x.en)).filter(x=>x.toLowerCase()!==wd.toLowerCase()))];return{k:"b",id:p.id,q:p.en.replace(wd,"_____"),hint:p.vi,ans:wd,opts:shuf([wd,...shuf(pool).slice(0,3)])}});
+ const C=shuf(WD(w).pr).slice(0,2).map(p=>({p,r:[0,0,0]}));return{part:0,qs:A.concat(B),ans:{},C,ci:0}}
+const RUB=["Trôi chảy (ít ngập ngừng)","Dùng đúng cụm từ của tuần","Tự tin, rõ ràng"];
+function test(){if(R)return result();if(!WD(S.week))return genCard();
+ if(!T){const done=Math.min(6,S.day-1);return`<section class="card bubble pop"><span class="tag">Test tuần ${S.week} · ${WD(S.week).t}</span><h2 style="margin-top:10px">${done>=6?"Bài test đã mở":"Hoàn thành "+done+"/6 bài để mở test"}</h2><p class="mut">Phần 1: 10 câu trắc nghiệm về cụm từ của tuần. Phần 2: 2 đề nói có bấm giờ ${speakSec()} giây, tự chấm theo 3 tiêu chí. Điểm từ 80 trở lên: tăng mức. Dưới 60: ôn lại tuần với mức nhẹ hơn.</p><div class="bar sec"><i style="width:${done/6*100}%"></i></div><div class="foot"><span class="mut sm">${S.tests.length} bài test đã làm</span><div class="row">${done<6?`<button class="btn" data-act="tstart">Vẫn làm test sớm</button><button class="btn dark" data-act="go" data-v="today">Học bài ngày ${S.day}</button>`:`<button class="btn pri" data-act="tstart">Bắt đầu test</button>`}</div></div></section>`}
+ if(T.part===0){const n=Object.keys(T.ans).length;return`<section class="card bubble"><div class="steps"><button class="on"><i>1</i>Cụm từ (${n}/10)</button><button><i>2</i>Nói</button></div><h2>Chọn đáp án đúng</h2>${T.qs.map((q,i)=>`<div class="q"><div class="mut sm">${q.k==="a"?"Câu này nói thế nào bằng tiếng Anh?":"Điền từ còn thiếu"}</div><div class="qt">${i+1}. ${esc(q.q)}</div>${q.k==="b"?`<div class="mut sm">${esc(q.hint)}</div>`:""}${q.opts.map(o=>`<button class="opt ${T.ans[i]===o?"on":""}" data-act="ans" data-q="${i}" data-t="${esc(o)}">${esc(o)}</button>`).join("")}</div>`).join("")}<div class="foot"><button class="btn" data-act="tquit">Thoát test</button><button class="btn dark" data-act="tpart" ${n<10?"disabled":""}>Sang phần nói</button></div></section>`}
+ const c=T.C[T.ci];return`<section class="card bubble"><div class="steps"><button class="ok"><i>✓</i>Cụm từ</button><button class="on"><i>2</i>Nói ${T.ci+1}/2</button></div><div class="speak"><div><span class="tag">Đề nói ${T.ci+1}</span><div class="prompt">${esc(c.p)}</div><p class="mut sm">Nói hết giờ rồi tự chấm. Nếu ghi âm, hãy nghe lại trước khi chấm.</p>${RUB.map((r,j)=>`<div class="sec"><div style="font-weight:600;margin-bottom:6px">${r}</div><div class="scale">${[1,2,3,4,5].map(n=>`<button class="${c.r[j]===n?"on":""}" data-act="rub" data-j="${j}" data-v="${n}">${n}</button>`).join("")}</div></div>`).join("")}</div>${timerHTML()}</div><div class="foot"><button class="btn" data-act="tquit">Thoát test</button><button class="btn pri" data-act="tnext" ${c.r.every(x=>x)?"":"disabled"}>${T.ci===0?"Đề nói tiếp theo":"Nộp bài & xem kết quả"}</button></div></section>`}
+
+function grade(){const right=T.qs.filter((q,i)=>T.ans[i]===q.ans).length,obj=right*10;const sp=Math.round(T.C.reduce((a,c)=>a+c.r.reduce((x,y)=>x+y,0),0)/(T.C.length*15)*100);const score=Math.round(obj*.5+sp*.5);
+ const missed=T.qs.filter((q,i)=>T.ans[i]!==q.ans).map(q=>q.id);S.weak=[...new Set(S.weak.concat(missed))];
+ const conf=S.wkConf.length?S.wkConf.reduce((a,b)=>a+b,0)/S.wkConf.length:0,days=S.wkDates.length,wk=S.week,old=S.tier;let dec,msg;
+ if(score>=80&&conf>=3){dec="up";if(S.tier<3)S.tier++;msg=old<3?`Lên mức ${TIERS[S.tier-1]}: nói ${speakSec()} giây mỗi bài${S.tier===3?", ẩn lời B khi shadowing và tự đặt câu":""}.`:`Giữ mức Thử thách. Bạn đang làm rất tốt.`}
+ else if(score<60){dec="repeat";S.tier=Math.max(1,S.tier-1);msg=`Ôn lại tuần ${wk} ở mức ${TIERS[S.tier-1]} (nói ${speakSec()} giây). ${missed.length} cụm chưa vững đã vào Sổ ôn.`}
+ else{dec="keep";msg=`Giữ mức ${TIERS[S.tier-1]} và sang tuần tiếp. ${missed.length?missed.length+" cụm trả lời sai sẽ được ôn xen kẽ trong bài hằng ngày.":"Không có cụm nào sai."}${score>=80?" Điểm đủ để tăng mức nhưng độ tự tin trung bình dưới 3, nên giữ thêm một tuần cho chắc.":""}`}
+ if(days<4)msg+=` Tuần này bạn học ${days} ngày. Học đều 5 đến 6 ngày sẽ tiến bộ nhanh hơn học dồn.`;
+ if(dec!=="repeat"){S.week++;msg+=` Tuần ${S.week} mở bộ 10 cụm từ mới về chủ đề “${topicFor(S.week)[0]}”.`;if((S.week-1)%8===0)msg+=" Bạn vừa qua mốc "+(S.week-1)+" tuần: thời gian nói mỗi bài tăng thêm 30 giây.";}
+ S.day=1;S.wkDates=[];S.wkConf=[];
+ const rec={week:wk,date:today(),score,obj,sp,conf:Math.round(conf*10)/10,days,dec,tier:S.tier};S.tests.push(rec);S.hist.unshift({date:today(),txt:`Test tuần ${wk}: ${score} điểm. ${msg}`});
+ R=Object.assign({msg,right},rec);T=null;L=null;tset(speakSec());save()}
+function result(){const r=R,lab={up:"Lên mức",keep:"Giữ mức",repeat:"Ôn lại tuần"}[r.dec];return`<section class="card bubble pop"><span class="tag">Kết quả test tuần ${r.week}</span><div class="speak sec"><div><div class="big">${r.score}</div><p class="mut">điểm tổng (50% cụm từ, 50% phần nói)</p></div><div style="display:grid;gap:12px">${[["Cụm từ",r.obj,r.right+"/10 đúng"],["Phần nói",r.sp,"tự chấm"],["Tự tin trong tuần",r.conf*20,r.conf+"/5"]].map(x=>`<div><div class="row" style="justify-content:space-between"><span>${x[0]}</span><span class="mut sm">${x[2]}</span></div><div class="bar"><i style="width:${x[1]}%"></i></div></div>`).join("")}</div></div>
+ <div class="decision"><b>${lab}.</b> ${esc(r.msg)}</div><div class="foot"><button class="btn" data-act="go" data-v="progress">Xem tiến độ</button><button class="btn pri" data-act="rdone">${r.dec==="repeat"?"Ôn lại tuần "+S.week:"Mở tuần "+S.week+": từ vựng mới"}</button></div></section>`}
+
+/* progress */
+function progress(){const last=S.tests[S.tests.length-1];const cells=[];const d=new Date();d.setDate(d.getDate()-55);for(let i=0;i<56;i++){const k=dk(d),m=(S.log[k]||{}).m||0;cells.push(`<s class="${m?m>=S.goal?"l3":m>=S.goal/2?"l2":"l1":""} ${k===today()?"t":""}" title="${k}: ${m} phút"></s>`);d.setDate(d.getDate()+1)}
+ const confs=[];Object.keys(S.log).sort().slice(-14).forEach(k=>{const c=S.log[k].c||[];if(c.length)confs.push([k.slice(5),c.reduce((a,b)=>a+b,0)/c.length])});
+ const ts=S.tests.slice(-10);
+ return`<div class="pop"><div class="kpis"><div class="kpi"><small>Chuỗi ngày</small><b>${streak()}</b></div><div class="kpi"><small>Tổng thời gian nói</small><b>${totalMin()}<span class="sm"> phút</span></b></div><div class="kpi"><small>Bài đã học</small><b>${totalLessons()}</b></div><div class="kpi"><small>Test gần nhất</small><b>${last?last.score:"–"}</b><small>${last?"Tuần "+last.week+" · "+TIERS[last.tier-1]:"Chưa có"}</small></div></div>
+ <div class="grid2"><section class="card"><h3>8 tuần gần nhất</h3><div class="heat">${cells.join("")}</div><p class="mut sm" style="margin-top:12px">Ô đậm nhất: đạt mục tiêu ${S.goal} phút. Viền cam: hôm nay.</p></section>
+ <section class="card"><h3>Điểm test theo tuần</h3>${ts.length?`<div class="bars">${ts.map(t=>`<div><em>${t.score}</em><i class="${t.score<60?"lo":t.score>=80?"hi":""}" style="height:${t.score}%"></i></div>`).join("")}</div><div class="blabels">${ts.map(t=>`<span>T${t.week}</span>`).join("")}</div><p class="mut sm" style="margin-top:12px">Cam: ≥80, tăng mức · Đỏ: dưới 60, ôn lại</p>`:`<p class="mut">Chưa có bài test. Hoàn thành 6 bài trong tuần để mở bài test đầu tiên.</p>`}</section></div>
+ <section class="card sec"><h3>Độ tự tin khi nói (14 ngày học gần nhất)</h3>${confs.length?`<div class="bars" style="height:140px">${confs.map(c=>`<div><em>${c[1].toFixed(1)}</em><i style="height:${c[1]*20}%"></i></div>`).join("")}</div><div class="blabels">${confs.map(c=>`<span>${c[0]}</span>`).join("")}</div>`:`<p class="mut">Sẽ hiện sau bài học đầu tiên.</p>`}</section>
+ <section class="card sec"><h3>Lộ trình</h3><p class="mut sm">Mỗi tuần một chủ đề và 10 cụm từ mới. Bộ từ vựng mới được cập nhật liên tục, không trùng với những gì bạn đã học.</p><div class="map">${Array.from({length:Math.max(8,S.week+2)},(_,i)=>i+1).map(n=>`<div class="wk ${n===S.week?"cur":n<S.week?"dn":""}"><b>Tuần ${n}${n<S.week?" · xong":n===S.week?" · đang học":" · sắp tới"}</b>${esc((WD(n)||{}).t||topicFor(n)[0])}</div>`).join("")}</div></section>
+ <section class="card sec"><h3>Lịch sử điều chỉnh</h3>${S.hist.length?`<ul class="hist">${S.hist.slice(0,12).map(h=>`<li><span class="mut sm">${esc(h.date)}</span><br>${esc(h.txt)}</li>`).join("")}</ul>`:`<p class="mut">Mỗi lần làm test, app sẽ ghi lại quyết định tăng, giữ hay giảm mức ở đây.</p>`}</section></div>`}
+
+/* review */
+function review(){const weak=S.weak.map(phr).filter(Boolean);const learned=[];for(let n=1;n<=S.week;n++)if(WD(n))learned.push(n);
+ return`<div class="pop"><section class="card bubble"><h2>Sổ ôn: ${weak.length} cụm cần luyện</h2><p class="mut">Cụm trả lời sai trong test được đưa vào đây và xen vào bài hằng ngày. Đọc đủ và tự tin từ 4 trở lên thì tự rời sổ, hoặc bấm “Đã thuộc”.</p>${weak.length?`<div class="grid2 sec">${weak.map(p=>`<div class="ph"><span class="mut sm">Tuần ${p.w}</span><div class="en">${esc(p.en)}</div><div class="vi">${esc(p.vi)}</div><div class="row"><button class="btn sm" data-act="say" data-t="${esc(p.en)}">${ICON.play}Nghe</button><button class="btn sm" data-act="wdel" data-v="${p.id}">Đã thuộc</button></div></div>`).join("")}</div>`:`<p class="sec">Sổ ôn đang trống. Tuyệt!</p>`}</section>
+ <section class="card sec"><h3>Tất cả cụm từ đã mở (${learned.length*10} cụm)</h3>${learned.map(w=>`<details ${w===S.week?"open":""} style="border-top:1px solid var(--line);padding:10px 0"><summary style="cursor:pointer;font-weight:600;min-height:32px">Tuần ${w}: ${esc(WD(w).t)}</summary><div class="dl" style="margin-top:8px">${WD(w).ph.map(p=>`<div class="ln" style="grid-template-columns:minmax(0,1fr) auto"><div><b style="font-weight:600">${esc(p[0])}</b><div class="mut sm">${esc(p[1])}</div></div><button class="btn sm" data-act="say" data-t="${esc(p[0])}" aria-label="Nghe">${ICON.play}</button></div>`).join("")}</div></details>`).join("")}</section></div>`}
+
+/* settings */
+function settings(){return`<section class="card pop"><h2>Cài đặt</h2><h3 class="sec">Mục tiêu mỗi ngày</h3><div class="scale">${[10,15,20,30].map(g=>`<button style="width:auto;padding:0 18px" class="${S.goal===g?"on":""}" data-act="sgoal" data-v="${g}">${g} phút</button>`).join("")}</div>
+ <h3 class="sec">Mức độ hiện tại</h3><p class="mut sm">App tự đổi mức sau mỗi bài test. Bạn vẫn có thể chỉnh tay.</p><div class="tiers">${TIERS.map((t,i)=>`<button class="tier ${S.tier===i+1?"on":""}" data-act="stier" data-v="${i+1}"><b>${t}</b><span class="mut sm">${TIERD[i]}</span></button>`).join("")}</div>
+ <h3 class="sec">Sao lưu & chuyển máy</h3><p class="mut sm">Tiến độ lưu trên trình duyệt này. Để chuyển sang máy khác: bấm “Sao chép mã sao lưu”, gửi mã cho chính mình, rồi dán vào ô bên dưới trên máy mới.</p><div class="row"><button class="btn" data-act="copy">Sao chép mã sao lưu</button></div><textarea id="imp" rows="3" placeholder="Dán mã sao lưu vào đây" style="width:100%;margin-top:10px;font:14px/1.4 inherit;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:var(--ink)"></textarea><div class="row" style="margin-top:8px"><button class="btn dark" data-act="imp">Khôi phục từ mã</button></div><h3 class="sec">Làm lại từ đầu</h3><div class="row"><button class="btn" data-act="reset" style="color:var(--bad)">Xoá tiến độ & làm lại</button></div>
+ ${confirmReset?`<div class="modal"><b>Xoá toàn bộ tiến độ?</b><p class="mut sm">Chuỗi ngày, lịch sử test và Sổ ôn sẽ mất, không khôi phục được.</p><div class="row"><button class="btn" data-act="resetno">Huỷ</button><button class="btn pri" data-act="resetyes" style="background:var(--bad);border-color:var(--bad)">Xoá hết</button></div></div>`:""}</section>`}
+
+/* events */
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){location.hash=g.dataset.go;return}
+ const b=e.target.closest("[data-act]");if(!b||b.disabled)return;const a=b.dataset.act,v=b.dataset.v;
+ switch(a){
+ case"say":say(b.dataset.t);return;
+ case"go":location.hash=v;return;
+ case"otier":O.tier=+v;break;case"ogoal":O.goal=+v;break;
+ case"ostart":S.onb=true;S.tier=O.tier;S.goal=O.goal;tset(speakSec());save();location.hash="today";break;
+ case"step":L.step=Math.max(0,Math.min(3,+v));render();scrollTo({top:0,behavior:"smooth"});return;
+ case"read":L.reads[v]=(L.reads[v]||0)+1;say(L.ph[v].en);break;
+ case"sh":L.sh[v]=!L.sh[v];break;
+ case"hideb":L.hideB=!L.hideB;break;
+ case"playall":{const d=WD(S.week).dl;let i=0;const nx=()=>{if(i<d.length)say(d[i++][1],()=>setTimeout(nx,350))};nx();return}
+ case"ttog":ttoggle();return;case"treset":tset(TM.total);tdraw();return;
+ case"chk":L.chk[v]=!L.chk[v];break;
+ case"conf":L.conf=+v;break;
+ case"finish":finish();return;
+ case"more":justDone=false;L=newLesson();tset(speakSec());break;
+ case"tstart":T=makeTest();break;
+ case"ans":T.ans[b.dataset.q]=b.dataset.t;{const y=scrollY;render();scrollTo(0,y)}return;
+ case"tpart":T.part=1;T.ci=0;tset(speakSec());render();scrollTo({top:0});return;
+ case"rub":T.C[T.ci].r[+b.dataset.j]=+v;break;
+ case"tnext":if(T.ci===0){T.ci=1;tset(speakSec());render();scrollTo({top:0});return}grade();break;
+ case"tquit":T=null;tset(speakSec());break;
+ case"rdone":R=null;location.hash="today";break;
+ case"genfb":genFallback();break;
+ case"wdel":S.weak=S.weak.filter(x=>x!==v);save();break;
+ case"sgoal":S.goal=+v;save();toast("Đã đổi mục tiêu: "+v+" phút/ngày");break;
+ case"stier":S.tier=+v;L=null;tset(speakSec());save();toast("Đã chuyển sang mức "+TIERS[S.tier-1]);break;
+ case"imp":try{const d=JSON.parse($("#imp").value);if(!d||typeof d!=="object"||!d.log)throw 0;S=Object.assign(def(),d);migrate();L=T=R=null;save();toast("Đã khôi phục tiến độ");location.hash="today"}catch(e){toast("Mã sao lưu không hợp lệ")}break;
+ case"copy":navigator.clipboard.writeText(JSON.stringify(S)).then(()=>toast("Đã sao chép dữ liệu"),()=>toast("Không sao chép được"));return;
+ case"reset":confirmReset=true;break;case"resetno":confirmReset=false;break;
+ case"resetyes":S=def();L=T=R=null;confirmReset=false;O={tier:2,goal:15};save();toast("Đã xoá tiến độ");location.hash="today";break;
+ }
+ render()});
+document.addEventListener("keydown",e=>{if(e.key===" "&&e.target===document.body&&document.getElementById("tbtn")){e.preventDefault();ttoggle()}});
+addEventListener("hashchange",()=>{if(view()!=="test")R=null;render();scrollTo({top:0})});
+render();
+}
+</script>
+</body>
+</html>
