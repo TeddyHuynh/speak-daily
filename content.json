@@ -1,42 +1,2131 @@
 {
-"updated": "2026-12-02",
-"note": "Weeks 9+ for Speak Daily. Weeks 1-8 are built into index.html. Add new weeks at the end of this list.",
-"weeks": [
-{"t":"Sức khoẻ & đi khám","e":"Health & seeing a doctor","ph":[["I'm not feeling very well today.","Hôm nay mình thấy không khoẻ lắm."],["I've got a terrible headache.","Mình bị đau đầu kinh khủng."],["I think I'm coming down with a cold.","Mình nghĩ mình sắp bị cảm."],["I'd like to make an appointment, please.","Mình muốn đặt lịch khám."],["How long have you had these symptoms?","Bạn bị triệu chứng này bao lâu rồi?"],["It hurts when I swallow.","Mình nuốt thì bị đau."],["Take this twice a day after meals.","Uống thuốc này hai lần mỗi ngày sau bữa ăn."],["You should get some rest.","Bạn nên nghỉ ngơi đi."],["I'm feeling much better now.","Giờ mình thấy khoẻ hơn nhiều rồi."],["Take care of yourself!","Giữ sức khoẻ nhé!"]],
-"dl":[["A","Hi, I'd like to make an appointment, please. I'm not feeling very well."],["B","Of course. What seems to be the problem?"],["A","I've got a terrible headache, and it hurts when I swallow."],["B","How long have you had these symptoms?"],["A","Since Monday. I think I'm coming down with a cold."],["B","The doctor can see you at four. You should get some rest until then."]],
-"pr":["Describe how you feel when you catch a cold and what you do.","Role-play: call a clinic and book an appointment for tomorrow.","Explain your healthy habits and one bad habit you want to change.","Give advice to a friend who is always tired.","Tell a story about a time you were sick on an important day.","Do you think people today work too much? Give your opinion with reasons."]},
-{"t":"Nhà cửa & hàng xóm","e":"Home & neighbors","ph":[["I live in a small apartment downtown.","Mình sống trong một căn hộ nhỏ ở trung tâm."],["It's cozy but a bit noisy.","Nó ấm cúng nhưng hơi ồn."],["The air conditioner isn't working.","Máy lạnh bị hỏng rồi."],["Could you turn the music down a little?","Bạn vặn nhỏ nhạc một chút được không?"],["Sorry to bother you so late.","Xin lỗi đã làm phiền bạn muộn thế này."],["We're thinking of moving next year.","Tụi mình đang tính chuyển nhà năm sau."],["The rent is going up again.","Tiền thuê nhà lại tăng nữa rồi."],["I'm doing some cleaning this weekend.","Cuối tuần này mình dọn dẹp nhà."],["Make yourself at home.","Cứ tự nhiên như ở nhà nhé."],["Let me know if you need anything.","Cần gì thì cứ nói mình nhé."]],
-"dl":[["A","Hi, sorry to bother you so late. I live next door."],["B","Oh, hi! Is everything okay?"],["A","Could you turn the music down a little? My baby is sleeping."],["B","I'm so sorry! I didn't realize it was that loud."],["A","No problem. Thanks for understanding."],["B","Of course. Let me know if you need anything."]],
-"pr":["Describe your home: the rooms, your favorite corner and why.","Role-play: ask your landlord to fix something broken.","Talk about your neighbors and how you get along with them.","Compare living in an apartment and living in a house.","Tell a story about a problem at home and how you solved it.","Describe your dream home and explain your choices."]},
-{"t":"Thời tiết & các mùa","e":"Weather & seasons","ph":[["It's boiling hot today.","Hôm nay nóng như đổ lửa."],["It looks like it's going to rain.","Trời có vẻ sắp mưa."],["Don't forget your umbrella.","Đừng quên mang dù nhé."],["I got caught in the rain.","Mình bị dính mưa."],["The streets are flooded again.","Đường lại ngập nữa rồi."],["What's the weather like there?","Thời tiết ở đó thế nào?"],["It's nice and cool in the morning.","Buổi sáng trời mát mẻ dễ chịu."],["I can't stand this humidity.","Mình không chịu nổi độ ẩm này."],["The rainy season is finally over.","Mùa mưa cuối cùng cũng qua."],["It's perfect weather for a walk.","Thời tiết đẹp để đi dạo."]],
-"dl":[["A","Wow, it's boiling hot today."],["B","I know. I can't stand this humidity."],["A","And it looks like it's going to rain later."],["B","Yesterday I got caught in the rain on my way home."],["A","Don't forget your umbrella this time!"],["B","Good idea. I hope the rainy season is over soon."]],
-"pr":["Describe the weather today and how it affects your plans.","Compare the weather in your city with another place you know.","Talk about your favorite season and what you like to do then.","Tell a story about getting caught in bad weather.","Role-play: chat with a foreign colleague about the weather in Vietnam.","Do you think the weather affects people's mood? Give examples."]},
-{"t":"Gọi điện & nhắn tin","e":"Phone calls & messages","ph":[["Hi, this is Mai speaking.","Alo, Mai đang nghe đây."],["Can I speak to Mr. Long, please?","Cho mình gặp anh Long được không?"],["Hold on a second, please.","Vui lòng chờ một chút."],["Sorry, you're breaking up.","Xin lỗi, tiếng bị rè quá."],["Could you speak a bit slower?","Bạn nói chậm lại một chút được không?"],["Can I leave a message?","Mình để lại lời nhắn được không?"],["I'll call you back in five minutes.","Năm phút nữa mình gọi lại nhé."],["Sorry I missed your call.","Xin lỗi mình lỡ cuộc gọi của bạn."],["Just text me when you arrive.","Tới nơi thì nhắn mình nhé."],["Thanks for calling. Talk soon!","Cảm ơn đã gọi. Nói chuyện sau nhé!"]],
-"dl":[["A","Hi, this is Mai speaking. Can I speak to Mr. Long, please?"],["B","Hold on a second, please. Sorry, he's in a meeting."],["A","Oh, can I leave a message?"],["B","Sure. Sorry, you're breaking up. Could you speak a bit slower?"],["A","Please ask him to call me back this afternoon."],["B","No problem. Thanks for calling!"]],
-"pr":["Role-play: call a restaurant to book a table for six.","Role-play: leave a voicemail for a colleague about a schedule change.","Explain whether you prefer calling or texting and why.","Tell a story about a confusing or funny phone call.","Role-play: call customer service about a late delivery.","Do smartphones make us closer or more distant? Give your opinion."]},
-{"t":"Công nghệ & ứng dụng","e":"Technology & apps","ph":[["My phone keeps freezing.","Điện thoại mình cứ bị đơ."],["Have you tried restarting it?","Bạn thử khởi động lại chưa?"],["The Wi-Fi is really slow today.","Hôm nay Wi-Fi chậm quá."],["I forgot my password again.","Mình lại quên mật khẩu rồi."],["You can download it for free.","Bạn có thể tải miễn phí."],["I use this app every day.","Ngày nào mình cũng dùng ứng dụng này."],["My battery is about to die.","Điện thoại mình sắp hết pin."],["Can you send me the link?","Gửi mình đường link được không?"],["I'm not very good with technology.","Mình không rành công nghệ lắm."],["It saves me a lot of time.","Nó giúp mình tiết kiệm nhiều thời gian."]],
-"dl":[["A","Ugh, my phone keeps freezing."],["B","Have you tried restarting it?"],["A","Yes, twice. And my battery is about to die."],["B","Maybe you need an update. I'm not very good with technology, but that helped me."],["A","Good idea. By the way, what's that app you use for notes?"],["B","It's great. It saves me a lot of time. I'll send you the link."]],
-"pr":["Describe three apps you use every day and why.","Role-play: help an older relative set up a new phone.","Talk about a time technology failed you at a bad moment.","Compare life before and after smartphones.","Explain how you use technology at work.","Is AI good or bad for jobs? Give your opinion with reasons."]},
-{"t":"Thể thao & tập luyện","e":"Sports & fitness","ph":[["I'm trying to get in shape.","Mình đang cố lấy lại vóc dáng."],["How often do you work out?","Bạn tập thể dục bao lâu một lần?"],["I go jogging in the park.","Mình chạy bộ trong công viên."],["I'm so out of breath.","Mình hụt hơi quá."],["My legs are sore from yesterday.","Chân mình đau ê ẩm từ hôm qua."],["Do you want to join me?","Bạn muốn tập cùng mình không?"],["I signed up for a yoga class.","Mình đăng ký lớp yoga rồi."],["Who's your favorite team?","Đội bóng yêu thích của bạn là đội nào?"],["That was an amazing match!","Trận đấu đó hay tuyệt!"],["Let's stretch before we start.","Mình giãn cơ trước khi bắt đầu nhé."]],
-"dl":[["A","I'm trying to get in shape. How often do you work out?"],["B","I go jogging in the park three times a week. Do you want to join me?"],["A","Sure! But I'm not very fit. I get out of breath easily."],["B","Don't worry. We'll go slowly. Let's stretch before we start."],["A","Great. I also signed up for a yoga class."],["B","Nice! Your body will thank you."]],
-"pr":["Describe your exercise routine or the one you want to start.","Talk about a sport you love to play or watch.","Role-play: convince a friend to exercise with you.","Tell a story about a memorable game or match.","Give tips to a beginner who wants to get fit.","Should companies give employees time to exercise? Explain your view."]},
-{"t":"Phim, nhạc & giải trí","e":"Movies, music & entertainment","ph":[["Have you seen any good movies lately?","Gần đây bạn có xem phim nào hay không?"],["It's definitely worth watching.","Chắc chắn đáng xem."],["I'm binge-watching a new series.","Mình đang cày một bộ phim mới."],["No spoilers, please!","Đừng tiết lộ nội dung nhé!"],["The ending was so unexpected.","Kết phim bất ngờ quá."],["What kind of music are you into?","Bạn thích thể loại nhạc nào?"],["This song is stuck in my head.","Bài này cứ vang trong đầu mình."],["Let's book tickets for Saturday.","Mình đặt vé thứ Bảy nhé."],["It was a bit too long for me.","Với mình nó hơi dài."],["I could watch it again and again.","Mình có thể xem đi xem lại."]],
-"dl":[["A","Have you seen any good movies lately?"],["B","Yes! I'm binge-watching a new series. It's definitely worth watching."],["A","What's it about? No spoilers, please!"],["B","It's a mystery. The ending of season one was so unexpected."],["A","Sounds great. Let's book tickets for a movie this Saturday too."],["B","Count me in!"]],
-"pr":["Recommend a movie or series and explain why someone should watch it.","Describe your music taste and how it has changed.","Tell the story of a movie you love without spoiling the ending.","Role-play: plan a movie night with a friend.","Talk about a concert or event you went to.","Are movies today better than in the past? Give your opinion."]},
-{"t":"Gia đình & các mối quan hệ","e":"Family & relationships","ph":[["I come from a big family.","Mình đến từ một gia đình đông người."],["We're really close.","Tụi mình rất thân nhau."],["I take after my mother.","Mình giống mẹ."],["We get along really well.","Tụi mình rất hợp nhau."],["We had a small argument yesterday.","Hôm qua tụi mình cãi nhau chút xíu."],["I really appreciate your help.","Mình thật sự cảm kích sự giúp đỡ của bạn."],["We spend every Tet together.","Năm nào tụi mình cũng ăn Tết cùng nhau."],["My parents are very supportive.","Bố mẹ mình rất ủng hộ mình."],["I miss them a lot.","Mình nhớ họ lắm."],["Family always comes first.","Gia đình luôn là trên hết."]],
-"dl":[["A","Do you have any brothers or sisters?"],["B","Yes, I come from a big family. We're really close."],["A","Who do you look like?"],["B","I take after my mother. We get along really well."],["A","Do you see them often?"],["B","Not often, so I miss them a lot. But we spend every Tet together."]],
-"pr":["Describe your family members and their personalities.","Talk about a family tradition you love.","Describe someone who has influenced your life.","Role-play: apologize to someone close after a small argument.","Tell a story about a special day with your family.","Is it better to live with your parents or alone? Give reasons."]},
-{"t":"Phỏng vấn xin việc","e":"Job interviews","ph":[["Thank you for having me.","Cảm ơn anh chị đã mời tôi."],["Could you tell me about yourself?","Bạn giới thiệu về bản thân được không?"],["I have three years of experience in sales.","Tôi có ba năm kinh nghiệm bán hàng."],["My biggest strength is teamwork.","Điểm mạnh lớn nhất của tôi là làm việc nhóm."],["I'm working on my time management.","Tôi đang cải thiện khả năng quản lý thời gian."],["Why do you want this position?","Vì sao bạn muốn vị trí này?"],["I'm looking for new challenges.","Tôi đang tìm kiếm thử thách mới."],["Where do you see yourself in five years?","Bạn thấy mình ở đâu sau năm năm nữa?"],["Do you have any questions for us?","Bạn có câu hỏi nào cho chúng tôi không?"],["I look forward to hearing from you.","Tôi mong sớm nhận được phản hồi."]],
-"dl":[["A","Thank you for coming in. Could you tell me about yourself?"],["B","Thank you for having me. I have three years of experience in sales."],["A","Why do you want this position?"],["B","I'm looking for new challenges, and I love your company's products."],["A","What's your biggest strength?"],["B","My biggest strength is teamwork. I really enjoy working with people."]],
-"pr":["Answer the question: tell me about yourself.","Describe your greatest strength and give an example.","Talk about a weakness and how you are improving it.","Tell a story about a challenge you faced at work or school.","Role-play: ask the interviewer three good questions.","What makes a job a good job? Give your opinion."]},
-{"t":"Thuyết trình ý tưởng","e":"Presenting ideas","ph":[["Today I'd like to talk about our plan.","Hôm nay tôi muốn nói về kế hoạch của chúng ta."],["Let me start with the big picture.","Tôi bắt đầu với bức tranh tổng thể."],["As you can see on this slide,","Như các bạn thấy trên slide này,"],["This is the most important point.","Đây là điểm quan trọng nhất."],["Let me give you an example.","Để tôi đưa một ví dụ."],["To sum up, we have three options.","Tóm lại, chúng ta có ba lựa chọn."],["Does that make sense?","Như vậy có dễ hiểu không?"],["Feel free to stop me anytime.","Cứ thoải mái ngắt lời tôi nhé."],["That's a great question.","Câu hỏi hay đấy."],["Thank you for your attention.","Cảm ơn mọi người đã lắng nghe."]],
-"dl":[["A","Good morning, everyone. Today I'd like to talk about our new plan."],["B","Great, we're all ears."],["A","Let me start with the big picture. As you can see on this slide, sales are growing."],["B","That's interesting. Why is that?"],["A","That's a great question. Let me give you an example."],["B","Thanks, that makes sense now."]],
-"pr":["Give a one-minute presentation about your favorite place.","Present an idea to make your workplace or home better.","Explain a process you know well, step by step.","Role-play: answer a difficult question after your presentation.","Summarize a book, article or video you liked.","Persuade your audience to try a new habit."]},
-{"t":"Đàm phán & thuyết phục","e":"Negotiating & persuading","ph":[["Is there any flexibility on the price?","Giá có thể linh động được không?"],["That's a bit higher than we expected.","Mức đó cao hơn tụi mình dự tính."],["What if we order more?","Nếu tụi mình đặt nhiều hơn thì sao?"],["Can you meet us halfway?","Mình mỗi bên nhường một chút được không?"],["Let me think about it.","Để mình suy nghĩ đã."],["That sounds like a fair deal.","Nghe có vẻ hợp lý đấy."],["I'm afraid that's our best offer.","E là đó là mức giá tốt nhất rồi."],["Trust me, it's worth it.","Tin mình đi, đáng lắm."],["Let's find a solution that works for both of us.","Cùng tìm giải pháp có lợi cho cả hai nhé."],["Deal!","Chốt!"]],
-"dl":[["A","Your proposal looks good, but it's a bit higher than we expected."],["B","I understand. What budget did you have in mind?"],["A","Is there any flexibility on the price? What if we order more?"],["B","If you double the order, we can give you ten percent off."],["A","Can you meet us halfway at fifteen?"],["B","Let's say twelve. That sounds like a fair deal."]],
-"pr":["Role-play: negotiate a lower price for an apartment.","Persuade a friend to travel with you to a place you love.","Role-play: ask your manager for a raise and explain why.","Tell a story about a time you convinced someone.","Role-play: say no to an offer politely but firmly.","Is it better to be a good talker or a good listener in negotiations? Explain."]},
-{"t":"Xử lý phàn nàn & sự cố","e":"Handling complaints & problems","ph":[["I'd like to make a complaint.","Tôi muốn khiếu nại."],["There seems to be a problem with my order.","Hình như đơn hàng của tôi có vấn đề."],["This isn't what I ordered.","Đây không phải món tôi đã đặt."],["I'm really sorry about that.","Tôi thật sự xin lỗi về chuyện đó."],["Let me see what I can do.","Để tôi xem có thể giúp gì."],["Could I speak to the manager?","Cho tôi gặp quản lý được không?"],["We'll fix it right away.","Chúng tôi sẽ xử lý ngay."],["I understand how frustrating this is.","Tôi hiểu chuyện này bực mình thế nào."],["Can I get a refund?","Tôi được hoàn tiền không?"],["Thanks for sorting it out.","Cảm ơn đã giải quyết giúp."]],
-"dl":[["A","Excuse me, there seems to be a problem with my order. This isn't what I ordered."],["B","I'm really sorry about that. Let me see what I can do."],["A","I've been waiting for forty minutes."],["B","I understand how frustrating this is. We'll fix it right away."],["A","Thank you. Can I also get a refund for the drink?"],["B","Of course. Thanks for your patience."]],
-"pr":["Role-play: complain to a hotel about a noisy room.","Role-play: you are the staff. Calm down an angry customer.","Tell a story about a bad service experience and what happened.","Describe a problem at work and how you handled it.","Give tips on how to complain politely but effectively.","Should customers always be right? Give your opinion with examples."]}
-]
+ "updated": "2026-12-03",
+ "level": "Intermediate (B1–B2)",
+ "note": "Speak Daily lessons. Each week: 10 phrases, a 6-line dialogue, a grammar point (g) with 6 practice questions (answer index 0, options are shuffled on screen), and 6 speaking prompts. Add new weeks at the end.",
+ "weeks": [
+  {
+   "t": "Làm quen & small talk",
+   "e": "Getting to know people",
+   "ph": [
+    [
+     "So, what do you do for a living?",
+     "Vậy bạn làm nghề gì?"
+    ],
+    [
+     "I've been working in sales for about three years.",
+     "Mình làm bán hàng được khoảng ba năm rồi."
+    ],
+    [
+     "What brings you here today?",
+     "Hôm nay có dịp gì mà bạn tới đây?"
+    ],
+    [
+     "I'm currently looking for a new challenge.",
+     "Hiện mình đang tìm một thử thách mới."
+    ],
+    [
+     "How do you usually spend your weekends?",
+     "Bạn thường dành cuối tuần làm gì?"
+    ],
+    [
+     "I'm really into cooking these days.",
+     "Dạo này mình rất mê nấu ăn."
+    ],
+    [
+     "We have a lot in common!",
+     "Tụi mình có nhiều điểm chung ghê!"
+    ],
+    [
+     "Sorry, I didn't catch your name.",
+     "Xin lỗi, mình chưa nghe rõ tên bạn."
+    ],
+    [
+     "It's been really nice chatting with you.",
+     "Nói chuyện với bạn vui thật."
+    ],
+    [
+     "Let's keep in touch.",
+     "Mình giữ liên lạc nhé."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Hi, sorry, I didn't catch your name. I'm Hoa."
+    ],
+    [
+     "B",
+     "I'm Daniel. Nice to meet you, Hoa. What brings you here today?"
+    ],
+    [
+     "A",
+     "My friend is organizing this event. So, what do you do for a living?"
+    ],
+    [
+     "B",
+     "I work in sales. I'm currently looking for a new challenge, though."
+    ],
+    [
+     "A",
+     "Interesting! How do you usually spend your weekends?"
+    ],
+    [
+     "B",
+     "These days I'm really into cooking. It's been really nice chatting with you!"
+    ]
+   ],
+   "g": {
+    "t": "Hiện tại đơn vs Hiện tại tiếp diễn",
+    "s": "Hiện tại đơn cho thói quen, sự thật; hiện tại tiếp diễn cho việc đang diễn ra hoặc tạm thời dạo này.",
+    "ex": "Dùng hiện tại đơn (I work, she lives) cho thói quen, công việc ổn định và sự thật. Dùng hiện tại tiếp diễn (I'm working, she's living) cho việc đang xảy ra lúc nói hoặc tình huống tạm thời quanh thời điểm này (these days, this month). Động từ chỉ trạng thái như like, know, want, need thường không dùng dạng -ing.",
+    "eg": [
+     [
+      "I work in a bank, but this month I'm working from home.",
+      "Công việc ổn định vs tạm thời tháng này"
+     ],
+     [
+      "She usually drinks coffee, but today she's drinking tea.",
+      "Thói quen vs riêng hôm nay"
+     ],
+     [
+      "I know what you mean.",
+      "Không nói: I'm knowing"
+     ]
+    ],
+    "err": [
+     [
+      "He work in marketing.",
+      "He works in marketing."
+     ],
+     [
+      "I'm liking this song.",
+      "I like this song."
+     ]
+    ],
+    "q": [
+     [
+      "My sister ___ in Da Nang, but this month she ___ in Hanoi for a project.",
+      [
+       "lives / is staying",
+       "is living / stays",
+       "live / staying",
+       "lives / stays"
+      ],
+      0,
+      "Sống ở Đà Nẵng là ổn định; ở Hà Nội tháng này là tạm thời."
+     ],
+     [
+      "Shh! The baby ___.",
+      [
+       "is sleeping",
+       "sleeps",
+       "sleep",
+       "has slept"
+      ],
+      0,
+      "Đang xảy ra lúc nói → hiện tại tiếp diễn."
+     ],
+     [
+      "I ___ what you mean.",
+      [
+       "know",
+       "am knowing",
+       "knowing",
+       "knows"
+      ],
+      0,
+      "know là động từ trạng thái, không dùng -ing."
+     ],
+     [
+      "How often ___ to the gym?",
+      [
+       "do you go",
+       "are you going",
+       "you go",
+       "go you"
+      ],
+      0,
+      "Hỏi tần suất, thói quen → hiện tại đơn."
+     ],
+     [
+      "Look! It ___ again.",
+      [
+       "is raining",
+       "rains",
+       "rain",
+       "has rain"
+      ],
+      0,
+      "Look! → việc đang diễn ra trước mắt."
+     ],
+     [
+      "He ___ coffee. He prefers tea.",
+      [
+       "doesn't like",
+       "isn't liking",
+       "don't like",
+       "not likes"
+      ],
+      0,
+      "Chủ ngữ số ít + doesn't + V; like không dùng -ing."
+     ]
+    ]
+   },
+   "pr": [
+    "Introduce yourself: your job, where you live, and what you're doing these days.",
+    "Describe your typical weekday, then explain what's different this month.",
+    "Role-play: meet someone at a party and keep the conversation going for one minute.",
+    "Talk about a hobby you're really into and how you got started.",
+    "Describe a friend: what they do and what they're working on now.",
+    "What do people in your city usually do on weekends? Is that changing? Why?"
+   ]
+  },
+  {
+   "t": "Kinh nghiệm & trải nghiệm",
+   "e": "Life experiences",
+   "ph": [
+    [
+     "Have you ever been to Japan?",
+     "Bạn đã từng đến Nhật chưa?"
+    ],
+    [
+     "I've never tried scuba diving.",
+     "Mình chưa bao giờ thử lặn biển."
+    ],
+    [
+     "I went there a couple of years ago.",
+     "Mình đến đó cách đây vài năm."
+    ],
+    [
+     "It was a once-in-a-lifetime experience.",
+     "Đó là trải nghiệm có một không hai."
+    ],
+    [
+     "It's on my bucket list.",
+     "Nó nằm trong danh sách những việc nhất định phải làm."
+    ],
+    [
+     "I've been there twice, actually.",
+     "Thật ra mình đã đến đó hai lần."
+    ],
+    [
+     "What was the highlight of the trip?",
+     "Điểm đáng nhớ nhất của chuyến đi là gì?"
+    ],
+    [
+     "I'd love to go back someday.",
+     "Mình rất muốn quay lại một ngày nào đó."
+    ],
+    [
+     "It took me a while to get used to it.",
+     "Mình mất một thời gian mới quen."
+    ],
+    [
+     "That sounds amazing. I'm so jealous!",
+     "Nghe tuyệt quá. Ghen tị ghê!"
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Have you ever been to Japan?"
+    ],
+    [
+     "B",
+     "Yes, I've been there twice, actually. I went to Kyoto last spring."
+    ],
+    [
+     "A",
+     "That sounds amazing. I'm so jealous! What was the highlight of the trip?"
+    ],
+    [
+     "B",
+     "Seeing the cherry blossoms. It was a once-in-a-lifetime experience."
+    ],
+    [
+     "A",
+     "I've never been, but it's on my bucket list."
+    ],
+    [
+     "B",
+     "You should go! I'd love to go back someday, too."
+    ]
+   ],
+   "g": {
+    "t": "Hiện tại hoàn thành vs Quá khứ đơn",
+    "s": "Kinh nghiệm không nêu thời điểm → have done; có thời điểm cụ thể đã qua → did.",
+    "ex": "Dùng hiện tại hoàn thành (have/has + V3) cho trải nghiệm trong đời mà không nêu thời điểm, hoặc việc kéo dài đến hiện tại (for, since). Khi có thời điểm cụ thể trong quá khứ (yesterday, last year, in 2020, ... ago) thì dùng quá khứ đơn. Thường hỏi Have you ever...? rồi kể chi tiết bằng quá khứ đơn.",
+    "eg": [
+     [
+      "I've been to Singapore. I went there in 2022.",
+      "Kinh nghiệm → chi tiết có thời điểm"
+     ],
+     [
+      "She has worked here since 2019.",
+      "Kéo dài đến nay"
+     ],
+     [
+      "Did you see the news yesterday?",
+      "Có thời điểm cụ thể"
+     ]
+    ],
+    "err": [
+     [
+      "I have seen him yesterday.",
+      "I saw him yesterday."
+     ],
+     [
+      "I live here for five years.",
+      "I've lived here for five years."
+     ]
+    ],
+    "q": [
+     [
+      "I ___ that movie last weekend.",
+      [
+       "saw",
+       "have seen",
+       "see",
+       "have saw"
+      ],
+      0,
+      "last weekend là thời điểm cụ thể → quá khứ đơn."
+     ],
+     [
+      "___ you ever ___ sushi?",
+      [
+       "Have / tried",
+       "Did / try",
+       "Have / try",
+       "Do / tried"
+      ],
+      0,
+      "ever hỏi về kinh nghiệm → hiện tại hoàn thành."
+     ],
+     [
+      "We ___ each other since high school.",
+      [
+       "have known",
+       "knew",
+       "know",
+       "are knowing"
+      ],
+      0,
+      "since + mốc thời gian, kéo dài đến nay."
+     ],
+     [
+      "When ___ to Ho Chi Minh City?",
+      [
+       "did you move",
+       "have you moved",
+       "you moved",
+       "do you moved"
+      ],
+      0,
+      "Câu hỏi When dùng quá khứ đơn."
+     ],
+     [
+      "She ___ for this company for ten years, and she still loves it.",
+      [
+       "has worked",
+       "worked",
+       "works",
+       "is work"
+      ],
+      0,
+      "Vẫn đang làm đến nay → hiện tại hoàn thành."
+     ],
+     [
+      "Two years ago, I ___ to Bangkok for work.",
+      [
+       "went",
+       "have gone",
+       "have been",
+       "go"
+      ],
+      0,
+      "... ago → quá khứ đơn."
+     ]
+    ]
+   },
+   "pr": [
+    "Talk about the most interesting place you've ever been to. When did you go?",
+    "Describe something you've never done but really want to try.",
+    "Role-play: ask a friend three questions about their last trip.",
+    "Talk about how long you've lived in your city and how it has changed.",
+    "Describe something you've learned this year and how you learned it.",
+    "What's the best decision you've ever made? Explain what happened."
+   ]
+  },
+  {
+   "t": "Ăn uống & nhà hàng",
+   "e": "Food & dining out",
+   "ph": [
+    [
+     "Could we get a table for two, please?",
+     "Cho tụi mình một bàn hai người nhé."
+    ],
+    [
+     "What would you recommend?",
+     "Bạn gợi ý món nào?"
+    ],
+    [
+     "I'm trying to cut down on sugar.",
+     "Mình đang cố giảm đường."
+    ],
+    [
+     "Could I have it without ice?",
+     "Cho mình không đá nhé?"
+    ],
+    [
+     "This is a bit too spicy for me.",
+     "Món này hơi cay so với mình."
+    ],
+    [
+     "I'm absolutely starving.",
+     "Mình đói cồn cào luôn."
+    ],
+    [
+     "Let's grab a quick bite.",
+     "Mình đi ăn nhanh cái gì đi."
+    ],
+    [
+     "Could we have the check, please?",
+     "Cho tụi mình tính tiền nhé."
+    ],
+    [
+     "It's my treat this time.",
+     "Lần này mình mời."
+    ],
+    [
+     "I'll pass on dessert, thanks.",
+     "Mình không ăn tráng miệng đâu, cảm ơn."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Good evening. Do you have a reservation?"
+    ],
+    [
+     "B",
+     "No, but could we get a table for two, please?"
+    ],
+    [
+     "A",
+     "Of course. Here are the menus. Would you like some drinks first?"
+    ],
+    [
+     "B",
+     "Just some water, please. What would you recommend?"
+    ],
+    [
+     "A",
+     "The beef noodles are very popular, but they're a bit spicy."
+    ],
+    [
+     "B",
+     "Perfect, I'm absolutely starving. Could I have a little less chili, though?"
+    ]
+   ],
+   "g": {
+    "t": "Danh từ đếm được, không đếm được & some, any, much, many",
+    "s": "many/a few + danh từ đếm được; much/a little + không đếm được; some khi khẳng định hoặc mời, any khi phủ định và hỏi.",
+    "ex": "Danh từ không đếm được (water, rice, information, advice, money) không có số nhiều và không đi với a/an. Dùng many, a few, few với danh từ đếm được số nhiều; much, a little, little với danh từ không đếm được. Dùng some trong câu khẳng định và khi mời hoặc xin (Would you like some...?), any trong câu phủ định và câu hỏi thông thường. A lot of dùng được cho cả hai loại.",
+    "eg": [
+     [
+      "How much sugar do you want? How many eggs do we need?",
+      "much vs many"
+     ],
+     [
+      "Can I give you some advice?",
+      "advice không đếm được: không nói an advice, advices"
+     ],
+     [
+      "There isn't any rice left.",
+      "Phủ định → any"
+     ]
+    ],
+    "err": [
+     [
+      "I need some informations.",
+      "I need some information."
+     ],
+     [
+      "How many money do you have?",
+      "How much money do you have?"
+     ]
+    ],
+    "q": [
+     [
+      "How ___ people are coming to dinner?",
+      [
+       "many",
+       "much",
+       "a little",
+       "any"
+      ],
+      0,
+      "people đếm được → many."
+     ],
+     [
+      "Could I have ___ water, please?",
+      [
+       "some",
+       "any",
+       "many",
+       "a few"
+      ],
+      0,
+      "Xin một thứ gì đó → some."
+     ],
+     [
+      "We don't have ___ bread left.",
+      [
+       "any",
+       "some",
+       "many",
+       "a few"
+      ],
+      0,
+      "Câu phủ định → any."
+     ],
+     [
+      "She gave me a lot of useful ___.",
+      [
+       "advice",
+       "advices",
+       "an advice",
+       "advises"
+      ],
+      0,
+      "advice không đếm được."
+     ],
+     [
+      "There's only ___ milk in the fridge.",
+      [
+       "a little",
+       "a few",
+       "many",
+       "few"
+      ],
+      0,
+      "milk không đếm được → a little."
+     ],
+     [
+      "I've got ___ friends who live in Hanoi.",
+      [
+       "a few",
+       "a little",
+       "much",
+       "little"
+      ],
+      0,
+      "friends đếm được → a few."
+     ]
+    ]
+   },
+   "pr": [
+    "Describe your favorite restaurant: the food, the atmosphere and the prices.",
+    "Role-play: order a meal for two and ask about one dish you don't know.",
+    "Explain how to cook a simple Vietnamese dish, step by step.",
+    "Talk about your eating habits. Are you trying to cut down on anything?",
+    "Role-play: there's a problem with your order. Explain it politely.",
+    "Is street food better than restaurant food? Give your opinion with reasons."
+   ]
+  },
+  {
+   "t": "Mua sắm & dịch vụ",
+   "e": "Shopping & services",
+   "ph": [
+    [
+     "I'm just browsing, thanks.",
+     "Mình chỉ xem thôi, cảm ơn."
+    ],
+    [
+     "Do you have this in a smaller size?",
+     "Bạn có size nhỏ hơn không?"
+    ],
+    [
+     "Would you mind checking in the back?",
+     "Phiền bạn kiểm tra trong kho giúp nhé?"
+    ],
+    [
+     "Is this on sale?",
+     "Món này có đang giảm giá không?"
+    ],
+    [
+     "It's a bit pricey for me.",
+     "Hơi đắt so với mình."
+    ],
+    [
+     "I'd like to exchange this for a different color.",
+     "Mình muốn đổi món này sang màu khác."
+    ],
+    [
+     "It stopped working after two days.",
+     "Nó hỏng sau có hai ngày."
+    ],
+    [
+     "Could I get a refund instead?",
+     "Thay vào đó mình được hoàn tiền không?"
+    ],
+    [
+     "Do you offer free delivery?",
+     "Bên bạn có giao hàng miễn phí không?"
+    ],
+    [
+     "I'll think about it and come back later.",
+     "Mình suy nghĩ thêm rồi quay lại sau."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Hi, can I help you with anything?"
+    ],
+    [
+     "B",
+     "Yes, I bought this blender last week, but it stopped working after two days."
+    ],
+    [
+     "A",
+     "I'm sorry to hear that. Do you have the receipt?"
+    ],
+    [
+     "B",
+     "Here it is. I'd like to exchange it, or could I get a refund instead?"
+    ],
+    [
+     "A",
+     "We can exchange it, but this model is out of stock right now."
+    ],
+    [
+     "B",
+     "In that case, would you mind giving me a refund?"
+    ]
+   ],
+   "g": {
+    "t": "Nhờ vả lịch sự: Could you, Would you mind + V-ing",
+    "s": "Could you + V lịch sự hơn Can you; Would you mind + V-ing rất lịch sự; trả lời đồng ý bằng No, not at all.",
+    "ex": "Để nhờ ai đó lịch sự, dùng Could you + động từ nguyên mẫu hoặc Would you mind + V-ing. Sau mind luôn là V-ing. Khi xin phép, dùng Could I...? hoặc Would you mind if I + quá khứ đơn. Lưu ý: trả lời Would you mind...? bằng No, not at all nghĩa là đồng ý (không phiền gì).",
+    "eg": [
+     [
+      "Could you send me the price list?",
+      "Nhờ lịch sự"
+     ],
+     [
+      "Would you mind waiting a few minutes?",
+      "mind + V-ing"
+     ],
+     [
+      "Would you mind if I paid by card?",
+      "Xin phép rất lịch sự"
+     ]
+    ],
+    "err": [
+     [
+      "Would you mind to help me?",
+      "Would you mind helping me?"
+     ],
+     [
+      "Can you give me discount?",
+      "Could you give me a discount?"
+     ]
+    ],
+    "q": [
+     [
+      "Would you mind ___ the door?",
+      [
+       "closing",
+       "to close",
+       "close",
+       "closed"
+      ],
+      0,
+      "mind + V-ing."
+     ],
+     [
+      "___ you help me carry this bag?",
+      [
+       "Could",
+       "Would mind",
+       "Mind",
+       "Should"
+      ],
+      0,
+      "Could you + V là lời nhờ lịch sự."
+     ],
+     [
+      "A: Would you mind waiting here? B: ___",
+      [
+       "No, not at all.",
+       "Yes, of course.",
+       "Yes, I mind it.",
+       "No, I don't can."
+      ],
+      0,
+      "No, not at all = không phiền, đồng ý."
+     ],
+     [
+      "Would you mind if I ___ the window?",
+      [
+       "opened",
+       "open",
+       "opening",
+       "to open"
+      ],
+      0,
+      "Would you mind if + quá khứ đơn."
+     ],
+     [
+      "___ I try this on?",
+      [
+       "Could",
+       "Would you mind",
+       "Do",
+       "Am"
+      ],
+      0,
+      "Xin phép: Could I...?"
+     ],
+     [
+      "I'd like ___ this for a bigger size.",
+      [
+       "to exchange",
+       "exchanging",
+       "exchange",
+       "exchanged"
+      ],
+      0,
+      "would like + to V."
+     ]
+    ]
+   },
+   "pr": [
+    "Describe the last thing you bought online. Were you happy with it?",
+    "Role-play: return a product that stopped working and ask for a refund.",
+    "Role-play: politely ask a shop assistant for three different things.",
+    "Compare shopping in malls and in traditional markets.",
+    "Talk about a time you received bad service. What did you do?",
+    "Do people buy too many things these days? Why or why not?"
+   ]
+  },
+  {
+   "t": "Du lịch & đi lại",
+   "e": "Travel & getting around",
+   "ph": [
+    [
+     "I'm flying to Da Nang next Friday.",
+     "Thứ Sáu tới mình bay ra Đà Nẵng."
+    ],
+    [
+     "I'm going to stay there for a week.",
+     "Mình định ở đó một tuần."
+    ],
+    [
+     "What time does the flight take off?",
+     "Chuyến bay cất cánh lúc mấy giờ?"
+    ],
+    [
+     "I'd like a window seat, please.",
+     "Cho mình ghế cạnh cửa sổ nhé."
+    ],
+    [
+     "Is it within walking distance?",
+     "Có đi bộ tới được không?"
+    ],
+    [
+     "How long does it take to get there?",
+     "Đi tới đó mất bao lâu?"
+    ],
+    [
+     "I'll probably rent a motorbike.",
+     "Chắc mình sẽ thuê xe máy."
+    ],
+    [
+     "We should book in advance.",
+     "Tụi mình nên đặt trước."
+    ],
+    [
+     "My flight has been delayed.",
+     "Chuyến bay của mình bị hoãn rồi."
+    ],
+    [
+     "Could you recommend somewhere off the beaten track?",
+     "Bạn gợi ý chỗ nào ít khách du lịch không?"
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "So, any plans for the holiday?"
+    ],
+    [
+     "B",
+     "Yes! I'm flying to Da Nang next Friday."
+    ],
+    [
+     "A",
+     "Nice! How long are you going to stay?"
+    ],
+    [
+     "B",
+     "I'm going to stay there for a week. I'll probably rent a motorbike."
+    ],
+    [
+     "A",
+     "Good idea. Have you booked a hotel yet?"
+    ],
+    [
+     "B",
+     "Not yet. Could you recommend somewhere off the beaten track?"
+    ]
+   ],
+   "g": {
+    "t": "Tương lai: will, be going to, hiện tại tiếp diễn",
+    "s": "Kế hoạch đã sắp xếp → I'm meeting; dự định → I'm going to; quyết định ngay lúc nói hoặc dự đoán chung → I'll.",
+    "ex": "Dùng hiện tại tiếp diễn cho kế hoạch đã sắp xếp cụ thể (đã đặt vé, đã hẹn giờ). Dùng be going to cho dự định có từ trước hoặc dự đoán có dấu hiệu rõ ràng. Dùng will cho quyết định ngay lúc nói, lời hứa, lời đề nghị, hoặc dự đoán chung chung (I think..., probably).",
+    "eg": [
+     [
+      "I'm meeting Lan at 7 tonight.",
+      "Đã hẹn cụ thể"
+     ],
+     [
+      "I'm going to learn French next year.",
+      "Dự định"
+     ],
+     [
+      "The phone's ringing. I'll get it!",
+      "Quyết định ngay lúc nói"
+     ]
+    ],
+    "err": [
+     [
+      "Tomorrow I go to Hanoi.",
+      "Tomorrow I'm going to Hanoi."
+     ],
+     [
+      "I promise I call you tomorrow.",
+      "I promise I'll call you tomorrow."
+     ]
+    ],
+    "q": [
+     [
+      "Look at those dark clouds! It ___ rain.",
+      [
+       "is going to",
+       "will",
+       "is raining",
+       "rains"
+      ],
+      0,
+      "Dự đoán có dấu hiệu rõ ràng → going to."
+     ],
+     [
+      "A: I'm cold. B: I ___ close the window.",
+      [
+       "'ll",
+       "'m going to",
+       "'m closing",
+       "close"
+      ],
+      0,
+      "Quyết định ngay lúc nói → will."
+     ],
+     [
+      "We ___ dinner with my parents tonight. It's all arranged.",
+      [
+       "are having",
+       "will have",
+       "have",
+       "had"
+      ],
+      0,
+      "Kế hoạch đã sắp xếp → hiện tại tiếp diễn."
+     ],
+     [
+      "I think prices ___ go up next year.",
+      [
+       "will",
+       "are going",
+       "are",
+       "going to"
+      ],
+      0,
+      "I think + dự đoán chung → will."
+     ],
+     [
+      "She's saved a lot of money. She ___ buy a new laptop.",
+      [
+       "is going to",
+       "will to",
+       "buys",
+       "is buy"
+      ],
+      0,
+      "Dự định đã có từ trước → going to."
+     ],
+     [
+      "Don't worry, I ___ tell anyone.",
+      [
+       "won't",
+       "am not going",
+       "don't",
+       "not will"
+      ],
+      0,
+      "Lời hứa → will, won't."
+     ]
+    ]
+   },
+   "pr": [
+    "Talk about your plans for the next holiday: where, how and with whom.",
+    "Role-play: check in at the airport and ask two questions about your flight.",
+    "Give directions from your home to a famous place in your city.",
+    "Describe a trip that didn't go as planned.",
+    "Predict how travel will change in the next ten years.",
+    "Is it better to travel alone or with friends? Explain your view."
+   ]
+  },
+  {
+   "t": "Công việc & cuộc họp",
+   "e": "Work & meetings",
+   "ph": [
+    [
+     "Let's get down to business.",
+     "Mình vào việc chính nhé."
+    ],
+    [
+     "Could you walk me through the timeline?",
+     "Bạn nói lại từng mốc tiến độ giúp mình nhé?"
+    ],
+    [
+     "Just to make sure we're on the same page...",
+     "Để chắc là mọi người hiểu giống nhau..."
+    ],
+    [
+     "I'll follow up with an email.",
+     "Mình sẽ gửi email nhắc lại sau."
+    ],
+    [
+     "Can we circle back to this later?",
+     "Mình quay lại vấn đề này sau được không?"
+    ],
+    [
+     "That's a fair point, but I see it differently.",
+     "Ý đó hợp lý, nhưng mình nhìn khác một chút."
+    ],
+    [
+     "I'm afraid the deadline is a bit tight.",
+     "E là hạn chót hơi gấp."
+    ],
+    [
+     "Who's in charge of this task?",
+     "Ai phụ trách việc này?"
+    ],
+    [
+     "I'll keep you posted.",
+     "Mình sẽ cập nhật cho bạn."
+    ],
+    [
+     "Do you know when the client will reply?",
+     "Bạn có biết khi nào khách hàng trả lời không?"
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "OK, let's get down to business. How's the project going?"
+    ],
+    [
+     "B",
+     "Mostly on track, but I'm afraid the deadline is a bit tight."
+    ],
+    [
+     "A",
+     "I see. Could you walk me through the timeline?"
+    ],
+    [
+     "B",
+     "Sure. Just to make sure we're on the same page, the launch is still on the 15th, right?"
+    ],
+    [
+     "A",
+     "Yes. Do you know when the client will send the final files?"
+    ],
+    [
+     "B",
+     "Not yet, but I'll follow up with an email and keep you posted."
+    ]
+   ],
+   "g": {
+    "t": "Câu hỏi gián tiếp: Do you know where...?",
+    "s": "Sau Do you know, Could you tell me: chủ ngữ đứng trước động từ như câu khẳng định, không đảo ngữ, không dùng do/does/did.",
+    "ex": "Câu hỏi gián tiếp lịch sự hơn câu hỏi trực tiếp và rất hay dùng ở công sở. Sau Could you tell me..., Do you know..., I was wondering..., phần sau giữ trật tự câu khẳng định: từ hỏi + chủ ngữ + động từ. Không dùng do, does, did ở phần sau. Với câu hỏi Yes/No, dùng if hoặc whether.",
+    "eg": [
+     [
+      "Could you tell me where the meeting room is?",
+      "Không đảo is lên trước"
+     ],
+     [
+      "Do you know when the client arrives?",
+      "Bỏ does, động từ chia theo chủ ngữ"
+     ],
+     [
+      "Do you know if he's coming?",
+      "Câu Yes/No → if"
+     ]
+    ],
+    "err": [
+     [
+      "Can you tell me where is the station?",
+      "Can you tell me where the station is?"
+     ],
+     [
+      "Do you know what time does it start?",
+      "Do you know what time it starts?"
+     ]
+    ],
+    "q": [
+     [
+      "Could you tell me where ___?",
+      [
+       "the toilet is",
+       "is the toilet",
+       "the toilet",
+       "does the toilet"
+      ],
+      0,
+      "Chủ ngữ + động từ, không đảo."
+     ],
+     [
+      "Do you know what time the meeting ___?",
+      [
+       "starts",
+       "does start",
+       "start",
+       "is start"
+      ],
+      0,
+      "Bỏ does, starts chia theo the meeting."
+     ],
+     [
+      "I was wondering ___ you could help me.",
+      [
+       "if",
+       "what",
+       "that",
+       "do"
+      ],
+      0,
+      "Câu Yes/No gián tiếp → if."
+     ],
+     [
+      "Can you tell me how much ___?",
+      [
+       "this costs",
+       "does this cost",
+       "costs this",
+       "this cost"
+      ],
+      0,
+      "Trật tự khẳng định: this costs."
+     ],
+     [
+      "Do you know who ___ this report?",
+      [
+       "wrote",
+       "did write",
+       "did wrote",
+       "writes did"
+      ],
+      0,
+      "who là chủ ngữ → động từ chia bình thường."
+     ],
+     [
+      "Could you tell me ___ the client approved the budget?",
+      [
+       "whether",
+       "what",
+       "did",
+       "that"
+      ],
+      0,
+      "Câu Yes/No gián tiếp → whether hoặc if."
+     ]
+    ]
+   },
+   "pr": [
+    "Give a one-minute update on a project you're working on.",
+    "Role-play: ask a new colleague four polite questions about the office.",
+    "Politely disagree with an idea in a meeting and suggest an alternative.",
+    "Describe your role at work and what a good day looks like.",
+    "Talk about a work problem you solved and what you learned.",
+    "Is working from home more productive than working in an office? Explain."
+   ]
+  },
+  {
+   "t": "Kế hoạch & lời mời",
+   "e": "Plans & invitations",
+   "ph": [
+    [
+     "Are you up for a movie this weekend?",
+     "Cuối tuần này đi xem phim không?"
+    ],
+    [
+     "I was thinking of trying that new café.",
+     "Mình đang tính thử quán cà phê mới đó."
+    ],
+    [
+     "Sounds great, count me in!",
+     "Nghe hay đó, tính cả mình nhé!"
+    ],
+    [
+     "I'd love to, but I've already got plans.",
+     "Mình rất muốn, nhưng mình có hẹn rồi."
+    ],
+    [
+     "Can I take a rain check?",
+     "Để dịp khác được không?"
+    ],
+    [
+     "What time suits you?",
+     "Mấy giờ thì tiện cho bạn?"
+    ],
+    [
+     "Let's play it by ear.",
+     "Cứ tuỳ tình hình mà quyết nhé."
+    ],
+    [
+     "I'm looking forward to seeing you.",
+     "Mình mong được gặp bạn."
+    ],
+    [
+     "Sorry, something came up at work.",
+     "Xin lỗi, công ty có việc đột xuất."
+    ],
+    [
+     "Let's not leave it too late.",
+     "Đừng để sát giờ quá nhé."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Are you up for a movie this weekend?"
+    ],
+    [
+     "B",
+     "I'd love to, but I've already got plans on Saturday. How about Sunday?"
+    ],
+    [
+     "A",
+     "Sunday works. I was thinking of trying that new café first, too."
+    ],
+    [
+     "B",
+     "Sounds great, count me in! What time suits you?"
+    ],
+    [
+     "A",
+     "Let's meet at four. I'm looking forward to seeing you."
+    ],
+    [
+     "B",
+     "Me too. I'll text you if something comes up."
+    ]
+   ],
+   "g": {
+    "t": "V-ing hay to V: enjoy doing, want to do",
+    "s": "Sau enjoy, mind, finish, avoid, suggest, look forward to và sau giới từ → V-ing; sau want, decide, plan, hope, agree, would like → to V.",
+    "ex": "Một số động từ luôn đi với V-ing: enjoy, mind, finish, avoid, suggest, keep, practise, look forward to. Một số động từ đi với to V: want, decide, plan, hope, promise, agree, need, would like. Sau giới từ (of, about, at, for, và to trong look forward to) luôn dùng V-ing. Stop doing là bỏ hẳn việc đó; stop to do là dừng lại để làm việc khác.",
+    "eg": [
+     [
+      "I enjoy cooking, and I want to learn Thai food.",
+      "enjoy + V-ing, want + to V"
+     ],
+     [
+      "I'm thinking of changing jobs.",
+      "Sau giới từ → V-ing"
+     ],
+     [
+      "I look forward to hearing from you.",
+      "to ở đây là giới từ → V-ing"
+     ]
+    ],
+    "err": [
+     [
+      "I look forward to see you.",
+      "I look forward to seeing you."
+     ],
+     [
+      "She suggested to go out.",
+      "She suggested going out."
+     ]
+    ],
+    "q": [
+     [
+      "I really enjoy ___ by the river.",
+      [
+       "walking",
+       "to walk",
+       "walk",
+       "walked"
+      ],
+      0,
+      "enjoy + V-ing."
+     ],
+     [
+      "We've decided ___ a new apartment.",
+      [
+       "to rent",
+       "renting",
+       "rent",
+       "rented"
+      ],
+      0,
+      "decide + to V."
+     ],
+     [
+      "Would you mind ___ a bit later?",
+      [
+       "coming",
+       "to come",
+       "come",
+       "came"
+      ],
+      0,
+      "mind + V-ing."
+     ],
+     [
+      "I'm thinking of ___ a yoga class.",
+      [
+       "joining",
+       "to join",
+       "join",
+       "joined"
+      ],
+      0,
+      "Sau giới từ of → V-ing."
+     ],
+     [
+      "She promised ___ me back tonight.",
+      [
+       "to call",
+       "calling",
+       "call",
+       "called"
+      ],
+      0,
+      "promise + to V."
+     ],
+     [
+      "He stopped ___ because it was bad for his health.",
+      [
+       "smoking",
+       "to smoke",
+       "smoke",
+       "smoked"
+      ],
+      0,
+      "stop doing = bỏ hẳn việc đó."
+     ]
+    ]
+   },
+   "pr": [
+    "Invite a friend to do something this weekend and give all the details.",
+    "Politely decline an invitation and suggest another time.",
+    "Talk about activities you enjoy doing and things you want to try.",
+    "Describe your plans for the end of the year.",
+    "Role-play: plan a birthday dinner for a friend with another person.",
+    "Do people make fewer plans in person because of social media? Discuss."
+   ]
+  },
+  {
+   "t": "Kể chuyện",
+   "e": "Telling stories",
+   "ph": [
+    [
+     "You'll never guess what happened yesterday.",
+     "Bạn không đoán được hôm qua có chuyện gì đâu."
+    ],
+    [
+     "I was on my way home when my bike broke down.",
+     "Mình đang trên đường về nhà thì xe hư."
+    ],
+    [
+     "All of a sudden, the lights went out.",
+     "Đột nhiên đèn tắt phụt."
+    ],
+    [
+     "I couldn't believe my eyes.",
+     "Mình không tin vào mắt mình."
+    ],
+    [
+     "It turned out that he was a mechanic.",
+     "Hoá ra anh ấy là thợ sửa xe."
+    ],
+    [
+     "To make matters worse, it started raining.",
+     "Tệ hơn nữa là trời bắt đầu mưa."
+    ],
+    [
+     "I was so embarrassed.",
+     "Mình xấu hổ quá trời."
+    ],
+    [
+     "Long story short, we missed the bus.",
+     "Nói ngắn gọn là tụi mình lỡ xe buýt."
+    ],
+    [
+     "Luckily, everything worked out in the end.",
+     "May là cuối cùng mọi chuyện đều ổn."
+    ],
+    [
+     "What happened next?",
+     "Rồi sao nữa?"
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "You'll never guess what happened yesterday."
+    ],
+    [
+     "B",
+     "What? Tell me!"
+    ],
+    [
+     "A",
+     "I was on my way home when my bike broke down. To make matters worse, it started raining."
+    ],
+    [
+     "B",
+     "Oh no! What happened next?"
+    ],
+    [
+     "A",
+     "A stranger stopped to help me. It turned out that he was a mechanic!"
+    ],
+    [
+     "B",
+     "That's lucky! So everything worked out in the end."
+    ]
+   ],
+   "g": {
+    "t": "Quá khứ tiếp diễn vs Quá khứ đơn",
+    "s": "Việc đang diễn ra (was/were + V-ing) bị một việc ngắn xen vào (quá khứ đơn): I was cooking when the phone rang.",
+    "ex": "Quá khứ tiếp diễn (was/were + V-ing) diễn tả việc đang xảy ra tại một thời điểm trong quá khứ, thường làm bối cảnh cho câu chuyện. Quá khứ đơn diễn tả các sự việc ngắn, xảy ra nối tiếp nhau. Hay dùng: when + quá khứ đơn cho hành động xen vào, while + quá khứ tiếp diễn cho hành động đang diễn ra.",
+    "eg": [
+     [
+      "I was cooking when the phone rang.",
+      "Đang nấu thì chuông reo"
+     ],
+     [
+      "While we were walking, it started to rain.",
+      "while + tiếp diễn"
+     ],
+     [
+      "She woke up, had breakfast and left.",
+      "Chuỗi hành động nối tiếp → quá khứ đơn"
+     ]
+    ],
+    "err": [
+     [
+      "When I was arriving, they were eating.",
+      "When I arrived, they were eating."
+     ],
+     [
+      "I was see him at the party.",
+      "I saw him at the party."
+     ]
+    ],
+    "q": [
+     [
+      "I ___ TV when you called.",
+      [
+       "was watching",
+       "watched",
+       "am watching",
+       "were watching"
+      ],
+      0,
+      "Đang xem thì bị cắt ngang."
+     ],
+     [
+      "While she ___, she cut her finger.",
+      [
+       "was cooking",
+       "cooked",
+       "is cooking",
+       "cooks"
+      ],
+      0,
+      "while + quá khứ tiếp diễn."
+     ],
+     [
+      "They ___ when the bus arrived.",
+      [
+       "were waiting",
+       "waited",
+       "was waiting",
+       "wait"
+      ],
+      0,
+      "Đang chờ; They đi với were."
+     ],
+     [
+      "He opened the door, ___ in and sat down.",
+      [
+       "walked",
+       "was walking",
+       "walks",
+       "walking"
+      ],
+      0,
+      "Chuỗi hành động nối tiếp → quá khứ đơn."
+     ],
+     [
+      "What ___ at 8 pm last night?",
+      [
+       "were you doing",
+       "did you doing",
+       "you were doing",
+       "was you doing"
+      ],
+      0,
+      "Tại một thời điểm → quá khứ tiếp diễn."
+     ],
+     [
+      "The lights ___ out while we were having dinner.",
+      [
+       "went",
+       "were going",
+       "go",
+       "was going"
+      ],
+      0,
+      "Hành động ngắn xen vào → quá khứ đơn."
+     ]
+    ]
+   },
+   "pr": [
+    "Tell a story about something funny that happened to you.",
+    "Describe a time when something went wrong on a trip.",
+    "Tell a story that starts with: I was on my way to work when...",
+    "Describe a moment when you felt really proud.",
+    "Tell the story of how you met a close friend.",
+    "Talk about an embarrassing moment and what you learned from it."
+   ]
+  },
+  {
+   "t": "Sức khoẻ & lối sống",
+   "e": "Health & lifestyle",
+   "ph": [
+    [
+     "I've been feeling under the weather lately.",
+     "Dạo này mình thấy hơi mệt trong người."
+    ],
+    [
+     "I can't seem to get enough sleep.",
+     "Hình như mình chẳng bao giờ ngủ đủ."
+    ],
+    [
+     "You should take it easy for a few days.",
+     "Bạn nên nghỉ ngơi vài ngày."
+    ],
+    [
+     "If I were you, I'd see a doctor.",
+     "Nếu là bạn, mình sẽ đi khám."
+    ],
+    [
+     "I'm trying to get back in shape.",
+     "Mình đang cố lấy lại vóc dáng."
+    ],
+    [
+     "You'd better not skip breakfast.",
+     "Bạn đừng nên bỏ bữa sáng."
+    ],
+    [
+     "It's important to have a good work-life balance.",
+     "Cân bằng công việc và cuộc sống rất quan trọng."
+    ],
+    [
+     "I've cut down on coffee.",
+     "Mình đã giảm cà phê."
+    ],
+    [
+     "I'm completely burned out.",
+     "Mình kiệt sức hoàn toàn."
+    ],
+    [
+     "Have you tried meditating?",
+     "Bạn thử thiền chưa?"
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "You look tired. Are you OK?"
+    ],
+    [
+     "B",
+     "I've been feeling under the weather lately. I can't seem to get enough sleep."
+    ],
+    [
+     "A",
+     "If I were you, I'd see a doctor. Have you tried meditating?"
+    ],
+    [
+     "B",
+     "Not yet. Honestly, I think I'm completely burned out."
+    ],
+    [
+     "A",
+     "Then you should take it easy for a few days. Your health comes first."
+    ],
+    [
+     "B",
+     "You're right. I'll talk to my manager about taking some time off."
+    ]
+   ],
+   "g": {
+    "t": "Lời khuyên: should, had better, If I were you",
+    "s": "should + V (khuyên chung); had better + V (khuyên mạnh, có hậu quả nếu không làm); If I were you, I'd + V.",
+    "ex": "Should và ought to + động từ nguyên mẫu dùng để khuyên nhẹ nhàng (ought có to). Had better ('d better) + động từ nguyên mẫu mạnh hơn, ngụ ý nếu không làm sẽ gặp rắc rối; phủ định là had better not. If I were you, I'd... là cách khuyên rất tự nhiên; dùng were cho mọi chủ ngữ.",
+    "eg": [
+     [
+      "You should drink more water.",
+      "Khuyên chung"
+     ],
+     [
+      "You'd better leave now, or you'll miss the train.",
+      "Khuyên mạnh, có hậu quả"
+     ],
+     [
+      "If I were you, I'd take a break.",
+      "Đặt mình vào vị trí người khác"
+     ]
+    ],
+    "err": [
+     [
+      "You should to rest.",
+      "You should rest."
+     ],
+     [
+      "If I was you, I will go.",
+      "If I were you, I'd go."
+     ]
+    ],
+    "q": [
+     [
+      "You look exhausted. You ___ go to bed early tonight.",
+      [
+       "should",
+       "should to",
+       "had",
+       "ought"
+      ],
+      0,
+      "should + V nguyên mẫu."
+     ],
+     [
+      "We ___ hurry, or we'll miss the flight.",
+      [
+       "'d better",
+       "'d better to",
+       "should to",
+       "better to"
+      ],
+      0,
+      "had better + V, có hậu quả."
+     ],
+     [
+      "If I ___ you, I'd talk to your manager.",
+      [
+       "were",
+       "am",
+       "be",
+       "will be"
+      ],
+      0,
+      "Cấu trúc cố định: If I were you."
+     ],
+     [
+      "You'd better ___ eat so late at night.",
+      [
+       "not",
+       "don't",
+       "not to",
+       "no"
+      ],
+      0,
+      "had better not + V."
+     ],
+     [
+      "If I were you, I ___ that job offer.",
+      [
+       "would accept",
+       "will accept",
+       "accept",
+       "accepted"
+      ],
+      0,
+      "If I were you, I would + V."
+     ],
+     [
+      "You ___ to exercise more often.",
+      [
+       "ought",
+       "should",
+       "had better",
+       "must"
+      ],
+      0,
+      "ought to + V (có to)."
+     ]
+    ]
+   },
+   "pr": [
+    "Describe your daily routine and one unhealthy habit you'd like to change.",
+    "Give advice to a friend who is stressed about work.",
+    "Role-play: you feel sick. Call your manager and explain why you can't come in.",
+    "Talk about what you do to stay healthy and how well it works.",
+    "Describe a time you were burned out and how you recovered.",
+    "Should companies be responsible for their employees' mental health? Why?"
+   ]
+  },
+  {
+   "t": "Ngày xưa & bây giờ",
+   "e": "Then and now",
+   "ph": [
+    [
+     "When I was a kid, I used to live near the sea.",
+     "Hồi nhỏ mình từng sống gần biển."
+    ],
+    [
+     "Things have changed a lot since then.",
+     "Từ đó đến giờ mọi thứ thay đổi nhiều."
+    ],
+    [
+     "I didn't use to like vegetables.",
+     "Ngày xưa mình không thích ăn rau."
+    ],
+    [
+     "I'm used to working late.",
+     "Mình quen làm việc muộn rồi."
+    ],
+    [
+     "It took me ages to get used to the traffic.",
+     "Mình mất rất lâu mới quen với giao thông."
+    ],
+    [
+     "Back in the day, we didn't have smartphones.",
+     "Ngày xưa tụi mình không có điện thoại thông minh."
+    ],
+    [
+     "I really miss those days.",
+     "Mình nhớ những ngày đó lắm."
+    ],
+    [
+     "Looking back, I was quite shy.",
+     "Nhìn lại thì hồi đó mình khá nhút nhát."
+    ],
+    [
+     "Nowadays, almost everything is online.",
+     "Ngày nay gần như cái gì cũng online."
+    ],
+    [
+     "I've grown out of it.",
+     "Lớn rồi nên mình không còn thích nữa."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Where did you grow up?"
+    ],
+    [
+     "B",
+     "In Vung Tau. When I was a kid, I used to live near the sea."
+    ],
+    [
+     "A",
+     "That sounds lovely. Was it hard to move to the city?"
+    ],
+    [
+     "B",
+     "Yes, it took me ages to get used to the traffic. Back in the day, our town was so quiet."
+    ],
+    [
+     "A",
+     "Do you miss it?"
+    ],
+    [
+     "B",
+     "I really miss those days, but I'm used to city life now."
+    ]
+   ],
+   "g": {
+    "t": "used to, be used to, get used to",
+    "s": "used to + V: thói quen trong quá khứ (nay không còn); be used to + V-ing: đã quen; get used to + V-ing: đang dần quen.",
+    "ex": "Used to + động từ nguyên mẫu nói về thói quen hoặc trạng thái trong quá khứ mà bây giờ không còn; phủ định là didn't use to, câu hỏi là Did you use to...? Be used to + V-ing hoặc danh từ nghĩa là đã quen với điều gì. Get used to + V-ing nghĩa là dần trở nên quen.",
+    "eg": [
+     [
+      "I used to play football every day.",
+      "Ngày xưa hay chơi, giờ không"
+     ],
+     [
+      "I'm used to waking up early.",
+      "Đã quen dậy sớm"
+     ],
+     [
+      "She's getting used to living alone.",
+      "Đang dần quen"
+     ]
+    ],
+    "err": [
+     [
+      "I use to go there when I was young.",
+      "I used to go there when I was young."
+     ],
+     [
+      "I'm used to wake up early.",
+      "I'm used to waking up early."
+     ]
+    ],
+    "q": [
+     [
+      "I ___ have long hair, but now it's short.",
+      [
+       "used to",
+       "am used to",
+       "use to",
+       "was used to"
+      ],
+      0,
+      "Trạng thái quá khứ, nay không còn."
+     ],
+     [
+      "Don't worry about me. I'm used to ___ alone.",
+      [
+       "working",
+       "work",
+       "worked",
+       "to work"
+      ],
+      0,
+      "be used to + V-ing."
+     ],
+     [
+      "___ you use to play any sports at school?",
+      [
+       "Did",
+       "Do",
+       "Were",
+       "Are"
+      ],
+      0,
+      "Câu hỏi: Did you use to...?"
+     ],
+     [
+      "It's hard at first, but you'll get used to ___ on the left.",
+      [
+       "driving",
+       "drive",
+       "drove",
+       "be drive"
+      ],
+      0,
+      "get used to + V-ing."
+     ],
+     [
+      "We ___ go to the cinema much, but now we go every week.",
+      [
+       "didn't use to",
+       "didn't used to",
+       "weren't used to",
+       "not used to"
+      ],
+      0,
+      "Phủ định: didn't use to."
+     ],
+     [
+      "She isn't used to ___ spicy food.",
+      [
+       "eating",
+       "eat",
+       "ate",
+       "eats"
+      ],
+      0,
+      "be used to + V-ing."
+     ]
+    ]
+   },
+   "pr": [
+    "Describe what your life used to be like ten years ago.",
+    "Talk about something you found hard at first but are used to now.",
+    "Compare your hometown in the past and today.",
+    "Describe a hobby you used to have and why you stopped.",
+    "Talk about how technology has changed the way your family communicates.",
+    "Was life better before smartphones? Give reasons for your opinion."
+   ]
+  },
+  {
+   "t": "Ý kiến & so sánh",
+   "e": "Opinions & comparisons",
+   "ph": [
+    [
+     "From my point of view, it's worth the money.",
+     "Theo quan điểm của mình, nó đáng tiền."
+    ],
+    [
+     "I see what you mean, but I'm not convinced.",
+     "Mình hiểu ý bạn, nhưng mình chưa bị thuyết phục."
+    ],
+    [
+     "It depends on the situation.",
+     "Còn tuỳ tình huống."
+    ],
+    [
+     "That's a really good point.",
+     "Ý đó hay thật."
+    ],
+    [
+     "It's far more convenient than taking a taxi.",
+     "Nó tiện hơn nhiều so với đi taxi."
+    ],
+    [
+     "It's not as expensive as people think.",
+     "Nó không đắt như mọi người nghĩ."
+    ],
+    [
+     "The more I think about it, the more I like it.",
+     "Càng nghĩ mình càng thích."
+    ],
+    [
+     "On the other hand, it takes more time.",
+     "Mặt khác, nó tốn thời gian hơn."
+    ],
+    [
+     "It's the best option we've got.",
+     "Đó là lựa chọn tốt nhất mình có."
+    ],
+    [
+     "Let's agree to disagree.",
+     "Mỗi người một ý vậy."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "Do you think we should buy a car or keep using motorbikes?"
+    ],
+    [
+     "B",
+     "From my point of view, a car is far more comfortable, especially in the rainy season."
+    ],
+    [
+     "A",
+     "I see what you mean, but I'm not convinced. It's much more expensive."
+    ],
+    [
+     "B",
+     "That's a really good point. On the other hand, it's safer for the kids."
+    ],
+    [
+     "A",
+     "True. I guess it depends on the price."
+    ],
+    [
+     "B",
+     "The more I think about it, the more I like the idea."
+    ]
+   ],
+   "g": {
+    "t": "So sánh hơn, so sánh nhất & càng... càng...",
+    "s": "Tính từ ngắn + -er, the -est; tính từ dài: more, the most; not as ... as; the more ..., the more ...",
+    "ex": "Tính từ một âm tiết thêm -er và the -est (cheap, cheaper, the cheapest). Tính từ hai âm tiết trở lên dùng more và the most (more comfortable, the most comfortable), trừ tính từ kết thúc bằng -y (easier, the easiest). Bất quy tắc: good, better, the best; bad, worse, the worst. Nhấn mạnh so sánh bằng much, far, a lot (far better). Not as ... as nghĩa là không bằng.",
+    "eg": [
+     [
+      "The bus is much cheaper than a taxi.",
+      "much nhấn mạnh"
+     ],
+     [
+      "This is the most beautiful beach I've ever seen.",
+      "So sánh nhất + hiện tại hoàn thành"
+     ],
+     [
+      "The earlier we leave, the less traffic there is.",
+      "Càng... càng..."
+     ]
+    ],
+    "err": [
+     [
+      "It's more cheaper.",
+      "It's cheaper."
+     ],
+     [
+      "She is more better than me.",
+      "She is better than me."
+     ]
+    ],
+    "q": [
+     [
+      "This phone is ___ than my old one.",
+      [
+       "much better",
+       "more better",
+       "more good",
+       "best"
+      ],
+      0,
+      "good → better; nhấn mạnh bằng much."
+     ],
+     [
+      "It's the ___ restaurant in the city.",
+      [
+       "most expensive",
+       "more expensive",
+       "expensivest",
+       "expensiver"
+      ],
+      0,
+      "Tính từ dài → the most."
+     ],
+     [
+      "The traffic today is ___ than yesterday.",
+      [
+       "worse",
+       "badder",
+       "more bad",
+       "worst"
+      ],
+      0,
+      "bad → worse."
+     ],
+     [
+      "This exam was ___ than I expected.",
+      [
+       "easier",
+       "more easy",
+       "easyer",
+       "easiest"
+      ],
+      0,
+      "Tính từ đuôi -y → -ier."
+     ],
+     [
+      "Hanoi is not as hot ___ Ho Chi Minh City in April.",
+      [
+       "as",
+       "than",
+       "like",
+       "so"
+      ],
+      0,
+      "not as ... as."
+     ],
+     [
+      "The more you practise, ___ you become.",
+      [
+       "the more confident",
+       "more confident",
+       "the most confident",
+       "the confident"
+      ],
+      0,
+      "the more ..., the more ..."
+     ]
+    ]
+   },
+   "pr": [
+    "Compare living in a big city and living in the countryside.",
+    "What's the best decision you've made this year? Why was it better than the alternatives?",
+    "Give your opinion: is it better to rent or to buy a home?",
+    "Role-play: you and a friend disagree about where to go on holiday. Discuss.",
+    "Compare two jobs or companies you know well.",
+    "Which matters more in a job: salary or work-life balance? Defend your view."
+   ]
+  },
+  {
+   "t": "Giả định & ước muốn",
+   "e": "What if? Dreams & wishes",
+   "ph": [
+    [
+     "If I had more free time, I'd travel more.",
+     "Nếu có nhiều thời gian rảnh hơn, mình sẽ đi du lịch nhiều hơn."
+    ],
+    [
+     "What would you do if you won the lottery?",
+     "Bạn sẽ làm gì nếu trúng số?"
+    ],
+    [
+     "I'd probably quit my job.",
+     "Chắc mình sẽ nghỉ việc."
+    ],
+    [
+     "If I could live anywhere, I'd choose Japan.",
+     "Nếu được sống ở bất cứ đâu, mình sẽ chọn Nhật."
+    ],
+    [
+     "I wish I spoke English more fluently.",
+     "Ước gì mình nói tiếng Anh trôi chảy hơn."
+    ],
+    [
+     "That would be a dream come true.",
+     "Đó sẽ là giấc mơ thành hiện thực."
+    ],
+    [
+     "It's easier said than done.",
+     "Nói thì dễ hơn làm."
+    ],
+    [
+     "I'd think twice before doing that.",
+     "Mình sẽ cân nhắc kỹ trước khi làm vậy."
+    ],
+    [
+     "In an ideal world, everyone would work four days a week.",
+     "Trong thế giới lý tưởng, ai cũng làm bốn ngày một tuần."
+    ],
+    [
+     "Let's be realistic.",
+     "Thực tế chút đi."
+    ]
+   ],
+   "dl": [
+    [
+     "A",
+     "What would you do if you won the lottery?"
+    ],
+    [
+     "B",
+     "I'd probably quit my job and travel around the world."
+    ],
+    [
+     "A",
+     "Really? I'd think twice before doing that."
+    ],
+    [
+     "B",
+     "Why? That would be a dream come true!"
+    ],
+    [
+     "A",
+     "If I quit, I'd get bored after a month. Let's be realistic."
+    ],
+    [
+     "B",
+     "Fair enough. But if I could live anywhere, I'd definitely choose Japan."
+    ]
+   ],
+   "g": {
+    "t": "Câu điều kiện loại 2 & I wish",
+    "s": "If + quá khứ đơn, would + V: tình huống giả định, không có thật ở hiện tại. I wish + quá khứ đơn: ước điều trái với hiện tại.",
+    "ex": "Câu điều kiện loại 2 nói về tình huống tưởng tượng hoặc khó xảy ra ở hiện tại và tương lai: If + quá khứ đơn, would (could, might) + động từ nguyên mẫu. Dùng were cho mọi chủ ngữ trong văn phong chuẩn (If I were rich). I wish + quá khứ đơn diễn tả mong muốn trái với thực tế hiện tại. Không dùng would ngay sau If.",
+    "eg": [
+     [
+      "If I had a car, I'd drive to work.",
+      "Thực tế: không có xe"
+     ],
+     [
+      "If she lived closer, we'd see her more often.",
+      "Giả định ở hiện tại"
+     ],
+     [
+      "I wish I knew the answer.",
+      "Ước trái với hiện tại"
+     ]
+    ],
+    "err": [
+     [
+      "If I would have money, I would buy it.",
+      "If I had money, I would buy it."
+     ],
+     [
+      "I wish I can speak French.",
+      "I wish I could speak French."
+     ]
+    ],
+    "q": [
+     [
+      "If I ___ rich, I'd buy a house by the beach.",
+      [
+       "were",
+       "am",
+       "would be",
+       "will be"
+      ],
+      0,
+      "If + quá khứ (were)."
+     ],
+     [
+      "What ___ you do if you lost your phone?",
+      [
+       "would",
+       "will",
+       "did",
+       "do"
+      ],
+      0,
+      "Mệnh đề chính: would + V."
+     ],
+     [
+      "If we ___ more time, we could visit Hue.",
+      [
+       "had",
+       "have",
+       "would have",
+       "will have"
+      ],
+      0,
+      "If + quá khứ đơn."
+     ],
+     [
+      "I wish I ___ how to swim.",
+      [
+       "knew",
+       "know",
+       "would know",
+       "known"
+      ],
+      0,
+      "I wish + quá khứ đơn."
+     ],
+     [
+      "If he studied harder, he ___ the exam.",
+      [
+       "would pass",
+       "will pass",
+       "passed",
+       "passes"
+      ],
+      0,
+      "would + V."
+     ],
+     [
+      "I wish I ___ speak Japanese.",
+      [
+       "could",
+       "can",
+       "will",
+       "would can"
+      ],
+      0,
+      "I wish + could."
+     ]
+    ]
+   },
+   "pr": [
+    "What would you do if you didn't have to work for a year?",
+    "If you could change one thing about your city, what would it be and why?",
+    "Talk about something you wish were different in your life right now.",
+    "If you could have dinner with anyone, who would it be? What would you ask?",
+    "Role-play: a friend wants to quit their job. Give advice using If I were you.",
+    "If you were the leader of your country for one day, what would you change?"
+   ]
+  }
+ ]
 }
